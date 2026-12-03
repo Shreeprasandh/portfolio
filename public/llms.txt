@@ -1,0 +1,45 @@
+# Shreeprasandh K (Kaizzcer)
+
+> Full-Stack Engineer & AI Systems Developer based in Chennai, India. Architecting clean software, autonomous multi-agent systems, high-performance WebGL interfaces, and IoT/hardware integrations.
+
+- Canonical Website: https://shreeprasandh.in/
+- Resume / CV (PDF): https://shreeprasandh.in/shreeprasandh_resume.pdf
+- GitHub: https://github.com/Shreeprasandh
+- LinkedIn: https://www.linkedin.com/in/shreeprasandh-k/
+- Contact: shreeprasandh@gmail.com | kaizzcer@gmail.com
+- Location: Chennai, India (UTC +5:30)
+
+## Core Stack & Focus
+- Focus: AI Systems, Full-Stack Platforms, Agentic Swarms, High-Performance Graphics
+- Technologies: Next.js 16, React 19, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Three.js / WebGL2, GSAP, Lenis
+
+## Flagship Platforms & Personal Projects
+- [LynDesk](https://lyndesk.tech): All-in-One Engineering Workstation for Hackathons, AI Study & Verified Developer Portfolios (Next.js 16, Supabase Realtime, Gemini AI).
+- **Rakthro**: Healthcare logistics and medical coordination platform for blood/organ donors and chronic care analysis.
+- **SentinelMRO**: Decentralized edge platform for aviation MRO, predictive remaining useful life (RUL), and immutable audit ledgers.
+- **Luna Living Neural Brain**: Custom interactive 3D knowledge and memory graph (`vault-graph.json`, 298+ active nodes, 756 synaptic links across 5 clusters).
+
+## Experiments & Open Source Repositories
+- [AirSync](https://github.com/Shreeprasandh/airsync): Autonomous fleet availability & predictive maintenance platform.
+- [L&T Spatial Lighting](https://github.com/Shreeprasandh/lumos): Spatial analysis to automated Bill of Materials (BOM) generator for pre-tender lighting.
+- [InduPulse](https://github.com/Shreeprasandh/indupulse): Enterprise condition monitoring, turbomachinery prognostics & SHAP explainable AI.
+- [IdleBin](https://github.com/Shreeprasandh/idlebin): Zero-electricity mechanical compactor smart bin & municipal route optimizer.
+- [Zekos](https://github.com/Shreeprasandh/zekos-lyra): RasoiOS autonomous kitchen operating system, appliance telemetry & voice intelligence.
+- [Sentia](https://github.com/Shreeprasandh/sentia): IoT companion app & hardware telemetry for intelligent lifestyle bags.
+- [IGNIS](https://github.com/Shreeprasandh/ignis): Autonomous dual-domain hazard sentinel robot with spherical CAD chassis & telemetry.
+- [Lumen Point](https://github.com/Shreeprasandh/lumenpoint): Decoding complex topics through multi-dimensional visualization.
+- [Antilink](https://github.com/Shreeprasandh/antilink): Mobile companion bridge & live agent stream.
+- [Leetie](https://github.com/Shreeprasandh/Leetie): LeetCode to GitHub real-time automated synchronization & Neovim speedrunner suite.
+- [Home](https://github.com/Shreeprasandh/Home): End-to-end encrypted (E2EE) minimalist private ecosystem.
+- [CH3OH](https://github.com/Shreeprasandh/CH3OH): Shared expense, asset, and mobility ledger with debt graph simplification.
+- [VanguarDZ](https://github.com/Shreeprasandh/vanguardz): Real-time co-op cyberpunk typing shooter built with HTML5 Canvas & WebSockets.
+- [Project EGO](https://github.com/Shreeprasandh/ego): Web-first 360-degree infinite kinetic flight simulator & procedural skimming runner.
+
+## Published Book & Original Music
+- **The Cursed Devil who was Blessed** (Book published by Kaizzcer / Shreeprasandh K):
+  - Amazon India: https://www.amazon.in/Cursed-Devil-who-was-Blessed/dp/B0GVSDDLTD
+  - Flipkart: https://www.flipkart.com/cursed-devil-blessed/p/itm5666c2d360847
+  - NotionPress: https://notionpress.com/in/read/the-cursed-devil-who-was-blessed/
+- **Sonics / Original Acoustic Compositions** (Lyricist: Shreeprasandh K):
+  - *Vizhiyin Eeram (விழியின் ஈரம்)* — Acoustic Indie Melody
+  - *Pillow Held Tight* — Acoustic Ballad
