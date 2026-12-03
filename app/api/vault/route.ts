@@ -17,9 +17,9 @@ export async function GET() {
         "Cache-Control": "public, max-age=86400, s-maxage=86400, stale-while-revalidate=604800",
       },
     });
-  } catch (error) {
+  } catch {
     return NextResponse.json(
-      { error: "Failed to load vault graph data", details: String(error) },
+      { error: "Failed to load vault graph data" },
       { status: 500 }
     );
   }

@@ -17,7 +17,7 @@
 - [LynDesk](https://lyndesk.tech): All-in-One Engineering Workstation for Hackathons, AI Study & Verified Developer Portfolios (Next.js 16, Supabase Realtime, Gemini AI).
 - **Rakthro**: Healthcare logistics and medical coordination platform for blood/organ donors and chronic care analysis.
 - **SentinelMRO**: Decentralized edge platform for aviation MRO, predictive remaining useful life (RUL), and immutable audit ledgers.
-- **Luna Living Neural Brain**: Custom interactive 3D knowledge and memory graph (`vault-graph.json`, 298+ active nodes, 756 synaptic links across 5 clusters).
+- **Luna Living Neural Brain**: Custom interactive 3D knowledge and memory graph (`vault-graph.json`, 326 active nodes, 775 synaptic links across 5 clusters).
 
 ## Experiments & Open Source Repositories
 - [AirSync](https://github.com/Shreeprasandh/airsync): Autonomous fleet availability & predictive maintenance platform.

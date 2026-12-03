@@ -1,15 +1,15 @@
 {
   "stats": {
-    "totalNotes": 300,
-    "totalEdges": 787,
+    "totalNotes": 326,
+    "totalEdges": 775,
     "categories": {
-      "hub": 11,
+      "hub": 9,
       "projects": 51,
-      "architecture": 17,
-      "skills": 217,
+      "architecture": 18,
+      "skills": 244,
       "ideas": 4
     },
-    "generatedAt": "2026-11-06T01:56:06.842Z"
+    "generatedAt": "2026-12-03T08:49:51.427Z"
   },
   "nodes": [
     {
@@ -40,11 +40,28 @@
         "galaxy_center"
       ],
       "excerpt": "",
-      "linksCount": 28,
-      "backlinksCount": 24,
-      "val": 18,
-      "vitality": 0.45,
+      "linksCount": 21,
+      "backlinksCount": 16,
+      "val": 16.38,
+      "vitality": 0.25,
       "phase": 5.989576127413736
+    },
+    {
+      "id": "00_Inbox/Luna_Inbox",
+      "name": "Voice Telemetry Inbox",
+      "path": "inbox/luna-inbox",
+      "category": "hub",
+      "tags": [
+        "inbox",
+        "luna_telephony",
+        "raw_capture"
+      ],
+      "excerpt": "",
+      "linksCount": 0,
+      "backlinksCount": 1,
+      "val": 5.2,
+      "vitality": 0.25,
+      "phase": 4.7557342970123155
     },
     {
       "id": "01_Directives_&_Persona/Directives",
@@ -57,28 +74,10 @@
       ],
       "excerpt": "",
       "linksCount": 4,
-      "backlinksCount": 11,
-      "val": 11.52,
-      "vitality": 0.45,
+      "backlinksCount": 8,
+      "val": 10.62,
+      "vitality": 0.15,
       "phase": 4.672099793018358
-    },
-    {
-      "id": "01_Directives_&_Persona/Episodic_Memory_Ledger",
-      "name": "Episodic Memory",
-      "path": "directives-&-persona/episodic-memory-ledger",
-      "category": "hub",
-      "tags": [
-        "memory",
-        "observations",
-        "telemetry",
-        "history"
-      ],
-      "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 1,
-      "val": 7.4,
-      "vitality": 1,
-      "phase": 5.681682749054688
     },
     {
       "id": "01_Directives_&_Persona/Heuristics",
@@ -94,7 +93,7 @@
       "linksCount": 3,
       "backlinksCount": 2,
       "val": 7.92,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.8007287519029442
     },
     {
@@ -109,10 +108,10 @@
         "history"
       ],
       "excerpt": "",
-      "linksCount": 2,
+      "linksCount": 3,
       "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "val": 7.92,
+      "vitality": 0.25,
       "phase": 3.0803265913139657
     },
     {
@@ -129,7 +128,7 @@
       "linksCount": 7,
       "backlinksCount": 4,
       "val": 10.3,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 1.8371801105621486
     },
     {
@@ -145,41 +144,8 @@
       "linksCount": 3,
       "backlinksCount": 1,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.48350819584056176
-    },
-    {
-      "id": "01_Directives_&_Persona/Sir_Preferences_Catalog_106",
-      "name": "Cognitive Architecture Codex",
-      "path": "directives/cognitive-architecture",
-      "category": "hub",
-      "tags": [
-        "architecture",
-        "memory"
-      ],
-      "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 0,
-      "val": 6.81,
-      "vitality": 1,
-      "phase": 1.6835749862869156
-    },
-    {
-      "id": "01_Directives_&_Persona/Strategic_Heuristics_Matrix",
-      "name": "Strategic Matrix",
-      "path": "directives-&-persona/strategic-heuristics-matrix",
-      "category": "hub",
-      "tags": [
-        "heuristics",
-        "decision_making",
-        "architecture"
-      ],
-      "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 1,
-      "val": 7.4,
-      "vitality": 1,
-      "phase": 2.2879366875885268
     },
     {
       "id": "01_Directives_&_Persona/Workstation",
@@ -198,7 +164,7 @@
       "linksCount": 3,
       "backlinksCount": 2,
       "val": 7.92,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 1.029887535777808
     },
     {
@@ -215,7 +181,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.5034091880300491
     },
     {
@@ -234,7 +200,7 @@
       "linksCount": 12,
       "backlinksCount": 12,
       "val": 13.78,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 2.6836390980466103
     },
     {
@@ -251,7 +217,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.964905451224812
     },
     {
@@ -268,7 +234,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.5607402738124591
     },
     {
@@ -287,7 +253,7 @@
       "linksCount": 7,
       "backlinksCount": 7,
       "val": 11.23,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 0.8734163702251978
     },
     {
@@ -304,13 +270,13 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.7769131851162752
     },
     {
-      "id": "10_Projects/Luna",
+      "id": "10_Projects/Luna_Project",
       "name": "Luna",
-      "path": "projects/luna",
+      "path": "projects/luna-project",
       "category": "projects",
       "tags": [
         "project",
@@ -321,8 +287,8 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
-      "phase": 2.0883325990252817
+      "vitality": 0.25,
+      "phase": 4.47499101936769
     },
     {
       "id": "10_Projects/Master_Notebooks/ANAR MSN",
@@ -334,7 +300,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 4.176829787871767
     },
     {
@@ -347,7 +313,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 3.702253086750112
     },
     {
@@ -360,7 +326,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 2.8977866132096373
     },
     {
@@ -373,7 +339,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.3343113040126415
     },
     {
@@ -386,7 +352,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 3.4404299395879683
     },
     {
@@ -399,7 +365,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 2.7606419880589526
     },
     {
@@ -412,7 +378,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 3.8358787107142076
     },
     {
@@ -425,7 +391,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 3.6734333902501923
     },
     {
@@ -438,7 +404,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 2.1737396287545976
     },
     {
@@ -451,7 +417,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 5.4567095873935525
     },
     {
@@ -464,7 +430,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 4.710199643461758
     },
     {
@@ -477,7 +443,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 3.2980881718805772
     },
     {
@@ -490,7 +456,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 5.59971137671656
     },
     {
@@ -503,7 +469,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 4.986872889258169
     },
     {
@@ -516,7 +482,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 1.0854166484247163
     },
     {
@@ -535,7 +501,7 @@
       "linksCount": 6,
       "backlinksCount": 6,
       "val": 10.62,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 3.761159222765261
     },
     {
@@ -553,7 +519,7 @@
       "linksCount": 10,
       "backlinksCount": 10,
       "val": 12.84,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.6776183700461031
     },
     {
@@ -568,9 +534,9 @@
       ],
       "excerpt": "",
       "linksCount": 5,
-      "backlinksCount": 7,
-      "val": 10.62,
-      "vitality": 0.45,
+      "backlinksCount": 6,
+      "val": 10.3,
+      "vitality": 0.15,
       "phase": 1.7290332589928514
     },
     {
@@ -587,7 +553,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.382065292680872
     },
     {
@@ -604,7 +570,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.9062396866086315
     },
     {
@@ -621,7 +587,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.614498920484036
     },
     {
@@ -638,7 +604,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.15521010360183
     },
     {
@@ -655,7 +621,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.283372639086041
     },
     {
@@ -672,7 +638,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.13907768066217246
     },
     {
@@ -689,7 +655,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.0796678650232963
     },
     {
@@ -706,7 +672,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.007010442535258
     },
     {
@@ -723,7 +689,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.885877337829845
     },
     {
@@ -740,7 +706,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.3880733125324336
     },
     {
@@ -757,7 +723,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.036410569302413
     },
     {
@@ -774,7 +740,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.5728117701180102
     },
     {
@@ -792,7 +758,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.17610324015864198
     },
     {
@@ -809,7 +775,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.5586788606649056
     },
     {
@@ -826,7 +792,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 1.2650114433860005
     },
     {
@@ -844,7 +810,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.076515038493881
     },
     {
@@ -861,7 +827,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.1674306134579455
     },
     {
@@ -878,7 +844,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.2173845983655713
     },
     {
@@ -895,7 +861,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.812613462595675
     },
     {
@@ -912,7 +878,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.9777928355443615
     },
     {
@@ -929,7 +895,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 2.1316939438336395
     },
     {
@@ -946,7 +912,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.5192160066359301
     },
     {
@@ -963,7 +929,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.755051420470188
     },
     {
@@ -980,7 +946,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.831256094932732
     },
     {
@@ -997,7 +963,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.2588054172885745
     },
     {
@@ -1014,7 +980,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.3331795135876239
     },
     {
@@ -1032,9 +998,9 @@
       ],
       "excerpt": "",
       "linksCount": 3,
-      "backlinksCount": 0,
-      "val": 6.81,
-      "vitality": 0.45,
+      "backlinksCount": 1,
+      "val": 7.4,
+      "vitality": 0.25,
       "phase": 6.2511534312555925
     },
     {
@@ -1050,9 +1016,9 @@
       ],
       "excerpt": "",
       "linksCount": 3,
-      "backlinksCount": 3,
-      "val": 8.39,
-      "vitality": 0.45,
+      "backlinksCount": 2,
+      "val": 7.92,
+      "vitality": 0.25,
       "phase": 5.362280710847095
     },
     {
@@ -1069,10 +1035,10 @@
         "chains"
       ],
       "excerpt": "",
-      "linksCount": 4,
-      "backlinksCount": 2,
+      "linksCount": 5,
+      "backlinksCount": 1,
       "val": 8.39,
-      "vitality": 0.75,
+      "vitality": 0.25,
       "phase": 1.545528919611149
     },
     {
@@ -1092,7 +1058,7 @@
       "linksCount": 4,
       "backlinksCount": 1,
       "val": 7.92,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.935316801966138
     },
     {
@@ -1111,7 +1077,7 @@
       "linksCount": 5,
       "backlinksCount": 5,
       "val": 9.96,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 2.5978460359087503
     },
     {
@@ -1129,9 +1095,9 @@
       ],
       "excerpt": "",
       "linksCount": 7,
-      "backlinksCount": 2,
-      "val": 9.6,
-      "vitality": 0.45,
+      "backlinksCount": 1,
+      "val": 9.22,
+      "vitality": 0.25,
       "phase": 5.582563437338914
     },
     {
@@ -1147,9 +1113,9 @@
       ],
       "excerpt": "",
       "linksCount": 4,
-      "backlinksCount": 5,
-      "val": 9.6,
-      "vitality": 0.45,
+      "backlinksCount": 4,
+      "val": 9.22,
+      "vitality": 0.25,
       "phase": 5.048972829719776
     },
     {
@@ -1167,9 +1133,9 @@
       ],
       "excerpt": "",
       "linksCount": 12,
-      "backlinksCount": 6,
-      "val": 12.33,
-      "vitality": 0.45,
+      "backlinksCount": 4,
+      "val": 11.8,
+      "vitality": 0.25,
       "phase": 1.3171457745266746
     },
     {
@@ -1184,9 +1150,9 @@
       ],
       "excerpt": "",
       "linksCount": 10,
-      "backlinksCount": 8,
-      "val": 12.33,
-      "vitality": 0.45,
+      "backlinksCount": 10,
+      "val": 12.84,
+      "vitality": 0.25,
       "phase": 5.5799251587046825
     },
     {
@@ -1205,7 +1171,7 @@
       "linksCount": 5,
       "backlinksCount": 5,
       "val": 9.96,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 4.110845298225675
     },
     {
@@ -1220,9 +1186,9 @@
       ],
       "excerpt": "",
       "linksCount": 1,
-      "backlinksCount": 8,
-      "val": 9.6,
-      "vitality": 0.45,
+      "backlinksCount": 7,
+      "val": 9.22,
+      "vitality": 0.15,
       "phase": 3.185723635307974
     },
     {
@@ -1238,9 +1204,9 @@
       ],
       "excerpt": "",
       "linksCount": 4,
-      "backlinksCount": 9,
-      "val": 10.93,
-      "vitality": 0.45,
+      "backlinksCount": 6,
+      "val": 9.96,
+      "vitality": 0.25,
       "phase": 2.612506679276066
     },
     {
@@ -1257,7 +1223,7 @@
       "linksCount": 2,
       "backlinksCount": 7,
       "val": 9.6,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 5.209450470882585
     },
     {
@@ -1273,9 +1239,9 @@
       ],
       "excerpt": "",
       "linksCount": 6,
-      "backlinksCount": 36,
-      "val": 17.26,
-      "vitality": 0.75,
+      "backlinksCount": 20,
+      "val": 14.22,
+      "vitality": 0.25,
       "phase": 2.6540541762889163
     },
     {
@@ -1291,9 +1257,9 @@
       ],
       "excerpt": "",
       "linksCount": 3,
-      "backlinksCount": 7,
-      "val": 9.96,
-      "vitality": 0.45,
+      "backlinksCount": 6,
+      "val": 9.6,
+      "vitality": 0.25,
       "phase": 2.0292979697035443
     },
     {
@@ -1308,11 +1274,24 @@
         "egm"
       ],
       "excerpt": "",
-      "linksCount": 5,
+      "linksCount": 6,
       "backlinksCount": 2,
-      "val": 8.82,
-      "vitality": 0.45,
+      "val": 9.22,
+      "vitality": 0.25,
       "phase": 0.21863205987644074
+    },
+    {
+      "id": "20_Architecture/VAULT_GIT_MANIFEST",
+      "name": "Skill Registry Manifest",
+      "path": "architecture/vault-git-manifest",
+      "category": "architecture",
+      "tags": [],
+      "excerpt": "",
+      "linksCount": 2,
+      "backlinksCount": 2,
+      "val": 7.4,
+      "vitality": 0.25,
+      "phase": 0.5000076110506285
     },
     {
       "id": "20_Architecture/Watcher",
@@ -1326,28 +1305,61 @@
       ],
       "excerpt": "",
       "linksCount": 6,
-      "backlinksCount": 5,
-      "val": 10.3,
-      "vitality": 0.45,
+      "backlinksCount": 6,
+      "val": 10.62,
+      "vitality": 0.25,
       "phase": 3.510909836838653
     },
     {
-      "id": "30_Knowledge/AI",
-      "name": "AI",
-      "path": "knowledge/ai",
+      "id": "30_Knowledge/3D & Hardware",
+      "name": "3D & Hardware",
+      "path": "knowledge/3d & hardware",
       "category": "skills",
       "tags": [
-        "hub",
-        "domain",
-        "knowledge",
-        "ai"
+        "hub"
       ],
       "excerpt": "",
-      "linksCount": 21,
-      "backlinksCount": 21,
-      "val": 17.26,
-      "vitality": 0.75,
-      "phase": 1.0136971934116425
+      "linksCount": 50,
+      "backlinksCount": 50,
+      "val": 18,
+      "vitality": 0.25,
+      "phase": 2.814741700639673
+    },
+    {
+      "id": "30_Knowledge/AI & ML",
+      "name": "AI & ML",
+      "path": "knowledge/ai & ml",
+      "category": "skills",
+      "tags": [
+        "hub"
+      ],
+      "excerpt": "",
+      "linksCount": 15,
+      "backlinksCount": 19,
+      "val": 15.83,
+      "vitality": 1,
+      "phase": 4.482744709823066
+    },
+    {
+      "id": "30_Knowledge/AI_Tools_And_Agentic_SOTA_2026",
+      "name": "AI Tools and Agentic SOTA Index 2026",
+      "path": "knowledge/ai-tools-and-agentic-sota-2026",
+      "category": "skills",
+      "tags": [
+        "knowledge",
+        "sota",
+        "ai-agents",
+        "tools",
+        "3d",
+        "hardware",
+        "creative-coding"
+      ],
+      "excerpt": "",
+      "linksCount": 4,
+      "backlinksCount": 1,
+      "val": 7.92,
+      "vitality": 0.25,
+      "phase": 5.725980960031927
     },
     {
       "id": "30_Knowledge/Backend",
@@ -1361,47 +1373,41 @@
         "backend"
       ],
       "excerpt": "",
-      "linksCount": 24,
-      "backlinksCount": 23,
+      "linksCount": 50,
+      "backlinksCount": 49,
       "val": 18,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.360044822926641
     },
     {
-      "id": "30_Knowledge/Database",
-      "name": "Database",
-      "path": "knowledge/database",
+      "id": "30_Knowledge/Cloud & DevOps",
+      "name": "Cloud & DevOps",
+      "path": "knowledge/cloud & devops",
       "category": "skills",
       "tags": [
-        "hub",
-        "domain",
-        "knowledge",
-        "database"
+        "hub"
+      ],
+      "excerpt": "",
+      "linksCount": 14,
+      "backlinksCount": 15,
+      "val": 14.85,
+      "vitality": 0.25,
+      "phase": 5.165046357231959
+    },
+    {
+      "id": "30_Knowledge/Databases",
+      "name": "Databases",
+      "path": "knowledge/databases",
+      "category": "skills",
+      "tags": [
+        "hub"
       ],
       "excerpt": "",
       "linksCount": 17,
-      "backlinksCount": 15,
-      "val": 15.45,
-      "vitality": 0.45,
-      "phase": 5.048583722731909
-    },
-    {
-      "id": "30_Knowledge/DevOps",
-      "name": "DevOps",
-      "path": "knowledge/devops",
-      "category": "skills",
-      "tags": [
-        "hub",
-        "domain",
-        "knowledge",
-        "devops"
-      ],
-      "excerpt": "",
-      "linksCount": 22,
-      "backlinksCount": 22,
-      "val": 17.59,
-      "vitality": 0.45,
-      "phase": 1.5646611850788874
+      "backlinksCount": 18,
+      "val": 16.02,
+      "vitality": 0.25,
+      "phase": 4.627229106295944
     },
     {
       "id": "30_Knowledge/Frontend",
@@ -1415,29 +1421,31 @@
         "frontend"
       ],
       "excerpt": "",
-      "linksCount": 41,
-      "backlinksCount": 40,
+      "linksCount": 63,
+      "backlinksCount": 64,
       "val": 18,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.17996254612811252
     },
     {
-      "id": "30_Knowledge/Hardware",
-      "name": "Hardware",
-      "path": "knowledge/hardware",
+      "id": "30_Knowledge/GitTrend_Top_OpenSource_Index_2026",
+      "name": "GitTrend Top Open Source Index 2026",
+      "path": "knowledge/gittrend-top-opensource-index-2026",
       "category": "skills",
       "tags": [
-        "hub",
-        "domain",
         "knowledge",
-        "hardware"
+        "opensource",
+        "gittrend",
+        "github",
+        "tools",
+        "sota"
       ],
       "excerpt": "",
-      "linksCount": 16,
-      "backlinksCount": 17,
-      "val": 15.64,
-      "vitality": 0.45,
-      "phase": 5.603040203156525
+      "linksCount": 6,
+      "backlinksCount": 1,
+      "val": 8.82,
+      "vitality": 0.25,
+      "phase": 5.298950157051127
     },
     {
       "id": "30_Knowledge/MCP",
@@ -1453,9 +1461,9 @@
       ],
       "excerpt": "",
       "linksCount": 5,
-      "backlinksCount": 2,
-      "val": 8.82,
-      "vitality": 0.45,
+      "backlinksCount": 1,
+      "val": 8.39,
+      "vitality": 0.15,
       "phase": 5.1558202662966215
     },
     {
@@ -1473,7 +1481,7 @@
       "linksCount": 3,
       "backlinksCount": 1,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 2.3995282888260485
     },
     {
@@ -1491,7 +1499,7 @@
       "linksCount": 3,
       "backlinksCount": 1,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 0.30580932201325794
     },
     {
@@ -1506,11 +1514,29 @@
         "security"
       ],
       "excerpt": "",
-      "linksCount": 15,
-      "backlinksCount": 15,
-      "val": 15.05,
-      "vitality": 0.45,
+      "linksCount": 17,
+      "backlinksCount": 18,
+      "val": 16.02,
+      "vitality": 0.25,
       "phase": 3.191456884211828
+    },
+    {
+      "id": "30_Knowledge/Skills",
+      "name": "Skills",
+      "path": "knowledge/skills",
+      "category": "skills",
+      "tags": [
+        "skills",
+        "manifest",
+        "capabilities",
+        "tooling"
+      ],
+      "excerpt": "",
+      "linksCount": 10,
+      "backlinksCount": 17,
+      "val": 14.43,
+      "vitality": 0.25,
+      "phase": 3.0983275398318906
     },
     {
       "id": "30_Knowledge/Skills/academic-report-builder",
@@ -1526,7 +1552,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.352359778526098
     },
     {
@@ -1543,7 +1569,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 6.201229443129323
     },
     {
@@ -1560,7 +1586,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.36158782601781
     },
     {
@@ -1577,8 +1603,56 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.533350876963476
+    },
+    {
+      "id": "30_Knowledge/Skills/agent-radar",
+      "name": "Skill: agent-radar",
+      "path": "knowledge/skills/agent-radar",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "aistatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 1.43208126740187
+    },
+    {
+      "id": "30_Knowledge/Skills/agentic-avatar",
+      "name": "Skill: agentic-avatar",
+      "path": "knowledge/skills/agentic-avatar",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "aistatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 5.416784684360606
+    },
+    {
+      "id": "30_Knowledge/Skills/agentic-video-director",
+      "name": "Skill: agentic-video-director",
+      "path": "knowledge/skills/agentic-video-director",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "aistatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 2.8906871157993503
     },
     {
       "id": "30_Knowledge/Skills/agy-customizations",
@@ -1594,7 +1668,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.4178664700895722
     },
     {
@@ -1611,7 +1685,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.969875112441442
     },
     {
@@ -1628,7 +1702,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.932064033256797
     },
     {
@@ -1645,7 +1719,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.2427040724983223
     },
     {
@@ -1662,7 +1736,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.206215358031474
     },
     {
@@ -1679,7 +1753,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.200808306515618
     },
     {
@@ -1693,11 +1767,27 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 3,
-      "val": 8.39,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 5.484847512108077
+    },
+    {
+      "id": "30_Knowledge/Skills/artcraft-suite",
+      "name": "Skill: artcraft-suite",
+      "path": "knowledge/skills/artcraft-suite",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tastestatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 4.672247746749596
     },
     {
       "id": "30_Knowledge/Skills/artemis-mobile",
@@ -1713,8 +1803,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.1402940980826361
+    },
+    {
+      "id": "30_Knowledge/Skills/ascii-aesthetic",
+      "name": "Skill: ascii-aesthetic",
+      "path": "knowledge/skills/ascii-aesthetic",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tastestatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 0.6516547108748963
     },
     {
       "id": "30_Knowledge/Skills/asset-forge",
@@ -1730,7 +1836,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 6.187348836188204
     },
     {
@@ -1747,7 +1853,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 6.163985673462511
     },
     {
@@ -1764,7 +1870,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.4693409911764057
     },
     {
@@ -1781,7 +1887,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.954904468707081
     },
     {
@@ -1798,7 +1904,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.548633055183289
     },
     {
@@ -1815,7 +1921,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.464528009171819
     },
     {
@@ -1829,10 +1935,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 4.802193264112931
     },
     {
@@ -1849,7 +1955,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.016503331949104
     },
     {
@@ -1866,7 +1972,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.003524381668576
     },
     {
@@ -1880,10 +1986,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 4,
-      "val": 8.82,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 1.936609543926366
     },
     {
@@ -1900,7 +2006,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.2031672055276668
     },
     {
@@ -1917,7 +2023,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.29555586177057375
     },
     {
@@ -1932,9 +2038,9 @@
       ],
       "excerpt": "",
       "linksCount": 1,
-      "backlinksCount": 1,
-      "val": 6.11,
-      "vitality": 0.45,
+      "backlinksCount": 2,
+      "val": 6.81,
+      "vitality": 0.25,
       "phase": 5.260789489764964
     },
     {
@@ -1948,10 +2054,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 0.5381159119262985
     },
     {
@@ -1968,8 +2074,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.6103892125612562
+    },
+    {
+      "id": "30_Knowledge/Skills/capacitor-pro",
+      "name": "Skill: capacitor-pro",
+      "path": "knowledge/skills/capacitor-pro",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "frontendstatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 0.006268603427896141
     },
     {
       "id": "30_Knowledge/Skills/caveman-compress",
@@ -1985,7 +2107,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 6.145794958465217
     },
     {
@@ -2002,7 +2124,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 6.088703509659682
     },
     {
@@ -2019,8 +2141,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.4537783909751774
+    },
+    {
+      "id": "30_Knowledge/Skills/chrome-extensions",
+      "name": "Skill: chrome-extensions",
+      "path": "knowledge/skills/chrome-extensions",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "frontendstatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 3.83210593301637
     },
     {
       "id": "30_Knowledge/Skills/circular-dependency-hunter",
@@ -2036,7 +2174,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.163474067076094
     },
     {
@@ -2053,7 +2191,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.9950165215400862
     },
     {
@@ -2070,7 +2208,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.00448246681824927
     },
     {
@@ -2087,7 +2225,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.21286591184435139
     },
     {
@@ -2104,7 +2242,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.395180106889132
     },
     {
@@ -2120,10 +2258,10 @@
         "performance"
       ],
       "excerpt": "",
-      "linksCount": 3,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 7.4,
-      "vitality": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 5.365220010693836
     },
     {
@@ -2140,7 +2278,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.3667546045023755
     },
     {
@@ -2157,7 +2295,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.5580378061500892
     },
     {
@@ -2174,7 +2312,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.341417381535891
     },
     {
@@ -2188,10 +2326,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 3.7101040548738373
     },
     {
@@ -2208,7 +2346,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.758284691540253
     },
     {
@@ -2225,8 +2363,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.5294767569154504
+    },
+    {
+      "id": "30_Knowledge/Skills/context7-mcp",
+      "name": "Skill: context7-mcp",
+      "path": "knowledge/skills/context7-mcp",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tools"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 2.2071588621375384
     },
     {
       "id": "30_Knowledge/Skills/cost-telemetry",
@@ -2242,8 +2396,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.305266837230945
+    },
+    {
+      "id": "30_Knowledge/Skills/craft-anything",
+      "name": "Skill: craft-anything",
+      "path": "knowledge/skills/craft-anything",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "aistatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 0.2994306761936425
     },
     {
       "id": "30_Knowledge/Skills/crawl4ai-scraper",
@@ -2259,7 +2429,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.9064088197445802
     },
     {
@@ -2276,7 +2446,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.9543665492817075
     },
     {
@@ -2293,7 +2463,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.4324272223798823
     },
     {
@@ -2307,10 +2477,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 3.7019441687276595
     },
     {
@@ -2327,7 +2497,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.1957958596740585
     },
     {
@@ -2344,7 +2514,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.60078163797154
     },
     {
@@ -2361,8 +2531,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.0378206280665636
+    },
+    {
+      "id": "30_Knowledge/Skills/deep-live-cam",
+      "name": "Skill: deep-live-cam",
+      "path": "knowledge/skills/deep-live-cam",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "aistatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 0.87704070755758
     },
     {
       "id": "30_Knowledge/Skills/deepseek-harness",
@@ -2378,7 +2564,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.23800643549777958
     },
     {
@@ -2392,10 +2578,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 3.294775921999441
     },
     {
@@ -2410,9 +2596,9 @@
       ],
       "excerpt": "",
       "linksCount": 1,
-      "backlinksCount": 1,
-      "val": 6.11,
-      "vitality": 0.45,
+      "backlinksCount": 2,
+      "val": 6.81,
+      "vitality": 0.25,
       "phase": 5.235538385847119
     },
     {
@@ -2429,7 +2615,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.473911072005651
     },
     {
@@ -2446,7 +2632,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.281323414276003
     },
     {
@@ -2463,7 +2649,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.499349542392618
     },
     {
@@ -2480,7 +2666,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.8492998885207346
     },
     {
@@ -2497,7 +2683,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.0061693399124896
     },
     {
@@ -2514,7 +2700,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.179300667146273
     },
     {
@@ -2531,7 +2717,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.4642817878314674
     },
     {
@@ -2547,10 +2733,10 @@
         "spec"
       ],
       "excerpt": "",
-      "linksCount": 4,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 7.92,
-      "vitality": 0.75,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 5.937697699894001
     },
     {
@@ -2567,7 +2753,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.665392497589122
     },
     {
@@ -2581,10 +2767,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 3.1285318191774882
     },
     {
@@ -2601,7 +2787,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.2268653986974836
     },
     {
@@ -2618,7 +2804,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.9208344964971427
     },
     {
@@ -2635,7 +2821,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.2559603060170865
     },
     {
@@ -2652,7 +2838,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.1170262406375437
     },
     {
@@ -2669,7 +2855,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.264431981025445
     },
     {
@@ -2683,10 +2869,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 4,
-      "val": 8.39,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 3,
+      "val": 7.4,
+      "vitality": 0.25,
       "phase": 4.694221568357849
     },
     {
@@ -2703,7 +2889,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.244339316031828
     },
     {
@@ -2719,10 +2905,10 @@
         "mapping"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 0,
+      "linksCount": 1,
+      "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.584548198078379
     },
     {
@@ -2736,10 +2922,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 1.2923999252806244
     },
     {
@@ -2756,7 +2942,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.382427041456457
     },
     {
@@ -2773,7 +2959,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.035524240336761
     },
     {
@@ -2790,7 +2976,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.43975223894394455
     },
     {
@@ -2807,7 +2993,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.9453686667964005
     },
     {
@@ -2821,10 +3007,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 0.42589695943535816
     },
     {
@@ -2841,7 +3027,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.741911146990195
     },
     {
@@ -2858,7 +3044,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.791447680718168
     },
     {
@@ -2875,7 +3061,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.5463593408049117
     },
     {
@@ -2892,7 +3078,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.831176176823125
     },
     {
@@ -2907,10 +3093,10 @@
         "sessions"
       ],
       "excerpt": "",
-      "linksCount": 2,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 6.81,
-      "vitality": 0.45,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 2.5575326906118065
     },
     {
@@ -2927,7 +3113,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.8651628316354295
     },
     {
@@ -2941,10 +3127,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 0.30460131564210613
     },
     {
@@ -2961,7 +3147,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.5415810938492363
     },
     {
@@ -2976,9 +3162,9 @@
       ],
       "excerpt": "",
       "linksCount": 1,
-      "backlinksCount": 1,
-      "val": 6.11,
-      "vitality": 0.45,
+      "backlinksCount": 2,
+      "val": 6.81,
+      "vitality": 0.25,
       "phase": 4.637730917423316
     },
     {
@@ -2995,8 +3181,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.9123025066085093
+    },
+    {
+      "id": "30_Knowledge/Skills/hyperframes-video",
+      "name": "Skill: hyperframes-video",
+      "path": "knowledge/skills/hyperframes-video",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "aistatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 0.5139757017131239
     },
     {
       "id": "30_Knowledge/Skills/hyperframes",
@@ -3012,7 +3214,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.07342473945707
     },
     {
@@ -3029,7 +3231,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.5907571927895154
     },
     {
@@ -3044,10 +3246,10 @@
         "macos"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 2,
-      "val": 7.92,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 0.702673818906846
     },
     {
@@ -3064,7 +3266,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.4758162233641774
     },
     {
@@ -3081,7 +3283,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.7229559818083464
     },
     {
@@ -3098,7 +3300,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.145014956570225
     },
     {
@@ -3115,7 +3317,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.2762040752382404
     },
     {
@@ -3132,7 +3334,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.03213186350260841
     },
     {
@@ -3146,10 +3348,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 3.836327343878783
     },
     {
@@ -3166,7 +3368,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.3217887296745046
     },
     {
@@ -3181,9 +3383,9 @@
       ],
       "excerpt": "",
       "linksCount": 1,
-      "backlinksCount": 1,
-      "val": 6.11,
-      "vitality": 0.45,
+      "backlinksCount": 2,
+      "val": 6.81,
+      "vitality": 0.25,
       "phase": 3.0178877160402795
     },
     {
@@ -3197,11 +3399,27 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 4,
-      "val": 8.39,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 2.2621892946452546
+    },
+    {
+      "id": "30_Knowledge/Skills/luna-telephony",
+      "name": "Skill: luna-telephony",
+      "path": "knowledge/skills/luna-telephony",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tools"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 1.5831966957677397
     },
     {
       "id": "30_Knowledge/Skills/luna",
@@ -3217,8 +3435,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.405992256788807
+    },
+    {
+      "id": "30_Knowledge/Skills/m5-sovereign-companion",
+      "name": "Skill: m5-sovereign-companion",
+      "path": "knowledge/skills/m5-sovereign-companion",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "hardwarestatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 1.9179739780220204
     },
     {
       "id": "30_Knowledge/Skills/magika-detect",
@@ -3234,8 +3468,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.7105577334889088
+    },
+    {
+      "id": "30_Knowledge/Skills/mcp-app-development",
+      "name": "Skill: mcp-app-development",
+      "path": "knowledge/skills/mcp-app-development",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tools"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 0.251090427344434
     },
     {
       "id": "30_Knowledge/Skills/mcp-builder",
@@ -3251,7 +3501,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.9624598862919511
     },
     {
@@ -3268,8 +3518,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.8160292662558253
+    },
+    {
+      "id": "30_Knowledge/Skills/meta-astryx",
+      "name": "Skill: meta-astryx",
+      "path": "knowledge/skills/meta-astryx",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tools"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 6.164115118825513
     },
     {
       "id": "30_Knowledge/Skills/migrate-workflows",
@@ -3285,7 +3551,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.9749988371753222
     },
     {
@@ -3302,7 +3568,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.919540056208966
     },
     {
@@ -3319,8 +3585,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.835342103246584
+    },
+    {
+      "id": "30_Knowledge/Skills/modern-web-guidance",
+      "name": "Skill: modern-web-guidance",
+      "path": "knowledge/skills/modern-web-guidance",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "frontendstatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 2.7388002301823735
     },
     {
       "id": "30_Knowledge/Skills/money-printer",
@@ -3336,7 +3618,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.392863523031257
     },
     {
@@ -3353,8 +3635,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.1674053650186234
+    },
+    {
+      "id": "30_Knowledge/Skills/obscura-browser",
+      "name": "Skill: obscura-browser",
+      "path": "knowledge/skills/obscura-browser",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tools"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 0.44355602249991644
     },
     {
       "id": "30_Knowledge/Skills/obsidian-vault",
@@ -3367,10 +3665,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 6.81,
-      "vitality": 0.45,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 4.9934314467230125
     },
     {
@@ -3387,7 +3685,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.050607893670159
     },
     {
@@ -3404,7 +3702,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.6926374935096533
     },
     {
@@ -3421,7 +3719,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.335363329045446
     },
     {
@@ -3438,7 +3736,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.113263590647379
     },
     {
@@ -3455,7 +3753,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.6822299287844518
     },
     {
@@ -3472,7 +3770,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.0599105108186158
     },
     {
@@ -3489,7 +3787,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.854363594450468
     },
     {
@@ -3506,7 +3804,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 6.077983390762862
     },
     {
@@ -3520,10 +3818,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 2.4512927913909706
     },
     {
@@ -3537,10 +3835,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 3,
-      "val": 8.39,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 1.4768836806025083
     },
     {
@@ -3557,7 +3855,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.7702496992018606
     },
     {
@@ -3574,7 +3872,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.6598914852918183
     },
     {
@@ -3588,10 +3886,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 3,
-      "val": 8.39,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 5.998798300148841
     },
     {
@@ -3605,11 +3903,27 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 4.875359421838758
+    },
+    {
+      "id": "30_Knowledge/Skills/plannotator",
+      "name": "Skill: plannotator",
+      "path": "knowledge/skills/plannotator",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tools"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 3.5666799847552233
     },
     {
       "id": "30_Knowledge/Skills/playwright-e2e",
@@ -3622,10 +3936,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 5.109747696197731
     },
     {
@@ -3642,7 +3956,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.670918737381947
     },
     {
@@ -3659,7 +3973,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.050882486733511
     },
     {
@@ -3676,7 +3990,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.1038152820806268
     },
     {
@@ -3693,8 +4007,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.385855712333515
+    },
+    {
+      "id": "30_Knowledge/Skills/procedural-game-forge",
+      "name": "Skill: procedural-game-forge",
+      "path": "knowledge/skills/procedural-game-forge",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "hardwarestatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 2.2700564758932282
     },
     {
       "id": "30_Knowledge/Skills/prompt-injection-shield",
@@ -3710,7 +4040,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.754912152103641
     },
     {
@@ -3727,8 +4057,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.0906476317330975
+    },
+    {
+      "id": "30_Knowledge/Skills/reanimate-motion",
+      "name": "Skill: reanimate-motion",
+      "path": "knowledge/skills/reanimate-motion",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "frontendstatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 1.7411564353274231
     },
     {
       "id": "30_Knowledge/Skills/reasoning-effort-router",
@@ -3744,10 +4090,10 @@
         "cost"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 0,
-      "val": 6.81,
-      "vitality": 1,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 0.3440339753785363
     },
     {
@@ -3764,7 +4110,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 6.038719585172088
     },
     {
@@ -3781,7 +4127,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.3634921175257155
     },
     {
@@ -3798,7 +4144,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.3698592128477625
     },
     {
@@ -3815,10 +4161,10 @@
         "motion-graphics"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 0,
+      "linksCount": 1,
+      "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.4713257316638813
     },
     {
@@ -3835,7 +4181,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.8916240914485276
     },
     {
@@ -3852,7 +4198,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.0707526115138375
     },
     {
@@ -3869,7 +4215,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.022379630039556
     },
     {
@@ -3886,7 +4232,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.127336392167744
     },
     {
@@ -3903,7 +4249,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.055174736683906
     },
     {
@@ -3920,8 +4266,40 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.025475239813764
+    },
+    {
+      "id": "30_Knowledge/Skills/screencontrol",
+      "name": "Skill: screencontrol",
+      "path": "knowledge/skills/screencontrol",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tools"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 5.594263134297593
+    },
+    {
+      "id": "30_Knowledge/Skills/screenview",
+      "name": "Skill: screenview",
+      "path": "knowledge/skills/screenview",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tools"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 4.404418490255623
     },
     {
       "id": "30_Knowledge/Skills/sdlc-orchestrator",
@@ -3937,7 +4315,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.132721491637866
     },
     {
@@ -3951,10 +4329,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 3,
-      "val": 8.39,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 1.2462671251530393
     },
     {
@@ -3968,10 +4346,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 4.5804523794594845
     },
     {
@@ -3988,7 +4366,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.329403074245574
     },
     {
@@ -4005,7 +4383,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.207847717540111
     },
     {
@@ -4022,7 +4400,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.7028777773526601
     },
     {
@@ -4039,7 +4417,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.1284890518240545
     },
     {
@@ -4056,7 +4434,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.212283828728768
     },
     {
@@ -4070,10 +4448,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 2.686865784419708
     },
     {
@@ -4090,7 +4468,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.7422296241761672
     },
     {
@@ -4107,7 +4485,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.484644176710633
     },
     {
@@ -4124,8 +4502,37 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.003629655789548
+    },
+    {
+      "id": "30_Knowledge/Skills/split-relay",
+      "name": "split-relay",
+      "path": "knowledge/skills/split-relay",
+      "category": "skills",
+      "tags": [],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 1,
+      "phase": 4.011328922446297
+    },
+    {
+      "id": "30_Knowledge/Skills/srm_college_semester",
+      "name": "Skill: academic-planner",
+      "path": "knowledge/skills/srm-college-semester",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "tools"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 4.354063457096116
     },
     {
       "id": "30_Knowledge/Skills/stagehand-browser",
@@ -4141,7 +4548,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.8497322462686613
     },
     {
@@ -4158,7 +4565,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.1230217092665935
     },
     {
@@ -4175,7 +4582,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.4800005204754545
     },
     {
@@ -4192,7 +4599,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.943808739606284
     },
     {
@@ -4210,10 +4617,10 @@
         "security"
       ],
       "excerpt": "",
-      "linksCount": 2,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 6.81,
-      "vitality": 0.45,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 1.317162208739509
     },
     {
@@ -4227,10 +4634,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 3,
-      "val": 8.39,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 1.582109810370916
     },
     {
@@ -4247,7 +4654,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.3564770506360158
     },
     {
@@ -4263,10 +4670,10 @@
         "swarm"
       ],
       "excerpt": "",
-      "linksCount": 4,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 7.92,
-      "vitality": 0.75,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 0.9317538749700945
     },
     {
@@ -4283,7 +4690,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.990061724722597
     },
     {
@@ -4300,7 +4707,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.2720563685182515
     },
     {
@@ -4317,7 +4724,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.9506197129598775
     },
     {
@@ -4332,9 +4739,9 @@
       ],
       "excerpt": "",
       "linksCount": 1,
-      "backlinksCount": 1,
-      "val": 6.11,
-      "vitality": 0.45,
+      "backlinksCount": 2,
+      "val": 6.81,
+      "vitality": 0.25,
       "phase": 2.5150041707909283
     },
     {
@@ -4351,7 +4758,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.138550952913117
     },
     {
@@ -4368,7 +4775,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.791118156767305
     },
     {
@@ -4385,7 +4792,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.655972858891612
     },
     {
@@ -4402,7 +4809,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.547104805413684
     },
     {
@@ -4416,10 +4823,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 2.318366715482243
     },
     {
@@ -4435,10 +4842,10 @@
         "arsenal"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 0,
-      "val": 6.81,
-      "vitality": 0.75,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 0.5525030756005869
     },
     {
@@ -4452,10 +4859,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 4.890503905098488
     },
     {
@@ -4469,10 +4876,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 4.409214336816732
     },
     {
@@ -4486,10 +4893,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 5.248142284727681
     },
     {
@@ -4503,10 +4910,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 2.2562215176971363
     },
     {
@@ -4522,10 +4929,10 @@
         "forecasting"
       ],
       "excerpt": "",
-      "linksCount": 4,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 7.92,
-      "vitality": 0.75,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 1.331966125158081
     },
     {
@@ -4542,7 +4949,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.7666104927190598
     },
     {
@@ -4559,7 +4966,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.720433381605613
     },
     {
@@ -4576,7 +4983,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.538740159048973
     },
     {
@@ -4593,7 +5000,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.6489334177450234
     },
     {
@@ -4610,10 +5017,10 @@
         "baking"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 0,
-      "val": 6.81,
-      "vitality": 1,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 2.3883902302148345
     },
     {
@@ -4630,7 +5037,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.364394619700207
     },
     {
@@ -4647,7 +5054,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.1885202180324814
     },
     {
@@ -4664,7 +5071,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 2.925907733318182
     },
     {
@@ -4681,7 +5088,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.321287101045107
     },
     {
@@ -4698,8 +5105,24 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.158005081030566
+    },
+    {
+      "id": "30_Knowledge/Skills/unity-engine",
+      "name": "Skill: unity-engine",
+      "path": "knowledge/skills/unity-engine",
+      "category": "skills",
+      "tags": [
+        "skill",
+        "hardwarestatus: active"
+      ],
+      "excerpt": "",
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
+      "phase": 2.6126713289533208
     },
     {
       "id": "30_Knowledge/Skills/unreal-engine",
@@ -4715,7 +5138,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.47991582760205626
     },
     {
@@ -4732,7 +5155,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.949680868280619
     },
     {
@@ -4749,10 +5172,10 @@
         "vercel"
       ],
       "excerpt": "",
-      "linksCount": 2,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 6.81,
-      "vitality": 0.45,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 4.348034089705567
     },
     {
@@ -4769,10 +5192,10 @@
         "vercel"
       ],
       "excerpt": "",
-      "linksCount": 2,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 6.81,
-      "vitality": 0.45,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 3.2925263787324295
     },
     {
@@ -4789,7 +5212,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.30314456523459726
     },
     {
@@ -4803,10 +5226,10 @@
         "tooling"
       ],
       "excerpt": "",
-      "linksCount": 3,
-      "backlinksCount": 3,
-      "val": 8.39,
-      "vitality": 0.45,
+      "linksCount": 1,
+      "backlinksCount": 1,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 3.9913924400566927
     },
     {
@@ -4823,7 +5246,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 4.342145262166758
     },
     {
@@ -4840,7 +5263,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.4811681186549194
     },
     {
@@ -4856,10 +5279,10 @@
         "watermarks"
       ],
       "excerpt": "",
-      "linksCount": 2,
-      "backlinksCount": 0,
+      "linksCount": 1,
+      "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 1,
+      "vitality": 0.25,
       "phase": 4.323502972611875
     },
     {
@@ -4876,7 +5299,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 1.1526851069671267
     },
     {
@@ -4893,7 +5316,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.18492752476150953
     },
     {
@@ -4910,7 +5333,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 3.3763527090372465
     },
     {
@@ -4926,10 +5349,10 @@
         "weights"
       ],
       "excerpt": "",
-      "linksCount": 4,
+      "linksCount": 1,
       "backlinksCount": 1,
-      "val": 7.92,
-      "vitality": 0.75,
+      "val": 6.11,
+      "vitality": 0.25,
       "phase": 5.069025886489432
     },
     {
@@ -4946,7 +5369,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.005393995541282
     },
     {
@@ -4963,7 +5386,7 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 0.811738286002703
     },
     {
@@ -4980,26 +5403,8 @@
       "linksCount": 1,
       "backlinksCount": 1,
       "val": 6.11,
-      "vitality": 0.45,
+      "vitality": 0.25,
       "phase": 5.438246862730055
-    },
-    {
-      "id": "30_Knowledge/Skills",
-      "name": "Skills",
-      "path": "knowledge/skills",
-      "category": "skills",
-      "tags": [
-        "skills",
-        "manifest",
-        "capabilities",
-        "tooling"
-      ],
-      "excerpt": "",
-      "linksCount": 14,
-      "backlinksCount": 25,
-      "val": 16.74,
-      "vitality": 0.75,
-      "phase": 3.0983275398318906
     },
     {
       "id": "30_Knowledge/Taste",
@@ -5014,9 +5419,9 @@
       ],
       "excerpt": "",
       "linksCount": 8,
-      "backlinksCount": 9,
-      "val": 12.07,
-      "vitality": 0.45,
+      "backlinksCount": 3,
+      "val": 10.3,
+      "vitality": 0.25,
       "phase": 5.476033332729651
     },
     {
@@ -5031,10 +5436,10 @@
         "testing"
       ],
       "excerpt": "",
-      "linksCount": 13,
-      "backlinksCount": 12,
-      "val": 14,
-      "vitality": 0.75,
+      "linksCount": 20,
+      "backlinksCount": 20,
+      "val": 16.91,
+      "vitality": 0.25,
       "phase": 6.279897600598492
     },
     {
@@ -5049,10 +5454,10 @@
         "tools"
       ],
       "excerpt": "",
-      "linksCount": 48,
-      "backlinksCount": 54,
-      "val": 18,
-      "vitality": 0.75,
+      "linksCount": 8,
+      "backlinksCount": 14,
+      "val": 13.32,
+      "vitality": 0.25,
       "phase": 0.27302617525069733
     },
     {
@@ -5069,9 +5474,9 @@
       ],
       "excerpt": "",
       "linksCount": 2,
-      "backlinksCount": 2,
-      "val": 7.4,
-      "vitality": 0.45,
+      "backlinksCount": 1,
+      "val": 6.81,
+      "vitality": 0.15,
       "phase": 0.06880440914742282
     },
     {
@@ -5090,7 +5495,7 @@
       "linksCount": 3,
       "backlinksCount": 5,
       "val": 9.22,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 4.482737709987078
     },
     {
@@ -5109,7 +5514,7 @@
       "linksCount": 4,
       "backlinksCount": 4,
       "val": 9.22,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 3.239402420618068
     },
     {
@@ -5128,7 +5533,7 @@
       "linksCount": 2,
       "backlinksCount": 2,
       "val": 7.4,
-      "vitality": 0.45,
+      "vitality": 0.15,
       "phase": 0.8560980288109553
     },
     {
@@ -5145,10 +5550,10 @@
         "future-use"
       ],
       "excerpt": "",
-      "linksCount": 10,
-      "backlinksCount": 14,
-      "val": 13.78,
-      "vitality": 0.45,
+      "linksCount": 7,
+      "backlinksCount": 6,
+      "val": 10.93,
+      "vitality": 1,
       "phase": 1.609161281958067
     }
   ],
@@ -5172,6 +5577,10 @@
     {
       "source": "00_Inbox/Luna",
       "target": "00_Inbox/Heartbeat"
+    },
+    {
+      "source": "00_Inbox/Luna",
+      "target": "00_Inbox/Luna_Inbox"
     },
     {
       "source": "00_Inbox/Luna",
@@ -5239,38 +5648,6 @@
     },
     {
       "source": "00_Inbox/Luna",
-      "target": "30_Knowledge/Frontend"
-    },
-    {
-      "source": "00_Inbox/Luna",
-      "target": "30_Knowledge/Backend"
-    },
-    {
-      "source": "00_Inbox/Luna",
-      "target": "30_Knowledge/Database"
-    },
-    {
-      "source": "00_Inbox/Luna",
-      "target": "30_Knowledge/AI"
-    },
-    {
-      "source": "00_Inbox/Luna",
-      "target": "30_Knowledge/Security"
-    },
-    {
-      "source": "00_Inbox/Luna",
-      "target": "30_Knowledge/Testing"
-    },
-    {
-      "source": "00_Inbox/Luna",
-      "target": "30_Knowledge/DevOps"
-    },
-    {
-      "source": "00_Inbox/Luna",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "00_Inbox/Luna",
       "target": "50_Ideas/Incubator"
     },
     {
@@ -5298,18 +5675,6 @@
       "target": "20_Architecture/Memory"
     },
     {
-      "source": "01_Directives_&_Persona/Episodic_Memory_Ledger",
-      "target": "01_Directives_&_Persona/Directives"
-    },
-    {
-      "source": "01_Directives_&_Persona/Episodic_Memory_Ledger",
-      "target": "20_Architecture/Memory"
-    },
-    {
-      "source": "01_Directives_&_Persona/Episodic_Memory_Ledger",
-      "target": "10_Projects/Projects"
-    },
-    {
       "source": "01_Directives_&_Persona/Heuristics",
       "target": "01_Directives_&_Persona/Directives"
     },
@@ -5328,6 +5693,10 @@
     {
       "source": "01_Directives_&_Persona/Memories",
       "target": "20_Architecture/Memory"
+    },
+    {
+      "source": "01_Directives_&_Persona/Memories",
+      "target": "10_Projects/Projects"
     },
     {
       "source": "01_Directives_&_Persona/Persona",
@@ -5368,30 +5737,6 @@
     {
       "source": "01_Directives_&_Persona/Preferences",
       "target": "01_Directives_&_Persona/Memories"
-    },
-    {
-      "source": "01_Directives_&_Persona/Sir_Preferences_Catalog_106",
-      "target": "01_Directives_&_Persona/Directives"
-    },
-    {
-      "source": "01_Directives_&_Persona/Sir_Preferences_Catalog_106",
-      "target": "01_Directives_&_Persona/Strategic_Heuristics_Matrix"
-    },
-    {
-      "source": "01_Directives_&_Persona/Sir_Preferences_Catalog_106",
-      "target": "01_Directives_&_Persona/Episodic_Memory_Ledger"
-    },
-    {
-      "source": "01_Directives_&_Persona/Strategic_Heuristics_Matrix",
-      "target": "01_Directives_&_Persona/Directives"
-    },
-    {
-      "source": "01_Directives_&_Persona/Strategic_Heuristics_Matrix",
-      "target": "20_Architecture/Rules"
-    },
-    {
-      "source": "01_Directives_&_Persona/Strategic_Heuristics_Matrix",
-      "target": "20_Architecture/Monks"
     },
     {
       "source": "01_Directives_&_Persona/Workstation",
@@ -5510,11 +5855,11 @@
       "target": "10_Projects/IoT"
     },
     {
-      "source": "10_Projects/Luna",
+      "source": "10_Projects/Luna_Project",
       "target": "10_Projects/Master_Notebooks/Luna MSN"
     },
     {
-      "source": "10_Projects/Luna",
+      "source": "10_Projects/Luna_Project",
       "target": "10_Projects/Platforms"
     },
     {
@@ -5531,7 +5876,7 @@
     },
     {
       "source": "10_Projects/Master_Notebooks/Luna MSN",
-      "target": "10_Projects/Luna"
+      "target": "10_Projects/Luna_Project"
     },
     {
       "source": "10_Projects/Master_Notebooks/airsync MSN",
@@ -5635,7 +5980,7 @@
     },
     {
       "source": "10_Projects/Platforms",
-      "target": "10_Projects/Luna"
+      "target": "10_Projects/Luna_Project"
     },
     {
       "source": "10_Projects/Platforms",
@@ -5831,7 +6176,7 @@
     },
     {
       "source": "20_Architecture/Alchemists",
-      "target": "30_Knowledge/Skills/the-alchemists"
+      "target": "30_Knowledge/Tools"
     },
     {
       "source": "20_Architecture/Armorer",
@@ -5850,6 +6195,10 @@
       "target": "20_Architecture/Rules"
     },
     {
+      "source": "20_Architecture/Armorer",
+      "target": "20_Architecture/VAULT_GIT_MANIFEST"
+    },
+    {
       "source": "20_Architecture/Compute",
       "target": "00_Inbox/Luna"
     },
@@ -5859,7 +6208,7 @@
     },
     {
       "source": "20_Architecture/Compute",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Cloud & DevOps"
     },
     {
       "source": "20_Architecture/Compute",
@@ -5911,7 +6260,7 @@
     },
     {
       "source": "20_Architecture/Dumb",
-      "target": "30_Knowledge/Skills/the-dumb"
+      "target": "30_Knowledge/Tools"
     },
     {
       "source": "20_Architecture/Elders",
@@ -5927,7 +6276,7 @@
     },
     {
       "source": "20_Architecture/Elders",
-      "target": "30_Knowledge/Skills/the-elders"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "20_Architecture/Fleet",
@@ -5975,7 +6324,7 @@
     },
     {
       "source": "20_Architecture/Fleet",
-      "target": "30_Knowledge/Skills/luna-ollama"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "20_Architecture/GodFather",
@@ -6055,7 +6404,7 @@
     },
     {
       "source": "20_Architecture/Monks",
-      "target": "30_Knowledge/Skills/the-five-monks"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "20_Architecture/Protocol",
@@ -6099,7 +6448,7 @@
     },
     {
       "source": "20_Architecture/Shadows",
-      "target": "30_Knowledge/Skills/the-seven-shadows"
+      "target": "30_Knowledge/Security"
     },
     {
       "source": "20_Architecture/Subagents",
@@ -6119,6 +6468,18 @@
     },
     {
       "source": "20_Architecture/Subagents",
+      "target": "30_Knowledge/Skills"
+    },
+    {
+      "source": "20_Architecture/Subagents",
+      "target": "20_Architecture/Aether_Master_Plan"
+    },
+    {
+      "source": "20_Architecture/VAULT_GIT_MANIFEST",
+      "target": "20_Architecture/Armorer"
+    },
+    {
+      "source": "20_Architecture/VAULT_GIT_MANIFEST",
       "target": "30_Knowledge/Skills"
     },
     {
@@ -6146,88 +6507,284 @@
       "target": "20_Architecture/Rules"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/code-search"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/academic-report-builder"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/comfyui-automator"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/academic-researcher"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/crawl4ai-scraper"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/acestep-music"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/deepseek-harness"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/agentic-video-director"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/dspy-optimizer"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/audio-whisper"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/dual-model-consensus"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/audio2face-3d"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/firecrawl-agent"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/bim-craft"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/langgraph-flows"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/blender-engine"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/luna-ollama"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/brag"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/minimind-trainer"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/craft-anything"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/mlx-vision"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/deep-live-cam"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/prompt-injection-shield"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/earshot-audio"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/rag-eval"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/genoffice"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/the-elders"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/geometry-nodes-pro"
     },
     {
-      "source": "30_Knowledge/AI",
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/git-worktrees"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/handoff"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/humanizer"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/hyperframes"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/hyperframes-video"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/image-blaster"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/insomnia"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/invidious-stream"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/luna-telephony"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/m5-sovereign-companion"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/magika-detect"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/migrate-workflows"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/money-printer"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/open-higgsfield"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/openverse-media"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/pbr-texture-lab"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/plugin"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/procedural-game-forge"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/recordly-screen"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/reverse-engineer-anything"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/rig-animator"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/sdlc-orchestrator"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/skill-forge"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/social-media-agent"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/social-reach"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/srm_college_semester"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/text-to-cad"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
       "target": "30_Knowledge/Skills/timesfm-forecaster"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/torch-accelerator"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/trellis-3d"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "30_Knowledge/Skills/vllm-inference"
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/trompe-level-baker"
     },
     {
-      "source": "30_Knowledge/AI",
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/unity-engine"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/unreal-engine"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Skills/webgpu-threejs"
+    },
+    {
+      "source": "30_Knowledge/3D & Hardware",
       "target": "30_Knowledge/Skills/weight-space-programming"
     },
     {
-      "source": "30_Knowledge/AI",
+      "source": "30_Knowledge/3D & Hardware",
       "target": "30_Knowledge/Skills"
     },
     {
-      "source": "30_Knowledge/AI",
+      "source": "30_Knowledge/3D & Hardware",
+      "target": "30_Knowledge/Tools"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/deepseek-harness"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/luna-ollama"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/prompt-injection-shield"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/rag-eval"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/screencontrol"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/screenview"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/split-relay"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/the-alchemists"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/the-elders"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/the-five-monks"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/vllm-inference"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/voice-synth"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills/weknora-rag"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Skills"
+    },
+    {
+      "source": "30_Knowledge/AI & ML",
+      "target": "30_Knowledge/Tools"
+    },
+    {
+      "source": "30_Knowledge/AI_Tools_And_Agentic_SOTA_2026",
       "target": "00_Inbox/Luna"
     },
     {
-      "source": "30_Knowledge/AI",
-      "target": "20_Architecture/Rules"
+      "source": "30_Knowledge/AI_Tools_And_Agentic_SOTA_2026",
+      "target": "20_Architecture/GodFather"
+    },
+    {
+      "source": "30_Knowledge/AI_Tools_And_Agentic_SOTA_2026",
+      "target": "20_Architecture/Watcher"
+    },
+    {
+      "source": "30_Knowledge/AI_Tools_And_Agentic_SOTA_2026",
+      "target": "30_Knowledge/Tools"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/agent-radar"
     },
     {
       "source": "30_Knowledge/Backend",
@@ -6239,7 +6796,11 @@
     },
     {
       "source": "30_Knowledge/Backend",
-      "target": "30_Knowledge/Skills/better-auth"
+      "target": "30_Knowledge/Skills/ast-refactor"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/atopile-pcb"
     },
     {
       "source": "30_Knowledge/Backend",
@@ -6247,7 +6808,35 @@
     },
     {
       "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/changelog-generator"
+    },
+    {
+      "source": "30_Knowledge/Backend",
       "target": "30_Knowledge/Skills/chatwoot-support"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/chrome-extensions"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/cli-anything"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/code-mode"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/codebase-graphify"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/crawl4ai-scraper"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/d2-diagram"
     },
     {
       "source": "30_Knowledge/Backend",
@@ -6255,7 +6844,23 @@
     },
     {
       "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/find-skills"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/firecrawl-agent"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/floorplan"
+    },
+    {
+      "source": "30_Knowledge/Backend",
       "target": "30_Knowledge/Skills/graphql-nexus"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/grill-me"
     },
     {
       "source": "30_Knowledge/Backend",
@@ -6263,15 +6868,15 @@
     },
     {
       "source": "30_Knowledge/Backend",
-      "target": "30_Knowledge/Skills/harvey-outreach"
-    },
-    {
-      "source": "30_Knowledge/Backend",
       "target": "30_Knowledge/Skills/hono-api"
     },
     {
       "source": "30_Knowledge/Backend",
-      "target": "30_Knowledge/Skills/invidious-stream"
+      "target": "30_Knowledge/Skills/langgraph-flows"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/lighthouse-optimizer"
     },
     {
       "source": "30_Knowledge/Backend",
@@ -6279,7 +6884,47 @@
     },
     {
       "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/mcp-app-development"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/minimind-trainer"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/mlx-vision"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/n8n-automation"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/opencode-interpreter"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/openproject-pm"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/opentelemetry-tracing"
+    },
+    {
+      "source": "30_Knowledge/Backend",
       "target": "30_Knowledge/Skills/openwa-gateway"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/perplexity-research"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/plannotator"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/reasoning-effort-router"
     },
     {
       "source": "30_Knowledge/Backend",
@@ -6287,11 +6932,11 @@
     },
     {
       "source": "30_Knowledge/Backend",
-      "target": "30_Knowledge/Skills/social-media-agent"
+      "target": "30_Knowledge/Skills/sherlock-osint"
     },
     {
       "source": "30_Knowledge/Backend",
-      "target": "30_Knowledge/Skills/social-reach"
+      "target": "30_Knowledge/Skills/stagehand-browser"
     },
     {
       "source": "30_Knowledge/Backend",
@@ -6300,6 +6945,14 @@
     {
       "source": "30_Knowledge/Backend",
       "target": "30_Knowledge/Skills/stripe-payments"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/torch-accelerator"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/total-typescript"
     },
     {
       "source": "30_Knowledge/Backend",
@@ -6315,175 +6968,155 @@
     },
     {
       "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/Skills/xstate-machine"
+    },
+    {
+      "source": "30_Knowledge/Backend",
+      "target": "30_Knowledge/MCP"
+    },
+    {
+      "source": "30_Knowledge/Backend",
       "target": "30_Knowledge/Skills"
     },
     {
       "source": "30_Knowledge/Backend",
-      "target": "00_Inbox/Luna"
+      "target": "30_Knowledge/Tools"
     },
     {
-      "source": "30_Knowledge/Backend",
-      "target": "20_Architecture/Rules"
+      "source": "30_Knowledge/Cloud & DevOps",
+      "target": "30_Knowledge/Skills/android-skills"
     },
     {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/data-engine"
+      "source": "30_Knowledge/Cloud & DevOps",
+      "target": "30_Knowledge/Skills/artemis-mobile"
     },
     {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/drizzle-orm-sentinel"
+      "source": "30_Knowledge/Cloud & DevOps",
+      "target": "30_Knowledge/Skills/capacitor-pro"
     },
     {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/duckdb-analytics"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/elasticsearch-sentinel"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/obsidian-vault"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/pg-architect"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/pgvector-pro"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/prisma-architect"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/redis-upstash-cache"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/schema-drift-sentinel"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/supabase-rls-guard"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/synthetic-data-lab"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills/weknora-rag"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Skills"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "00_Inbox/Luna"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "30_Knowledge/Vector"
-    },
-    {
-      "source": "30_Knowledge/Database",
-      "target": "20_Architecture/Rules"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/academic-report-builder"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/academic-researcher"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
+      "source": "30_Knowledge/Cloud & DevOps",
       "target": "30_Knowledge/Skills/cloud-deploy-sentinel"
     },
     {
-      "source": "30_Knowledge/DevOps",
+      "source": "30_Knowledge/Cloud & DevOps",
       "target": "30_Knowledge/Skills/cloudflare-worker-pilot"
     },
     {
-      "source": "30_Knowledge/DevOps",
+      "source": "30_Knowledge/Cloud & DevOps",
       "target": "30_Knowledge/Skills/codespace"
     },
     {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/cost-telemetry"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/cron-watchdog"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
+      "source": "30_Knowledge/Cloud & DevOps",
       "target": "30_Knowledge/Skills/docker-lean"
     },
     {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/genoffice"
+      "source": "30_Knowledge/Cloud & DevOps",
+      "target": "30_Knowledge/Skills/expo-mobile"
     },
     {
-      "source": "30_Knowledge/DevOps",
+      "source": "30_Knowledge/Cloud & DevOps",
       "target": "30_Knowledge/Skills/github-actions-pilot"
     },
     {
-      "source": "30_Knowledge/DevOps",
+      "source": "30_Knowledge/Cloud & DevOps",
       "target": "30_Knowledge/Skills/kaggle"
     },
     {
-      "source": "30_Knowledge/DevOps",
+      "source": "30_Knowledge/Cloud & DevOps",
       "target": "30_Knowledge/Skills/kubernetes-sentinel"
     },
     {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/n8n-automation"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/openproject-pm"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/opentelemetry-tracing"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
+      "source": "30_Knowledge/Cloud & DevOps",
       "target": "30_Knowledge/Skills/orca-fleet"
     },
     {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/sdlc-orchestrator"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/sentry-observability"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
-      "target": "30_Knowledge/Skills/terraform-pilot"
-    },
-    {
-      "source": "30_Knowledge/DevOps",
+      "source": "30_Knowledge/Cloud & DevOps",
       "target": "30_Knowledge/Skills"
     },
     {
-      "source": "30_Knowledge/DevOps",
-      "target": "00_Inbox/Luna"
+      "source": "30_Knowledge/Cloud & DevOps",
+      "target": "30_Knowledge/Tools"
     },
     {
-      "source": "30_Knowledge/DevOps",
-      "target": "20_Architecture/Rules"
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/code-search"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/data-engine"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/drizzle-orm-sentinel"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/duckdb-analytics"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/elasticsearch-sentinel"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/pg-architect"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/pgvector-pro"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/posthog-analytics"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/prisma-architect"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/redis-upstash-cache"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/schema-drift-sentinel"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/supabase-postgres-best-practices"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/supabase-rls-guard"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/tanstack-query"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills/terraform-pilot"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Skills"
+    },
+    {
+      "source": "30_Knowledge/Databases",
+      "target": "30_Knowledge/Tools"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/acestep-music"
+      "target": "30_Knowledge/Skills/accessibility-auditor"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/agentic-avatar"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/agy-customizations"
     },
     {
       "source": "30_Knowledge/Frontend",
@@ -6495,7 +7128,15 @@
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/android-skills"
+      "target": "30_Knowledge/Skills/antigravity_guide"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/artcraft-suite"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/ascii-aesthetic"
     },
     {
       "source": "30_Knowledge/Frontend",
@@ -6503,11 +7144,19 @@
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/audio-whisper"
+      "target": "30_Knowledge/Skills/automation"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/brag"
+      "target": "30_Knowledge/Skills/biome-clean"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/blueprint-planner"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/brand-guidelines-enforcer"
     },
     {
       "source": "30_Knowledge/Frontend",
@@ -6515,23 +7164,55 @@
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/d2-diagram"
+      "target": "30_Knowledge/Skills/coffee"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/earshot-audio"
+      "target": "30_Knowledge/Skills/comfyui-automator"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/expo-mobile"
+      "target": "30_Knowledge/Skills/composio-toolhub"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/floorplan"
+      "target": "30_Knowledge/Skills/context7-mcp"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/csrf-cors-sentry"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/dead-code-cleaner"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/dual-model-consensus"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/elephant-goldfish"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/freedom"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/game-studio-orchestrator"
     },
     {
       "source": "30_Knowledge/Frontend",
       "target": "30_Knowledge/Skills/generative_ui"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/git-sentinel"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/godot-engine"
     },
     {
       "source": "30_Knowledge/Frontend",
@@ -6543,39 +7224,63 @@
     },
     {
       "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/harvey-outreach"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
       "target": "30_Knowledge/Skills/hydration-guard"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/hyperframes"
+      "target": "30_Knowledge/Skills/instinct-core"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/lighthouse-optimizer"
+      "target": "30_Knowledge/Skills/logo-design"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/money-printer"
+      "target": "30_Knowledge/Skills/luna"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/open-higgsfield"
+      "target": "30_Knowledge/Skills/mcp-builder"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/openverse-media"
+      "target": "30_Knowledge/Skills/meta-astryx"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/perf-pulse"
+      "target": "30_Knowledge/Skills/modern-web-guidance"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/recordly-screen"
+      "target": "30_Knowledge/Skills/obsidian-vault"
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/seo-auditor"
+      "target": "30_Knowledge/Skills/permissioned-github"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/reanimate-motion"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/remote-control"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/remotion-best-practices"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/repo-onboarding"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/run-workflow"
     },
     {
       "source": "30_Knowledge/Frontend",
@@ -6591,7 +7296,19 @@
     },
     {
       "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/tanstack-query"
+      "target": "30_Knowledge/Skills/swarm-orchestrator"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/taste-evaluator"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/the-armorer"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/the-dumb"
     },
     {
       "source": "30_Knowledge/Frontend",
@@ -6615,15 +7332,15 @@
     },
     {
       "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/vercel-react-best-practices"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Skills/vercel-react-view-transitions"
+    },
+    {
+      "source": "30_Knowledge/Frontend",
       "target": "30_Knowledge/Skills/visual-regression"
-    },
-    {
-      "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/voice-synth"
-    },
-    {
-      "source": "30_Knowledge/Frontend",
-      "target": "30_Knowledge/Skills/webgpu-threejs"
     },
     {
       "source": "30_Knowledge/Frontend",
@@ -6639,75 +7356,31 @@
     },
     {
       "source": "30_Knowledge/Frontend",
+      "target": "30_Knowledge/Tools"
+    },
+    {
+      "source": "30_Knowledge/GitTrend_Top_OpenSource_Index_2026",
+      "target": "30_Knowledge/Tools"
+    },
+    {
+      "source": "30_Knowledge/GitTrend_Top_OpenSource_Index_2026",
+      "target": "30_Knowledge/AI_Tools_And_Agentic_SOTA_2026"
+    },
+    {
+      "source": "30_Knowledge/GitTrend_Top_OpenSource_Index_2026",
       "target": "00_Inbox/Luna"
     },
     {
-      "source": "30_Knowledge/Frontend",
-      "target": "20_Architecture/Rules"
+      "source": "30_Knowledge/GitTrend_Top_OpenSource_Index_2026",
+      "target": "20_Architecture/GodFather"
     },
     {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/atopile-pcb"
+      "source": "30_Knowledge/GitTrend_Top_OpenSource_Index_2026",
+      "target": "30_Knowledge/AI & ML"
     },
     {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/audio2face-3d"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/bim-craft"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/blender-engine"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/game-studio-orchestrator"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/geometry-nodes-pro"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/godot-engine"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/image-blaster"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/pbr-texture-lab"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/rig-animator"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/text-to-cad"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/trellis-3d"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "30_Knowledge/Skills/unreal-engine"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
+      "source": "30_Knowledge/GitTrend_Top_OpenSource_Index_2026",
       "target": "30_Knowledge/Skills"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "00_Inbox/Luna"
-    },
-    {
-      "source": "30_Knowledge/Hardware",
-      "target": "20_Architecture/Rules"
     },
     {
       "source": "30_Knowledge/MCP",
@@ -6755,7 +7428,11 @@
     },
     {
       "source": "30_Knowledge/Security",
-      "target": "30_Knowledge/Skills/csrf-cors-sentry"
+      "target": "30_Knowledge/Skills/better-auth"
+    },
+    {
+      "source": "30_Knowledge/Security",
+      "target": "30_Knowledge/Skills/cron-watchdog"
     },
     {
       "source": "30_Knowledge/Security",
@@ -6763,19 +7440,19 @@
     },
     {
       "source": "30_Knowledge/Security",
+      "target": "30_Knowledge/Skills/doc-coauthor"
+    },
+    {
+      "source": "30_Knowledge/Security",
+      "target": "30_Knowledge/Skills/dspy-optimizer"
+    },
+    {
+      "source": "30_Knowledge/Security",
       "target": "30_Knowledge/Skills/hookify-sentinel"
     },
     {
       "source": "30_Knowledge/Security",
-      "target": "30_Knowledge/Skills/magika-detect"
-    },
-    {
-      "source": "30_Knowledge/Security",
       "target": "30_Knowledge/Skills/osv-scanner"
-    },
-    {
-      "source": "30_Knowledge/Security",
-      "target": "30_Knowledge/Skills/reverse-engineer-anything"
     },
     {
       "source": "30_Knowledge/Security",
@@ -6787,11 +7464,15 @@
     },
     {
       "source": "30_Knowledge/Security",
-      "target": "30_Knowledge/Skills/sherlock-osint"
+      "target": "30_Knowledge/Skills/sentry-observability"
     },
     {
       "source": "30_Knowledge/Security",
-      "target": "30_Knowledge/Skills/skillspector"
+      "target": "30_Knowledge/Skills/seo-auditor"
+    },
+    {
+      "source": "30_Knowledge/Security",
+      "target": "30_Knowledge/Skills/session-checkpoint"
     },
     {
       "source": "30_Knowledge/Security",
@@ -6803,35 +7484,87 @@
     },
     {
       "source": "30_Knowledge/Security",
+      "target": "30_Knowledge/Skills/watermark-sanitizer"
+    },
+    {
+      "source": "30_Knowledge/Security",
       "target": "30_Knowledge/Skills"
     },
     {
       "source": "30_Knowledge/Security",
-      "target": "00_Inbox/Luna"
+      "target": "30_Knowledge/Tools"
     },
     {
-      "source": "30_Knowledge/Security",
-      "target": "20_Architecture/Rules"
-    },
-    {
-      "source": "30_Knowledge/Skills/academic-report-builder",
-      "target": "30_Knowledge/DevOps"
-    },
-    {
-      "source": "30_Knowledge/Skills/academic-researcher",
-      "target": "30_Knowledge/DevOps"
-    },
-    {
-      "source": "30_Knowledge/Skills/accessibility-auditor",
-      "target": "30_Knowledge/Testing"
-    },
-    {
-      "source": "30_Knowledge/Skills/acestep-music",
+      "source": "30_Knowledge/Skills",
       "target": "30_Knowledge/Frontend"
     },
     {
+      "source": "30_Knowledge/Skills",
+      "target": "30_Knowledge/Backend"
+    },
+    {
+      "source": "30_Knowledge/Skills",
+      "target": "30_Knowledge/Databases"
+    },
+    {
+      "source": "30_Knowledge/Skills",
+      "target": "30_Knowledge/AI & ML"
+    },
+    {
+      "source": "30_Knowledge/Skills",
+      "target": "30_Knowledge/Cloud & DevOps"
+    },
+    {
+      "source": "30_Knowledge/Skills",
+      "target": "30_Knowledge/Security"
+    },
+    {
+      "source": "30_Knowledge/Skills",
+      "target": "30_Knowledge/Testing"
+    },
+    {
+      "source": "30_Knowledge/Skills",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills",
+      "target": "20_Architecture/VAULT_GIT_MANIFEST"
+    },
+    {
+      "source": "30_Knowledge/Skills",
+      "target": "30_Knowledge/GitTrend_Top_OpenSource_Index_2026"
+    },
+    {
+      "source": "30_Knowledge/Skills/academic-report-builder",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills/academic-researcher",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills/accessibility-auditor",
+      "target": "30_Knowledge/Frontend"
+    },
+    {
+      "source": "30_Knowledge/Skills/acestep-music",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills/agent-radar",
+      "target": "30_Knowledge/Backend"
+    },
+    {
+      "source": "30_Knowledge/Skills/agentic-avatar",
+      "target": "30_Knowledge/Frontend"
+    },
+    {
+      "source": "30_Knowledge/Skills/agentic-video-director",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
       "source": "30_Knowledge/Skills/agy-customizations",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/algorithmic-art",
@@ -6843,11 +7576,11 @@
     },
     {
       "source": "30_Knowledge/Skills/android-skills",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/Cloud & DevOps"
     },
     {
       "source": "30_Knowledge/Skills/antigravity_guide",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/api-contract-tester",
@@ -6858,16 +7591,16 @@
       "target": "30_Knowledge/Backend"
     },
     {
-      "source": "30_Knowledge/Skills/api-sentinel",
-      "target": "30_Knowledge/Skills/fastapi-pro"
-    },
-    {
-      "source": "30_Knowledge/Skills/api-sentinel",
-      "target": "30_Knowledge/Skills/hono-api"
+      "source": "30_Knowledge/Skills/artcraft-suite",
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/artemis-mobile",
-      "target": "30_Knowledge/Testing"
+      "target": "30_Knowledge/Cloud & DevOps"
+    },
+    {
+      "source": "30_Knowledge/Skills/ascii-aesthetic",
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/asset-forge",
@@ -6875,327 +7608,279 @@
     },
     {
       "source": "30_Knowledge/Skills/ast-refactor",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/atopile-pcb",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills/audio-whisper",
-      "target": "30_Knowledge/Frontend"
-    },
-    {
-      "source": "30_Knowledge/Skills/audio2face-3d",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills/automation",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/better-auth",
       "target": "30_Knowledge/Backend"
     },
     {
+      "source": "30_Knowledge/Skills/atopile-pcb",
+      "target": "30_Knowledge/Backend"
+    },
+    {
+      "source": "30_Knowledge/Skills/audio-whisper",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills/audio2face-3d",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills/automation",
+      "target": "30_Knowledge/Frontend"
+    },
+    {
       "source": "30_Knowledge/Skills/better-auth",
-      "target": "30_Knowledge/Skills/supabase-rls-guard"
+      "target": "30_Knowledge/Security"
     },
     {
       "source": "30_Knowledge/Skills/bim-craft",
-      "target": "30_Knowledge/Hardware"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/biome-clean",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/blender-engine",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills/blender-engine",
-      "target": "30_Knowledge/Skills/geometry-nodes-pro"
-    },
-    {
-      "source": "30_Knowledge/Skills/blender-engine",
-      "target": "30_Knowledge/Skills/pbr-texture-lab"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/blueprint-planner",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/brag",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/brand-guidelines-enforcer",
-      "target": "30_Knowledge/Taste"
-    },
-    {
-      "source": "30_Knowledge/Skills/bundle-architect",
       "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/bundle-architect",
-      "target": "30_Knowledge/Skills/perf-pulse"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/calcom-scheduler",
       "target": "30_Knowledge/Backend"
     },
     {
+      "source": "30_Knowledge/Skills/capacitor-pro",
+      "target": "30_Knowledge/Cloud & DevOps"
+    },
+    {
       "source": "30_Knowledge/Skills/caveman-compress",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Testing"
     },
     {
       "source": "30_Knowledge/Skills/changelog-generator",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/chatwoot-support",
       "target": "30_Knowledge/Backend"
     },
     {
+      "source": "30_Knowledge/Skills/chrome-extensions",
+      "target": "30_Knowledge/Backend"
+    },
+    {
       "source": "30_Knowledge/Skills/circular-dependency-hunter",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Testing"
     },
     {
       "source": "30_Knowledge/Skills/clean-architecture",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Testing"
     },
     {
       "source": "30_Knowledge/Skills/cli-anything",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/cloud-deploy-sentinel",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Cloud & DevOps"
     },
     {
       "source": "30_Knowledge/Skills/cloudflare-worker-pilot",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Cloud & DevOps"
     },
     {
       "source": "30_Knowledge/Skills/code-mode",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/code-mode",
-      "target": "20_Architecture/Rules"
-    },
-    {
-      "source": "30_Knowledge/Skills/code-mode",
-      "target": "30_Knowledge/Skills"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/code-search",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/codebase-graphify",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/codespace",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Cloud & DevOps"
     },
     {
       "source": "30_Knowledge/Skills/coffee",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/coffee",
-      "target": "30_Knowledge/Skills/insomnia"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/comfyui-automator",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/composio-toolhub",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
+    },
+    {
+      "source": "30_Knowledge/Skills/context7-mcp",
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/cost-telemetry",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Testing"
+    },
+    {
+      "source": "30_Knowledge/Skills/craft-anything",
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/crawl4ai-scraper",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/cron-watchdog",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Security"
     },
     {
       "source": "30_Knowledge/Skills/csrf-cors-sentry",
-      "target": "30_Knowledge/Security"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/cypress-e2e",
       "target": "30_Knowledge/Testing"
-    },
-    {
-      "source": "30_Knowledge/Skills/cypress-e2e",
-      "target": "30_Knowledge/Skills/vitest-fast"
     },
     {
       "source": "30_Knowledge/Skills/d2-diagram",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/data-engine",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/dead-code-cleaner",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
+    },
+    {
+      "source": "30_Knowledge/Skills/deep-live-cam",
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/deepseek-harness",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "30_Knowledge/Skills/dependency-sentinel",
       "target": "30_Knowledge/Security"
     },
     {
-      "source": "30_Knowledge/Skills/dependency-sentinel",
-      "target": "30_Knowledge/Skills/secret-sanitizer"
-    },
-    {
       "source": "30_Knowledge/Skills/doc-coauthor",
-      "target": "30_Knowledge/Taste"
+      "target": "30_Knowledge/Security"
     },
     {
       "source": "30_Knowledge/Skills/docker-lean",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Cloud & DevOps"
     },
     {
       "source": "30_Knowledge/Skills/drizzle-orm-sentinel",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/dspy-optimizer",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/Security"
     },
     {
       "source": "30_Knowledge/Skills/dual-model-consensus",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/duckdb-analytics",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/earshot-audio",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/elasticsearch-sentinel",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/elephant-goldfish",
-      "target": "30_Knowledge/Testing"
-    },
-    {
-      "source": "30_Knowledge/Skills/elephant-goldfish",
-      "target": "20_Architecture/Rules"
-    },
-    {
-      "source": "30_Knowledge/Skills/elephant-goldfish",
-      "target": "20_Architecture/Monks"
-    },
-    {
-      "source": "30_Knowledge/Skills/elephant-goldfish",
-      "target": "30_Knowledge/Skills"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/expo-mobile",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/Cloud & DevOps"
     },
     {
       "source": "30_Knowledge/Skills/fastapi-pro",
       "target": "30_Knowledge/Backend"
     },
     {
-      "source": "30_Knowledge/Skills/fastapi-pro",
-      "target": "30_Knowledge/Skills/api-sentinel"
-    },
-    {
       "source": "30_Knowledge/Skills/find-skills",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/firecrawl-agent",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/floorplan",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/freedom",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/game-studio-orchestrator",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills/generative_ui",
       "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/generative_ui",
-      "target": "30_Knowledge/Skills/google-stitch"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/genoffice",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/geo-sleuth",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/geo-sleuth",
-      "target": "50_Ideas/Remember"
+      "target": "30_Knowledge/Testing"
     },
     {
       "source": "30_Knowledge/Skills/geometry-nodes-pro",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills/geometry-nodes-pro",
-      "target": "30_Knowledge/Skills/blender-engine"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/git-sentinel",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/git-worktrees",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/github-actions-pilot",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Cloud & DevOps"
     },
     {
       "source": "30_Knowledge/Skills/godot-engine",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills/google-stitch",
       "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/google-stitch",
-      "target": "30_Knowledge/Skills/generative_ui"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/graphql-nexus",
@@ -7203,7 +7888,7 @@
     },
     {
       "source": "30_Knowledge/Skills/grill-me",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/grpc-protobuf",
@@ -7215,23 +7900,15 @@
     },
     {
       "source": "30_Knowledge/Skills/handoff",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/handoff",
-      "target": "50_Ideas/Remember"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/harvey-outreach",
-      "target": "30_Knowledge/Backend"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/hono-api",
       "target": "30_Knowledge/Backend"
-    },
-    {
-      "source": "30_Knowledge/Skills/hono-api",
-      "target": "30_Knowledge/Skills/api-sentinel"
     },
     {
       "source": "30_Knowledge/Skills/hookify-sentinel",
@@ -7239,59 +7916,51 @@
     },
     {
       "source": "30_Knowledge/Skills/humanizer",
-      "target": "30_Knowledge/Taste"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/hydration-guard",
       "target": "30_Knowledge/Frontend"
     },
     {
+      "source": "30_Knowledge/Skills/hyperframes-video",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
       "source": "30_Knowledge/Skills/hyperframes",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/image-blaster",
-      "target": "30_Knowledge/Hardware"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/insomnia",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/insomnia",
-      "target": "30_Knowledge/Skills/coffee"
-    },
-    {
-      "source": "30_Knowledge/Skills/insomnia",
-      "target": "50_Ideas/Remember"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/instinct-core",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/invidious-stream",
-      "target": "30_Knowledge/Backend"
-    },
-    {
-      "source": "30_Knowledge/Skills/kaggle",
-      "target": "30_Knowledge/DevOps"
-    },
-    {
-      "source": "30_Knowledge/Skills/kubernetes-sentinel",
-      "target": "30_Knowledge/DevOps"
-    },
-    {
-      "source": "30_Knowledge/Skills/langgraph-flows",
-      "target": "30_Knowledge/AI"
-    },
-    {
-      "source": "30_Knowledge/Skills/lighthouse-optimizer",
       "target": "30_Knowledge/Frontend"
     },
     {
+      "source": "30_Knowledge/Skills/invidious-stream",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills/kaggle",
+      "target": "30_Knowledge/Cloud & DevOps"
+    },
+    {
+      "source": "30_Knowledge/Skills/kubernetes-sentinel",
+      "target": "30_Knowledge/Cloud & DevOps"
+    },
+    {
+      "source": "30_Knowledge/Skills/langgraph-flows",
+      "target": "30_Knowledge/Backend"
+    },
+    {
       "source": "30_Knowledge/Skills/lighthouse-optimizer",
-      "target": "30_Knowledge/Skills/perf-pulse"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/livekit-webrtc",
@@ -7299,79 +7968,95 @@
     },
     {
       "source": "30_Knowledge/Skills/logo-design",
-      "target": "30_Knowledge/Taste"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/luna-ollama",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/AI & ML"
     },
     {
-      "source": "30_Knowledge/Skills/luna-ollama",
-      "target": "20_Architecture/Fleet"
+      "source": "30_Knowledge/Skills/luna-telephony",
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/luna",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
+    },
+    {
+      "source": "30_Knowledge/Skills/m5-sovereign-companion",
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/magika-detect",
-      "target": "30_Knowledge/Security"
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills/mcp-app-development",
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/mcp-builder",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/memory-leak-hunter",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Testing"
+    },
+    {
+      "source": "30_Knowledge/Skills/meta-astryx",
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/migrate-workflows",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/minimind-trainer",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/mlx-vision",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/Backend"
+    },
+    {
+      "source": "30_Knowledge/Skills/modern-web-guidance",
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/money-printer",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/n8n-automation",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Backend"
+    },
+    {
+      "source": "30_Knowledge/Skills/obscura-browser",
+      "target": "30_Knowledge/Testing"
     },
     {
       "source": "30_Knowledge/Skills/obsidian-vault",
-      "target": "10_Projects/Projects"
-    },
-    {
-      "source": "30_Knowledge/Skills/obsidian-vault",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/open-higgsfield",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/opencode-interpreter",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/openproject-pm",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/opentelemetry-tracing",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/openverse-media",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/openwa-gateway",
@@ -7379,7 +8064,7 @@
     },
     {
       "source": "30_Knowledge/Skills/orca-fleet",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Cloud & DevOps"
     },
     {
       "source": "30_Knowledge/Skills/osv-scanner",
@@ -7387,119 +8072,91 @@
     },
     {
       "source": "30_Knowledge/Skills/pbr-texture-lab",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills/pbr-texture-lab",
-      "target": "30_Knowledge/Skills/blender-engine"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/perf-pulse",
-      "target": "30_Knowledge/Frontend"
-    },
-    {
-      "source": "30_Knowledge/Skills/perf-pulse",
-      "target": "30_Knowledge/Skills/bundle-architect"
-    },
-    {
-      "source": "30_Knowledge/Skills/perf-pulse",
-      "target": "30_Knowledge/Skills/lighthouse-optimizer"
+      "target": "30_Knowledge/Testing"
     },
     {
       "source": "30_Knowledge/Skills/permissioned-github",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/perplexity-research",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/pg-architect",
-      "target": "30_Knowledge/Database"
-    },
-    {
-      "source": "30_Knowledge/Skills/pg-architect",
-      "target": "30_Knowledge/Skills/supabase-rls-guard"
-    },
-    {
-      "source": "30_Knowledge/Skills/pg-architect",
-      "target": "30_Knowledge/Skills/pgvector-pro"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/pgvector-pro",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/Databases"
     },
     {
-      "source": "30_Knowledge/Skills/pgvector-pro",
-      "target": "30_Knowledge/Skills/pg-architect"
+      "source": "30_Knowledge/Skills/plannotator",
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/playwright-e2e",
       "target": "30_Knowledge/Testing"
     },
     {
-      "source": "30_Knowledge/Skills/playwright-e2e",
-      "target": "30_Knowledge/Skills/vitest-fast"
-    },
-    {
       "source": "30_Knowledge/Skills/plugin",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/posthog-analytics",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/pr-review-copilot",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Testing"
     },
     {
       "source": "30_Knowledge/Skills/prisma-architect",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/Databases"
+    },
+    {
+      "source": "30_Knowledge/Skills/procedural-game-forge",
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/prompt-injection-shield",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "30_Knowledge/Skills/rag-eval",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/AI & ML"
     },
     {
-      "source": "30_Knowledge/Skills/reasoning-effort-router",
-      "target": "30_Knowledge/AI"
-    },
-    {
-      "source": "30_Knowledge/Skills/reasoning-effort-router",
-      "target": "30_Knowledge/Skills/luna-ollama"
-    },
-    {
-      "source": "30_Knowledge/Skills/reasoning-effort-router",
-      "target": "30_Knowledge/Skills"
-    },
-    {
-      "source": "30_Knowledge/Skills/recordly-screen",
+      "source": "30_Knowledge/Skills/reanimate-motion",
       "target": "30_Knowledge/Frontend"
     },
     {
+      "source": "30_Knowledge/Skills/reasoning-effort-router",
+      "target": "30_Knowledge/Backend"
+    },
+    {
+      "source": "30_Knowledge/Skills/recordly-screen",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
       "source": "30_Knowledge/Skills/redis-upstash-cache",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/remote-control",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/remotion-best-practices",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/remotion-best-practices",
-      "target": "50_Ideas/Remember"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/repo-onboarding",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/resend-email",
@@ -7507,55 +8164,51 @@
     },
     {
       "source": "30_Knowledge/Skills/reverse-engineer-anything",
-      "target": "30_Knowledge/Security"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/rig-animator",
-      "target": "30_Knowledge/Hardware"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/run-workflow",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/schema-drift-sentinel",
-      "target": "30_Knowledge/Database"
-    },
-    {
-      "source": "30_Knowledge/Skills/sdlc-orchestrator",
-      "target": "30_Knowledge/DevOps"
-    },
-    {
-      "source": "30_Knowledge/Skills/secret-sanitizer",
-      "target": "30_Knowledge/Security"
-    },
-    {
-      "source": "30_Knowledge/Skills/secret-sanitizer",
-      "target": "30_Knowledge/Skills/dependency-sentinel"
-    },
-    {
-      "source": "30_Knowledge/Skills/secret-sanitizer",
-      "target": "30_Knowledge/Skills/security-auditor"
-    },
-    {
-      "source": "30_Knowledge/Skills/security-auditor",
-      "target": "30_Knowledge/Security"
-    },
-    {
-      "source": "30_Knowledge/Skills/security-auditor",
-      "target": "30_Knowledge/Skills/secret-sanitizer"
-    },
-    {
-      "source": "30_Knowledge/Skills/sentry-observability",
-      "target": "30_Knowledge/DevOps"
-    },
-    {
-      "source": "30_Knowledge/Skills/seo-auditor",
       "target": "30_Knowledge/Frontend"
     },
     {
+      "source": "30_Knowledge/Skills/schema-drift-sentinel",
+      "target": "30_Knowledge/Databases"
+    },
+    {
+      "source": "30_Knowledge/Skills/screencontrol",
+      "target": "30_Knowledge/AI & ML"
+    },
+    {
+      "source": "30_Knowledge/Skills/screenview",
+      "target": "30_Knowledge/AI & ML"
+    },
+    {
+      "source": "30_Knowledge/Skills/sdlc-orchestrator",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills/secret-sanitizer",
+      "target": "30_Knowledge/Security"
+    },
+    {
+      "source": "30_Knowledge/Skills/security-auditor",
+      "target": "30_Knowledge/Security"
+    },
+    {
+      "source": "30_Knowledge/Skills/sentry-observability",
+      "target": "30_Knowledge/Security"
+    },
+    {
+      "source": "30_Knowledge/Skills/seo-auditor",
+      "target": "30_Knowledge/Security"
+    },
+    {
       "source": "30_Knowledge/Skills/session-checkpoint",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Security"
     },
     {
       "source": "30_Knowledge/Skills/shadcn-ui",
@@ -7563,31 +8216,35 @@
     },
     {
       "source": "30_Knowledge/Skills/sherlock-osint",
-      "target": "30_Knowledge/Security"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/skill-forge",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/skill-forge",
-      "target": "50_Ideas/Remember"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/skillspector",
-      "target": "30_Knowledge/Security"
+      "target": "30_Knowledge/Testing"
     },
     {
       "source": "30_Knowledge/Skills/social-media-agent",
-      "target": "30_Knowledge/Backend"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/social-reach",
-      "target": "30_Knowledge/Backend"
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
+      "source": "30_Knowledge/Skills/split-relay",
+      "target": "30_Knowledge/AI & ML"
+    },
+    {
+      "source": "30_Knowledge/Skills/srm_college_semester",
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/stagehand-browser",
-      "target": "30_Knowledge/Testing"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/state-sync",
@@ -7603,23 +8260,11 @@
     },
     {
       "source": "30_Knowledge/Skills/supabase-postgres-best-practices",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/supabase-postgres-best-practices",
-      "target": "50_Ideas/Remember"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/supabase-rls-guard",
-      "target": "30_Knowledge/Database"
-    },
-    {
-      "source": "30_Knowledge/Skills/supabase-rls-guard",
-      "target": "30_Knowledge/Skills/pg-architect"
-    },
-    {
-      "source": "30_Knowledge/Skills/supabase-rls-guard",
-      "target": "30_Knowledge/Skills/better-auth"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/svg-system",
@@ -7627,23 +8272,11 @@
     },
     {
       "source": "30_Knowledge/Skills/swarm-orchestrator",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/swarm-orchestrator",
-      "target": "20_Architecture/Fleet"
-    },
-    {
-      "source": "30_Knowledge/Skills/swarm-orchestrator",
-      "target": "20_Architecture/Rules"
-    },
-    {
-      "source": "30_Knowledge/Skills/swarm-orchestrator",
-      "target": "30_Knowledge/Skills"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/synthetic-data-lab",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/Testing"
     },
     {
       "source": "30_Knowledge/Skills/systematic-debugging",
@@ -7651,11 +8284,11 @@
     },
     {
       "source": "30_Knowledge/Skills/tanstack-query",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/taste-evaluator",
-      "target": "30_Knowledge/Taste"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/tdd-enforcer",
@@ -7663,7 +8296,7 @@
     },
     {
       "source": "30_Knowledge/Skills/terraform-pilot",
-      "target": "30_Knowledge/DevOps"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "30_Knowledge/Skills/test-flight",
@@ -7671,83 +8304,43 @@
     },
     {
       "source": "30_Knowledge/Skills/text-to-cad",
-      "target": "30_Knowledge/Hardware"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/the-alchemists",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/the-alchemists",
-      "target": "20_Architecture/Alchemists"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "30_Knowledge/Skills/the-armorer",
-      "target": "20_Architecture/Armorer"
-    },
-    {
-      "source": "30_Knowledge/Skills/the-armorer",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/the-armorer",
-      "target": "30_Knowledge/Skills"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/the-dumb",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/the-dumb",
-      "target": "20_Architecture/Dumb"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/the-elders",
-      "target": "30_Knowledge/AI"
-    },
-    {
-      "source": "30_Knowledge/Skills/the-elders",
-      "target": "20_Architecture/Elders"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "30_Knowledge/Skills/the-five-monks",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/the-five-monks",
-      "target": "20_Architecture/Monks"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "30_Knowledge/Skills/the-seven-shadows",
       "target": "30_Knowledge/Security"
     },
     {
-      "source": "30_Knowledge/Skills/the-seven-shadows",
-      "target": "20_Architecture/Shadows"
-    },
-    {
       "source": "30_Knowledge/Skills/timesfm-forecaster",
-      "target": "30_Knowledge/AI"
-    },
-    {
-      "source": "30_Knowledge/Skills/timesfm-forecaster",
-      "target": "20_Architecture/Rules"
-    },
-    {
-      "source": "30_Knowledge/Skills/timesfm-forecaster",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills/timesfm-forecaster",
-      "target": "30_Knowledge/Skills"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/torch-accelerator",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/total-typescript",
-      "target": "30_Knowledge/Tools"
+      "target": "30_Knowledge/Backend"
     },
     {
       "source": "30_Knowledge/Skills/trail-of-bits-audit",
@@ -7755,19 +8348,11 @@
     },
     {
       "source": "30_Knowledge/Skills/trellis-3d",
-      "target": "30_Knowledge/Hardware"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/trompe-level-baker",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills/trompe-level-baker",
-      "target": "30_Knowledge/Skills/blender-engine"
-    },
-    {
-      "source": "30_Knowledge/Skills/trompe-level-baker",
-      "target": "30_Knowledge/Skills"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/trpc-pilot",
@@ -7790,8 +8375,12 @@
       "target": "30_Knowledge/Frontend"
     },
     {
+      "source": "30_Knowledge/Skills/unity-engine",
+      "target": "30_Knowledge/3D & Hardware"
+    },
+    {
       "source": "30_Knowledge/Skills/unreal-engine",
-      "target": "30_Knowledge/Hardware"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/unslop",
@@ -7799,19 +8388,11 @@
     },
     {
       "source": "30_Knowledge/Skills/vercel-react-best-practices",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/vercel-react-best-practices",
-      "target": "50_Ideas/Remember"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/vercel-react-view-transitions",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/vercel-react-view-transitions",
-      "target": "50_Ideas/Remember"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Skills/visual-regression",
@@ -7822,32 +8403,20 @@
       "target": "30_Knowledge/Testing"
     },
     {
-      "source": "30_Knowledge/Skills/vitest-fast",
-      "target": "30_Knowledge/Skills/playwright-e2e"
-    },
-    {
-      "source": "30_Knowledge/Skills/vitest-fast",
-      "target": "30_Knowledge/Skills/cypress-e2e"
-    },
-    {
       "source": "30_Knowledge/Skills/vllm-inference",
-      "target": "30_Knowledge/AI"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "30_Knowledge/Skills/voice-synth",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "30_Knowledge/Skills/watermark-sanitizer",
       "target": "30_Knowledge/Security"
     },
     {
-      "source": "30_Knowledge/Skills/watermark-sanitizer",
-      "target": "30_Knowledge/Skills"
-    },
-    {
       "source": "30_Knowledge/Skills/webgpu-threejs",
-      "target": "30_Knowledge/Frontend"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/webhook-vault",
@@ -7859,87 +8428,19 @@
     },
     {
       "source": "30_Knowledge/Skills/weight-space-programming",
-      "target": "30_Knowledge/AI"
-    },
-    {
-      "source": "30_Knowledge/Skills/weight-space-programming",
-      "target": "20_Architecture/Rules"
-    },
-    {
-      "source": "30_Knowledge/Skills/weight-space-programming",
-      "target": "30_Knowledge/Skills/luna-ollama"
-    },
-    {
-      "source": "30_Knowledge/Skills/weight-space-programming",
-      "target": "30_Knowledge/Skills"
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Skills/weknora-rag",
-      "target": "30_Knowledge/Database"
+      "target": "30_Knowledge/AI & ML"
     },
     {
       "source": "30_Knowledge/Skills/xstate-machine",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills/yagni-enforcer",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "30_Knowledge/Frontend"
-    },
-    {
-      "source": "30_Knowledge/Skills",
       "target": "30_Knowledge/Backend"
     },
     {
-      "source": "30_Knowledge/Skills",
-      "target": "30_Knowledge/Database"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "30_Knowledge/AI"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "30_Knowledge/Security"
-    },
-    {
-      "source": "30_Knowledge/Skills",
+      "source": "30_Knowledge/Skills/yagni-enforcer",
       "target": "30_Knowledge/Testing"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "30_Knowledge/DevOps"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "30_Knowledge/Hardware"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "30_Knowledge/Taste"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "30_Knowledge/Tools"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "20_Architecture/Armorer"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "00_Inbox/Luna"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "30_Knowledge/MCP"
-    },
-    {
-      "source": "30_Knowledge/Skills",
-      "target": "20_Architecture/Rules"
     },
     {
       "source": "30_Knowledge/Taste",
@@ -7975,11 +8476,19 @@
     },
     {
       "source": "30_Knowledge/Testing",
-      "target": "30_Knowledge/Skills/accessibility-auditor"
+      "target": "30_Knowledge/Skills/caveman-compress"
     },
     {
       "source": "30_Knowledge/Testing",
-      "target": "30_Knowledge/Skills/artemis-mobile"
+      "target": "30_Knowledge/Skills/circular-dependency-hunter"
+    },
+    {
+      "source": "30_Knowledge/Testing",
+      "target": "30_Knowledge/Skills/clean-architecture"
+    },
+    {
+      "source": "30_Knowledge/Testing",
+      "target": "30_Knowledge/Skills/cost-telemetry"
     },
     {
       "source": "30_Knowledge/Testing",
@@ -7987,7 +8496,19 @@
     },
     {
       "source": "30_Knowledge/Testing",
-      "target": "30_Knowledge/Skills/elephant-goldfish"
+      "target": "30_Knowledge/Skills/geo-sleuth"
+    },
+    {
+      "source": "30_Knowledge/Testing",
+      "target": "30_Knowledge/Skills/memory-leak-hunter"
+    },
+    {
+      "source": "30_Knowledge/Testing",
+      "target": "30_Knowledge/Skills/obscura-browser"
+    },
+    {
+      "source": "30_Knowledge/Testing",
+      "target": "30_Knowledge/Skills/perf-pulse"
     },
     {
       "source": "30_Knowledge/Testing",
@@ -7995,7 +8516,15 @@
     },
     {
       "source": "30_Knowledge/Testing",
-      "target": "30_Knowledge/Skills/stagehand-browser"
+      "target": "30_Knowledge/Skills/pr-review-copilot"
+    },
+    {
+      "source": "30_Knowledge/Testing",
+      "target": "30_Knowledge/Skills/skillspector"
+    },
+    {
+      "source": "30_Knowledge/Testing",
+      "target": "30_Knowledge/Skills/synthetic-data-lab"
     },
     {
       "source": "30_Knowledge/Testing",
@@ -8015,207 +8544,47 @@
     },
     {
       "source": "30_Knowledge/Testing",
-      "target": "30_Knowledge/Skills"
-    },
-    {
-      "source": "30_Knowledge/Testing",
-      "target": "00_Inbox/Luna"
-    },
-    {
-      "source": "30_Knowledge/Testing",
-      "target": "20_Architecture/Rules"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/agy-customizations"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/antigravity_guide"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/ast-refactor"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/automation"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/biome-clean"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/blueprint-planner"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/caveman-compress"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/changelog-generator"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/circular-dependency-hunter"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/clean-architecture"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/cli-anything"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/code-mode"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/codebase-graphify"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/coffee"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/composio-toolhub"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/dead-code-cleaner"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/find-skills"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/freedom"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/git-sentinel"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/git-worktrees"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/grill-me"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/instinct-core"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/luna"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/mcp-builder"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/memory-leak-hunter"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/migrate-workflows"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/opencode-interpreter"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/permissioned-github"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/perplexity-research"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/plugin"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/posthog-analytics"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/pr-review-copilot"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/remote-control"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/repo-onboarding"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/run-workflow"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/session-checkpoint"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/skill-forge"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/swarm-orchestrator"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/the-alchemists"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/the-dumb"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/the-five-monks"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/total-typescript"
-    },
-    {
-      "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/Skills/xstate-machine"
-    },
-    {
-      "source": "30_Knowledge/Tools",
       "target": "30_Knowledge/Skills/yagni-enforcer"
     },
     {
-      "source": "30_Knowledge/Tools",
+      "source": "30_Knowledge/Testing",
       "target": "30_Knowledge/Skills"
     },
     {
-      "source": "30_Knowledge/Tools",
-      "target": "00_Inbox/Luna"
+      "source": "30_Knowledge/Testing",
+      "target": "30_Knowledge/Tools"
     },
     {
       "source": "30_Knowledge/Tools",
-      "target": "30_Knowledge/MCP"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "30_Knowledge/Tools",
-      "target": "20_Architecture/Rules"
+      "target": "30_Knowledge/Backend"
+    },
+    {
+      "source": "30_Knowledge/Tools",
+      "target": "30_Knowledge/Databases"
+    },
+    {
+      "source": "30_Knowledge/Tools",
+      "target": "30_Knowledge/AI & ML"
+    },
+    {
+      "source": "30_Knowledge/Tools",
+      "target": "30_Knowledge/Cloud & DevOps"
+    },
+    {
+      "source": "30_Knowledge/Tools",
+      "target": "30_Knowledge/Security"
+    },
+    {
+      "source": "30_Knowledge/Tools",
+      "target": "30_Knowledge/Testing"
+    },
+    {
+      "source": "30_Knowledge/Tools",
+      "target": "30_Knowledge/3D & Hardware"
     },
     {
       "source": "30_Knowledge/Vector",
@@ -8263,7 +8632,7 @@
     },
     {
       "source": "50_Ideas/Remember",
-      "target": "30_Knowledge/Skills/skill-forge"
+      "target": "30_Knowledge/Tools"
     },
     {
       "source": "50_Ideas/Remember",
@@ -8275,23 +8644,11 @@
     },
     {
       "source": "50_Ideas/Remember",
-      "target": "30_Knowledge/Skills/insomnia"
+      "target": "30_Knowledge/Frontend"
     },
     {
       "source": "50_Ideas/Remember",
-      "target": "30_Knowledge/Skills/vercel-react-best-practices"
-    },
-    {
-      "source": "50_Ideas/Remember",
-      "target": "30_Knowledge/Skills/vercel-react-view-transitions"
-    },
-    {
-      "source": "50_Ideas/Remember",
-      "target": "30_Knowledge/Skills/supabase-postgres-best-practices"
-    },
-    {
-      "source": "50_Ideas/Remember",
-      "target": "30_Knowledge/Skills/handoff"
+      "target": "30_Knowledge/Databases"
     },
     {
       "source": "50_Ideas/Remember",
