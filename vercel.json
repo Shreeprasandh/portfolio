@@ -3,6 +3,17 @@
   "framework": "nextjs",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "shreeprasandhportfolio\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://shreeprasandh.in/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
