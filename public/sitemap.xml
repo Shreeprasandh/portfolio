@@ -3,12 +3,56 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shreeprasandh.in/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://shreeprasandh.in/images/opengraph-v3.png</image:loc>
+      <image:loc>https://shreeprasandh.in/images/og-preview.png</image:loc>
       <image:title>Shreeprasandh K — Full-Stack Engineer &amp; AI Systems Developer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/shree2.webp</image:loc>
+      <image:title>Shreeprasandh K formal portrait in cream suit</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/shree1.webp</image:loc>
+      <image:title>Shreeprasandh K outdoor portrait in traditional attire</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/shree3.webp</image:loc>
+      <image:title>Shreeprasandh K editorial monochrome wall portrait</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/shree4.webp</image:loc>
+      <image:title>Shreeprasandh K casual rooftop portrait</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/lyndesk.webp</image:loc>
+      <image:title>LynDesk — Engineering Workstation &amp; Portfolio Hub by Shreeprasandh K</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/rakthro.webp</image:loc>
+      <image:title>Rakthro — Medical Coordination Platform by Shreeprasandh K</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/sentinelmro.webp</image:loc>
+      <image:title>SentinelMRO — Aviation MRO Edge Platform by Shreeprasandh K</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/exp_vanguardz.webp</image:loc>
+      <image:title>VanguarDZ — Co-op Cyberpunk Typing Shooter by Shreeprasandh K</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/leetie-screenshot.webp</image:loc>
+      <image:title>Leetie — LeetCode to GitHub Real-Time Sync by Shreeprasandh K</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/lumen.webp</image:loc>
+      <image:title>Lumen Point — Multi-Dimensional Topic Visualizer by Shreeprasandh K</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/book-cover-front.webp</image:loc>
+      <image:title>The Cursed Devil who was Blessed novel cover by Shreeprasandh K</image:title>
     </image:image>
   </url>
   <url>
@@ -19,7 +63,7 @@
   </url>
   <url>
     <loc>https://shreeprasandh.in/llms.txt</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
