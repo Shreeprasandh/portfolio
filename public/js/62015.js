@@ -588,7 +588,10 @@ D.clear(D.COLOR_BUFFER_BIT),{tex:n,fbo:o,w:e,h:t,attach(e){return D.activeTextur
         '.sticky-note-flutter-wrap'
       ].join(', ');
 
+      let lastHoverTarget = null;
       const checkHover = (target) => {
+        if (target === lastHoverTarget) return;
+        lastHoverTarget = target;
         if (!target) {
           cursorWrap.classList.remove("is-hovering");
           return;
@@ -621,13 +624,17 @@ D.clear(D.COLOR_BUFFER_BIT),{tex:n,fbo:o,w:e,h:t,attach(e){return D.activeTextur
           cursorWrap.style.opacity = "1";
         }
 
+        updatePosition(mouseX, mouseY);
         scheduleRender();
-        checkHover(e.target);
+        if (e.target !== lastHoverTarget) {
+          checkHover(e.target);
+        }
       };
 
       const onMouseLeave = () => {
         isVisible = false;
         isRunning = false;
+        lastHoverTarget = null;
         cursorWrap.style.opacity = "0";
         cursorWrap.classList.remove("is-hovering");
       };

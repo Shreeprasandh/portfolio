@@ -68,3 +68,44 @@
 | Timestamp | Council Trigger | Risk / Upside | Verdict | Next Step |
 | :--- | :--- | :---: | :---: | :--- |
 | **2026-11-10T12:12:00Z** | Full Fleet Assembly (Monks + Shadows + Elders) | 2.1 / 9.4 | **CONDITIONAL PASS** | Present brief to Sir and await execution approval. |
+| **2026-12-11T10:53:00+05:30** | Five Monks Council — ASCII Pond Fracture Section | 3.2 / 9.6 | **CONDITIONAL PASS** | Confirm audio/music, nocturnal weather, and reseal behavior with Sir before implementation. |
+| **2026-12-11T22:22:00+05:30** | Full Fleet Assembly (Monks + Alchemists) — v3 Real Crack & Wall Hole Research | 2.6 / 9.8 | **CONDITIONAL PASS** | Present unified v3 research blueprint & trade-offs to Sir for execution go-ahead. |
+
+---
+
+## 6. Full Fleet Research & Council Deliberation — v3 Realistic Wall Fracture (`2026-12-11T22:22:00+05:30`)
+
+- **Date**: 2026-12-11T22:22:00+05:30
+- **Topic**: Deep Fracture Realism, Multi-Strata Shattered Wall Cross-Section, Slit-Peeking Depth, Socket-Born Slabs & Hydrodynamic/Cistern Audio
+- **Risk Index**: **2.6 / 10** | **Upside Multiplier**: **9.8 / 10**
+- **Verdict**: `CONDITIONAL PASS -> Band-Scoped Option C (Pre-Baked Dual-Theme Normal/Height Strata + Masked Full-Aspect Slit Reveal + Rigid-Body Voronoi Collapse)`
+- **ONE Clear Next Step**: Confirm Sir's aesthetic & interaction direction (matte concrete cross-section, silent dormant Stage 0 flaw vs subtle sheen, click/drag shard peel) and begin v3 implementation across `pond-embed/{audio,index}.ts` and `public/index.html`.
+
+### Chamber & Alchemist Syntheses
+- **Alchemists (`Chronos`, `Apex`, `Prometheus`)**: Audited `v2` and identified 5 exact causes of artificiality: (1) `#pond-crack-hint` text & floating mid-air `fillText()` ASCII symbols, (2) straight 8-vertex SVG strokes warped by `preserveAspectRatio="none"`, (3) periodic ~62px sawtooth `.pond-broken-edge` outlines + straight horizontal gradient shadows, (4) pasted floating pentagon shards with thread lines and zero missing wall pockets, and (5) `LivingPond.setAspect()` lock hazard if initialized during height transition + dry un-panned Web Audio without Minnaert cavitation splash or cistern impulse reverb.
+- **Contrarian & Compute Wing (`Vorax`, `Forge`, `Executor`)**: Evaluated 4 architectures (SVG Filters, WebGL2 POM Shader, Band-Scoped Normal-Baked 2D Canvas, Three.js 3D Extruded Slabs). Hard-rejected SVG `feTurbulence` (25–80ms Safari CPU stalls), WebGL2 POM & Three.js r128/r173 additions (portfolio already runs 4 WebGL contexts; risks iOS/Safari eviction of `__themeLiquid` and breaks flat `#1B1B1B`/`#D8D3CC` blending). Caught 5 live runtime bugs: `__themeLiquid` `250ms` CSS fill lag, missing `window.lenis.resize()` on cavity expansion breaking `initStickyNameReveal()`, `4.38M px` 60fps idle `clearRect` leak, `offsetWidth` forced reflows in `triggerPageShake` breaking `.featured-heading-wrap` `sticky`, and Lenis momentum-stop touch taps.
+- **Principal & Naive Outsider (`advisor`, `outsider`)**: Diagnosed that removing all text (`#pond-crack-hint`) requires physical curiosity cues so naive users intuitively tap 3 times: keep Stage 0 quiet editorial architecture (micro-flaw + Devil Cat hover micro-creep/dust, zero neon glow), then use Clicks 1 & 2 to pry open a real behind-the-wall jagged slit where live water shimmer & muffled (`260Hz -> 780Hz`) water acoustics leak out before Click 3's monochrome sakuga collapse cascade.
+- **Quantitative Benchmarks Verified (`research/scratch/`)**:
+  - Recursive crack generation: `3,808` branching segments in `0.99 ms`.
+  - Fractal dimension calibration: outer plaster cleavage $H=0.62 \implies D=1.113$, inner concrete aggregate $H=0.45 \implies D=1.214$.
+  - Oren-Nayar normal-mapped aggregate concrete (`256×128` tileable dark + light bake): `8.47 ms` once (`128 KB`), `< 0.5 ms/frame` runtime.
+  - Zero-dependency Sutherland-Hodgman Voronoi slabs (`28` center cells): `0.592 ms`.
+  - Stereo cistern `ConvolverNode` impulse (`1.15s`): `2.06 ms` synth, `431.2 KB`; Minnaert bubble modes `190–931 Hz`.
+
+
+---
+
+## 5. Council Deliberation — ASCII Pond Fracture Reveal (2026-12-11)
+
+- **Date**: 2026-12-11T10:53:00+05:30
+- **Topic**: 3-Click Seismic Page Fracture & Embedded Full-Detail Live ASCII Koi Pond below `#creative-works`
+- **Risk Index**: **3.2 / 10** | **Upside Multiplier**: **9.6 / 10**
+- **Verdict**: `CONDITIONAL PASS`
+- **ONE Clear Next Step**: Confirm the 4 open product/audio details with Sir, then bundle `ascii-pond` into `public/js/ascii-pond.bundle.js` and wire `#pond-fracture` into `public/index.html`.
+
+### Chamber Syntheses
+- **Contrarian**: Applying shake `transform` directly on `<body>`/`main` breaks `position: fixed` overlays (`.nav`, `.sticky-name`, `.devil-cursor-wrap`) and desyncs GSAP `ScrollTrigger`. Mandate: shake non-fixed page wrappers briefly (`240–320ms` damped impulse) and reset `transform: none`; run `ScrollTrigger.refresh()` + `lenis?.resize()` after crack expansion; pause the full `1.8`-detail pond until unlocked and whenever scrolled off-screen via `IntersectionObserver`; duck/avoid clashing with `#creative-works` Sonics audio.
+- **Principal**: Bundle `ascii-pond/src/{pond,renderer,audio,math}.ts` via Vite into a standalone `public/js/ascii-pond.bundle.js` (zero HUD toggles, `detail = 1.8`, `timeMode = "live"`), matching `aether-brain.bundle.js`. Use dual top/bottom jagged SVG fracture masks matching `--_colors---background--bg` (`#1B1B1B` dark / `#D8D3CC` light) so the pond looks revealed *inside* a snapped portfolio cavity rather than a pasted card.
+- **Expansionist**: Sync nocturnal fireflies/twilight cleanly with `timeMode: "live"`; leak drifting ASCII caustic glyphs from the sealed crack and show a tiny live peek-sliver on clicks 1 & 2 before full break-open on click 3.
+- **Outsider**: Keep a whisper-quiet hover/tap micro-hint (`something beneath · tap` → `fracturing` → `one more`) so visitors realize the seam breaks open on 3 taps without adding UI clutter or toggles; guard mobile cell sizing (`>= 5px`) and `prefers-reduced-motion`.
+- **Executor**: 3-stage build — (1) procedural crack/shatter + subtle ambient zen music in `PondAudio` + library bundle export from `ascii-pond`, (2) `#pond-fracture` HTML/CSS + SVG jagged edges + ASCII leak emitter in `public/index.html`, (3) `Lenis`/`ScrollTrigger`/theme/cursor/audio-ducking integration + `npm run build` & headless Chrome verification across dark/light + mobile.

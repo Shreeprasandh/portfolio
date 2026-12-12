@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest"><script type="application/ld+json">
+<link rel="manifest" href="/site.webmanifest"><link rel="prefetch" href="/vault-embed.html?v=synapse-5" as="document"><link rel="prefetch" href="/js/aether-brain.bundle.js?v=living-synapse-4" as="script"><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -979,6 +979,7 @@ body.theme-mode-1 .cat-moon-logo-img.is-light,
   position: relative;
   z-index: 2;
   width: 100%;
+  contain: layout style paint;
   padding-top: var(--_units---u-48);
   padding-bottom: var(--_units---u-64);
   background-color: var(--_colors---background--bg);
@@ -3322,6 +3323,8 @@ body.theme-mode-light .playlist-item.is-active,
     .personal-projects-section *,
     .creative-section,
     .creative-section *,
+    .pond-fracture-section,
+    .pond-fracture-section *,
     .featured-globe,
     .featured-globe *,
     .reveal-block,
@@ -3459,6 +3462,575 @@ body.theme-mode-light .playlist-item.is-active,
     .devil-cursor-wrap {
       display: none !important;
     }
+  }
+
+  /* ============================================================
+     ASCII POND FRACTURE REVEAL (v3 PROCEDURAL WALL FRACTURE & SLIT PEEK)
+     ============================================================ */
+  .pond-fracture-section {
+    --pond-caustic: #4ccebc;
+    --pond-glint: #e1fff8;
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    background-color: var(--_colors---background--bg);
+    overflow: visible;
+  }
+
+  .pond-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* Upper & lower full-bleed surface crack canvases bleeding organically from broken rim into neighbor sections */
+  .pond-surface-canvas {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 188px;
+    pointer-events: none;
+    z-index: 6;
+    display: block;
+  }
+
+  .pond-surface-canvas.is-top {
+    top: -122px;
+  }
+
+  .pond-surface-canvas.is-bottom {
+    bottom: -122px;
+  }
+
+  /* Undisturbed seam wrapper (Stage 0); collapses cleanly into #pond-cavity once Stage >= 1 */
+  .pond-fracture-seam {
+    position: relative;
+    width: 100%;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: height 190ms cubic-bezier(0.16, 1, 0.3, 1), opacity 140ms ease;
+  }
+
+  .pond-fracture-section.is-stage-1 .pond-fracture-seam,
+  .pond-fracture-section.is-stage-2 .pond-fracture-seam,
+  .pond-fracture-section.is-broken .pond-fracture-seam {
+    height: 0;
+    overflow: hidden;
+  }
+
+  .pond-seam-canvas {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 260px;
+    pointer-events: none;
+    z-index: 5;
+    display: block;
+  }
+
+  .pond-fracture-section.is-stage-1 .pond-seam-canvas,
+  .pond-fracture-section.is-stage-2 .pond-seam-canvas {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .pond-fracture-section.is-broken .pond-seam-canvas {
+    display: none;
+    pointer-events: none;
+  }
+
+  .pond-fracture-section.is-broken .pond-fracture-trigger {
+    display: none;
+    pointer-events: none;
+  }
+
+  /* Centered directly over #pond-fracture / slit cavity so .pond-fracture-seam collapse never clips it */
+  .pond-fracture-trigger {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    z-index: 10;
+    width: min(76vw, 480px);
+    height: 44px;
+    outline: none;
+    touch-action: pan-y;
+    display: block;
+    transition: width 220ms cubic-bezier(0.16, 1, 0.3, 1), height 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .pond-fracture-section.is-stage-1 .pond-fracture-trigger {
+    width: min(90vw, 820px);
+    height: 60px;
+  }
+
+  .pond-fracture-section.is-stage-2 .pond-fracture-trigger {
+    width: min(96vw, 1280px);
+    height: 92px;
+  }
+
+  /* Revealed Aperture Window: Stage 0 = 0px, Stage 1 = 44px slit, Stage 2 = 86px fissure, Stage 3 = 76vh cavity */
+  .pond-cavity {
+    position: relative;
+    width: 100%;
+    height: 0;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
+    background: transparent;
+    transition: height 190ms cubic-bezier(0.16, 1, 0.3, 1), opacity 160ms ease;
+  }
+
+  .pond-fracture-section.is-stage-1 .pond-cavity {
+    height: 44px;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .pond-fracture-section.is-stage-2 .pond-cavity {
+    height: 86px;
+    opacity: 1;
+    visibility: visible;
+    transition: height 210ms cubic-bezier(0.16, 1, 0.3, 1), opacity 140ms ease;
+  }
+
+  .pond-fracture-section.is-broken .pond-cavity {
+    height: clamp(460px, 76vh, 760px);
+    opacity: 1;
+    visibility: visible;
+    transition: height 430ms cubic-bezier(0.16, 1, 0.3, 1), opacity 180ms ease;
+  }
+
+  /* Fixed full-height inner mount centered vertically so LivingPond never squeezes aspect on Stages 1-2 */
+  .pond-cavity-inner {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    height: clamp(460px, 76vh, 760px);
+    overflow: hidden;
+  }
+
+  .pond-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    touch-action: pan-y;
+  }
+
+  /* Dynamic masked slit overlay centered in cavity during Stages 1-2 */
+  .pond-slit-canvas {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 92px;
+    pointer-events: none;
+    z-index: 4;
+    display: block;
+    opacity: 1;
+    transition: opacity 220ms ease;
+  }
+
+  .pond-fracture-section.is-broken .pond-slit-canvas {
+    display: none;
+    pointer-events: none;
+  }
+
+  /* Baked Multi-Strata Contoured Top & Bottom Broken Wall Edges (Stage 3) */
+  .pond-edge-canvas {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 152px;
+    pointer-events: none;
+    z-index: 4;
+    display: block;
+    opacity: 0;
+    transition: opacity 140ms ease;
+  }
+
+  .pond-edge-canvas.is-top {
+    top: -1px;
+  }
+
+  .pond-edge-canvas.is-bottom {
+    bottom: -1px;
+  }
+
+  .pond-fracture-section.is-broken .pond-edge-canvas {
+    opacity: 1;
+  }
+
+  /* Subtle live caustic water-bounce light grazing damp inner rock overhang facets (Stage 3) */
+  .pond-edge-caustic {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 92px;
+    pointer-events: none;
+    z-index: 5;
+    display: block;
+    opacity: 0;
+  }
+
+  .pond-fracture-section.is-broken .pond-edge-caustic {
+    opacity: 1;
+  }
+
+  /* Rigid-body Voronoi slab collapse, impact plaster chips, dust & submerged splash canvas */
+  .pond-debris-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 6;
+    display: block;
+  }
+
+  /* Invisible tactile hit-targets aligned precisely over socket-born cantilever slabs */
+  .pond-dangling-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 7;
+  }
+
+  .pond-shard-btn {
+    position: absolute;
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    pointer-events: auto;
+    outline: none;
+    touch-action: none;
+  }
+
+  .pond-shard-btn.is-gone {
+    pointer-events: none;
+    display: none;
+  }
+
+  @media (pointer: coarse) {
+    .pond-shard-btn::after {
+      content: "";
+      position: absolute;
+      inset: -11px;
+    }
+  }
+
+  /* ============================================================
+     POND LIQUID-GLASS DUAL CORNER DOCK (Inkwell + VanguarDZ)
+     Optical config: blur 1.0px, refraction 40, ripple 0.007,
+     tint 0, edge 0.45, corner-radius 48px, max-width 750px
+     ============================================================ */
+  .pond-glass-dock {
+    position: absolute;
+    left: 24px;
+    right: 24px;
+    bottom: clamp(72px, 11vh, 88px);
+    z-index: 8;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    pointer-events: none;
+  }
+
+  .pond-glass-slot {
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translate3d(0, 16px, 0) scale(0.965);
+    transition:
+      opacity 580ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 580ms cubic-bezier(0.16, 1, 0.3, 1),
+      visibility 0s linear 580ms;
+    max-width: min(290px, calc(50% - 10px), 750px);
+    min-width: 0;
+  }
+
+  .pond-glass-slot.is-left {
+    transition-delay: 240ms, 240ms, 580ms;
+  }
+
+  .pond-glass-slot.is-right {
+    margin-left: auto;
+    transition-delay: 340ms, 340ms, 580ms;
+  }
+
+  .pond-fracture-section.is-broken .pond-glass-slot {
+    opacity: 1;
+    visibility: visible;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  .pond-fracture-section.is-broken .pond-glass-slot.is-left {
+    transition-delay: 240ms, 240ms, 0s;
+  }
+
+  .pond-fracture-section.is-broken .pond-glass-slot.is-right {
+    transition-delay: 340ms, 340ms, 0s;
+  }
+
+  @keyframes pondCardBuoyancy {
+    0%, 100% { transform: translate3d(0, 0px, 0); }
+    50% { transform: translate3d(0, -3px, 0); }
+  }
+
+  @keyframes pondHoverQuiver {
+    0% { transform: translate3d(0, -2.5px, 0) scale(1.016); }
+    18% { transform: translate3d(2.2px, -4px, 0) scale(1.022); }
+    38% { transform: translate3d(-1.8px, -1.5px, 0) scale(1.02); }
+    60% { transform: translate3d(1.1px, -3.2px, 0) scale(1.018); }
+    80% { transform: translate3d(-0.5px, -2.6px, 0) scale(1.018); }
+    100% { transform: translate3d(0, -2.5px, 0) scale(1.018); }
+  }
+
+  .pond-glass-bob {
+    pointer-events: none;
+    will-change: transform;
+  }
+
+  .pond-fracture-section.is-broken .pond-glass-bob {
+    animation: pondCardBuoyancy 5.4s ease-in-out infinite;
+  }
+
+  .pond-fracture-section.is-broken .pond-glass-slot.is-right .pond-glass-bob {
+    animation-duration: 5.9s;
+    animation-delay: -2.4s;
+  }
+
+  .pond-glass-card {
+    --pond-blur: 1px;
+    --pond-tint: 0;
+    --pond-edge: 0.45;
+    --pond-radius: 48px;
+    --pond-max-w: 750px;
+    --pg-edge: rgba(255, 255, 255, calc(0.28 * var(--pond-edge)));
+    --pg-rim: rgba(255, 255, 255, calc(0.56 * var(--pond-edge)));
+    --pg-rim-low: rgba(255, 255, 255, calc(0.18 * var(--pond-edge)));
+    --pg-glow: rgba(255, 255, 255, calc(0.16 * var(--pond-edge)));
+    --pg-sheen: rgba(255, 255, 255, calc(0.2 * var(--pond-edge)));
+    --pg-shadow: 0 12px 28px rgba(0, 0, 0, 0.38), 0 2px 6px rgba(0, 0, 0, 0.24);
+    position: relative;
+    isolation: isolate;
+    contain: layout style;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+    pointer-events: auto;
+    max-width: var(--pond-max-w);
+    padding: 11px 18px;
+    border-radius: var(--pond-radius);
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, calc(0.1 * var(--pond-tint))),
+      rgba(255, 255, 255, calc(0.03 * var(--pond-tint)))
+    );
+    border: 1px solid var(--pg-edge);
+    box-shadow:
+      inset 1px 1px 0 var(--pg-rim),
+      inset -1px -1px 0 var(--pg-rim-low),
+      inset 0 0 22px var(--pg-glow),
+      var(--pg-shadow);
+    -webkit-backdrop-filter: blur(var(--pond-blur)) saturate(180%);
+    backdrop-filter: blur(var(--pond-blur)) saturate(180%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    transition:
+      border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .pond-glass-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: linear-gradient(180deg, var(--pg-sheen), transparent 48%);
+    pointer-events: none;
+  }
+
+  .pond-glass-card:hover,
+  .pond-glass-card:focus-within {
+    --pond-edge: 0.78;
+    transform: translate3d(0, -2.5px, 0) scale(1.018);
+  }
+
+  .pond-glass-card.is-quivering {
+    animation: pondHoverQuiver 380ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .pond-glass-slot.is-right .pond-glass-card {
+    align-items: flex-end;
+    text-align: right;
+  }
+
+  .pond-glass-copy {
+    margin: 0;
+    font-size: 11.75px;
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+    color: rgba(244, 240, 232, 0.96);
+    text-shadow: 0 1px 10px rgba(0, 0, 0, 0.78), 0 0 3px rgba(0, 0, 0, 0.65);
+  }
+
+  .pond-glass-card .link-button.is-pond-cta {
+    background-color: rgba(244, 240, 232, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #F4F0E8;
+    text-decoration: none;
+    padding: 5px 12px;
+    transition:
+      background-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .pond-glass-card .link-button.is-pond-cta .p1 {
+    font-size: 11.25px;
+    line-height: 1.15;
+    color: inherit;
+  }
+
+  .pond-glass-card .link-button.is-pond-cta:hover,
+  .pond-glass-card .link-button.is-pond-cta:focus-visible {
+    background-color: #F4F0E8;
+    border-color: #F4F0E8;
+    color: #141517;
+    transform: translateY(-1px);
+  }
+
+  .pond-glass-card .link-button.is-pond-cta:focus-visible {
+    outline: 2px solid rgba(244, 240, 232, 0.65);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pond-cavity,
+    .pond-fracture-seam,
+    .pond-glass-slot,
+    .pond-glass-card {
+      transition: height 140ms ease, opacity 180ms ease;
+    }
+    .pond-fracture-section.is-broken .pond-glass-bob,
+    .pond-glass-card.is-quivering {
+      animation: none;
+    }
+  }
+
+  @media screen and (max-width: 1024px) {
+    .pond-glass-dock {
+      left: 16px;
+      right: 16px;
+      bottom: clamp(62px, 10vh, 80px);
+      gap: 12px;
+    }
+    .pond-glass-slot {
+      max-width: min(258px, calc(50% - 8px), 750px);
+    }
+    .pond-glass-card {
+      padding: 9px 14px;
+      gap: 6px;
+    }
+    .pond-glass-copy {
+      font-size: clamp(10.5px, 1.35vw, 11.5px);
+    }
+    .pond-glass-card .link-button.is-pond-cta {
+      padding: 5px 11px;
+    }
+    .pond-glass-card .link-button.is-pond-cta .p1 {
+      font-size: 10.75px;
+    }
+  }
+
+  @media screen and (max-width: 640px) {
+    .pond-glass-dock {
+      left: 12px;
+      right: 12px;
+      bottom: 58px;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 6px;
+    }
+    .pond-glass-slot,
+    .pond-glass-slot.is-right {
+      max-width: 100%;
+      margin-left: 0;
+    }
+    .pond-glass-card,
+    .pond-glass-slot.is-right .pond-glass-card {
+      padding: 7px 12px;
+      border-radius: 48px;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      gap: 8px;
+    }
+    .pond-glass-copy {
+      font-size: clamp(9.8px, 2.65vw, 11px);
+      line-height: 1.26;
+    }
+    .pond-glass-card .link-button.is-pond-cta {
+      flex-shrink: 0;
+      white-space: nowrap;
+      padding: 5px 10px;
+    }
+    .pond-glass-card .link-button.is-pond-cta .p1 {
+      font-size: 10.5px;
+    }
+  }
+
+  @media screen and (max-height: 540px) and (max-width: 960px) {
+    .pond-glass-dock {
+      bottom: 52px;
+    }
+    .pond-glass-card {
+      padding: 7px 12px;
+    }
+  }
+
+  @media screen and (max-width: 767px) {
+    .pond-surface-canvas { height: 132px; }
+    .pond-surface-canvas.is-top { top: -76px; }
+    .pond-surface-canvas.is-bottom { bottom: -76px; }
+    .pond-edge-canvas { height: 116px; }
+    .pond-fracture-section.is-stage-1 .pond-cavity { height: 36px; }
+    .pond-fracture-section.is-stage-2 .pond-cavity { height: 70px; }
+    .pond-cavity-inner,
+    .pond-fracture-section.is-broken .pond-cavity { height: clamp(380px, 68vh, 560px); }
   }
 </style></div></div><nav class="nav"><div class="nav-inner"><div data-prevent-flicker="" data-nav="grid" class="nav-grid" title="Unlock Living Neural Vault" aria-label="Unlock Living Neural Vault" role="button" tabindex="0"></div><div data-haptic="medium" data-nav="button" data-prevent-flicker="" class="nav-button" role="button" tabindex="0" aria-label="Toggle navigation menu"><div class="link-inner"><div data-link="label" data-nav="label" class="p1">Menu</div><div data-link="shadow" data-nav="label" class="p1 is-2" aria-hidden="true">Menu</div></div></div><div data-nav="link-group" class="nav-menu"><a data-haptic="medium" data-nav="link" data-link-trigger="" data-barba-prevent="self" data-wf--menu-link--type="home" href="/" aria-current="page" class="menu-link w-inline-block w--current"><div data-nav="indicator" class="menu-indicator" aria-hidden="true"><div class="p1">1</div></div><div class="menu-link-inner"><div class="link-inner"><div data-link="label" class="h2">Home</div><div data-link="shadow" class="h2 is-2" aria-hidden="true">Home</div></div></div></a><a data-haptic="medium" data-nav="link" data-link-trigger="" data-barba-prevent="self" data-wf--menu-link--type="works" href="#work" class="menu-link w-variant-a7ffef1a-0b74-cc26-caf1-6c6d6e427a48 w-inline-block"><div data-nav="indicator" class="menu-indicator" aria-hidden="true"><div class="p1">2</div></div><div class="menu-link-inner"><div class="link-inner"><div data-link="label" class="h2">Work</div><div data-link="shadow" class="h2 is-2" aria-hidden="true">Work</div></div></div></a><a data-haptic="medium" data-nav="link" data-link-trigger="" data-barba-prevent="self" data-wf--menu-link--type="contact" href="#contact" class="menu-link w-variant-33192d68-7f2e-6ac8-f5b1-cf3a9c652efc w-inline-block"><div data-nav="indicator" class="menu-indicator" aria-hidden="true"><div class="p1">3</div></div><div class="menu-link-inner"><div class="link-inner"><div data-link="label" class="h2">Contact</div><div data-link="shadow" class="h2 is-2" aria-hidden="true">Contact</div></div></div></a><a data-haptic="medium" data-nav="link" data-link-trigger="" data-barba-prevent="self" data-nav-link="archive" href="#experiments" class="menu-link is-archive w-inline-block"><div class="menu-link-inner"><div class="link-inner"><div data-link="label" class="p1">Experiments</div><div data-link="shadow" class="p1 is-2" aria-hidden="true">Experiments</div></div></div></a></div></div></nav><main data-barba-namespace="home" data-barba="container" class="transition-container"><section class="intro"><div class="intro-inner"><div class="w-layout-grid grid"><div data-preloader="progress" id="w-node-abaa122c-64c0-5bbc-efd8-fe75eb629930-ef9a5cf3" class="progress-wrap"><div class="icon-wrap is-logo">
     <img src="images/cat_moon_dark.png" alt="Shreeprasandh Logo" class="cat-moon-logo-img is-dark" width="412" height="426" fetchpriority="high" />
@@ -4135,6 +4707,84 @@ body.theme-mode-light .playlist-item.is-active,
   </div>
 </section>
 
+<!-- ============================================================
+     SEISMIC FRACTURE & LIVING ASCII POND CAVITY
+     ============================================================ -->
+<section id="pond-fracture" class="pond-fracture-section" aria-label="Structural wall fracture">
+  <canvas id="pond-surface-top" class="pond-surface-canvas is-top" aria-hidden="true"></canvas>
+
+  <div class="pond-fracture-seam" id="pond-fracture-seam">
+    <canvas id="pond-seam-canvas" class="pond-seam-canvas" aria-hidden="true"></canvas>
+  </div>
+
+  <button
+    type="button"
+    id="pond-fracture-trigger"
+    class="pond-fracture-trigger pointer"
+    aria-label="Inspect wall fracture"
+  ></button>
+
+  <div class="pond-cavity" id="pond-cavity" aria-hidden="true">
+    <div class="pond-cavity-inner" id="pond-cavity-inner">
+      <canvas id="pond-canvas" class="pond-canvas" aria-label="Living generative ASCII koi pond"></canvas>
+      <canvas id="pond-slit-canvas" class="pond-slit-canvas" aria-hidden="true"></canvas>
+      <canvas id="pond-edge-top" class="pond-edge-canvas is-top" aria-hidden="true"></canvas>
+      <canvas id="pond-edge-bottom" class="pond-edge-canvas is-bottom" aria-hidden="true"></canvas>
+      <canvas id="pond-edge-caustic" class="pond-edge-caustic" aria-hidden="true"></canvas>
+      <canvas id="pond-debris-canvas" class="pond-debris-canvas" aria-hidden="true"></canvas>
+      <div class="pond-dangling-layer" id="pond-dangling-layer"></div>
+
+      <!-- Bottom-left & Bottom-right interactive optical glass portal cards -->
+      <div class="pond-glass-dock" id="pond-glass-dock">
+        <div class="pond-glass-slot is-left">
+          <div class="pond-glass-bob">
+            <div class="pond-glass-card" data-pond-glass="left">
+              <p class="pond-glass-copy">Bored in Life? 32 ASCII games await.</p>
+              <a
+                data-haptic="medium"
+                data-link-trigger=""
+                href="https://playinkwell.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-button is-pond-cta w-inline-block"
+              >
+                <div class="link-inner">
+                  <div data-link="shadow" class="p1 is-2">play inkwell ↗</div>
+                  <div data-link="label" class="p1">play inkwell ↗</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pond-glass-slot is-right">
+          <div class="pond-glass-bob">
+            <div class="pond-glass-card" data-pond-glass="right">
+              <p class="pond-glass-copy">Your WPM is the trigger. Type fast or flatline.</p>
+              <a
+                data-haptic="medium"
+                data-link-trigger=""
+                href="https://vanguardz.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-button is-pond-cta w-inline-block"
+              >
+                <div class="link-inner">
+                  <div data-link="shadow" class="p1 is-2">play vanguardz.in ↗</div>
+                  <div data-link="label" class="p1">play vanguardz.in ↗</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="pond-surface-bottom" class="pond-surface-canvas is-bottom" aria-hidden="true"></canvas>
+  <span class="pond-sr-only" id="pond-aria-status" aria-live="polite"></span>
+</section>
+
 <footer id="w-node-a204f672-ea1b-c502-70d3-3fa0032bc8db-032bc8db" data-wf--footer--variant="base" class="footer"><div id="contact"></div><div class="footer-inner"><div class="w-layout-grid grid is-footer"><div id="w-node-_2e3db1fa-aa68-b925-5a97-e4970eb60ce1-032bc8db" class="heading-group-wrap"><div data-reveal="text" class="h1">Every machine</div><div data-reveal="text" class="h1">that thinks</div></div><div id="w-node-_7dac5ba3-75b3-d297-693a-71a77bf5e06c-032bc8db" class="heading-group-wrap mt-8"><div data-reveal="text" class="h1">had first</div><div data-reveal="text" class="h1">awoken from</div></div><div id="w-node-_6861e4a1-aa8e-1804-6ccf-f84cf2e77729-032bc8db" class="heading-group-wrap is-right"><div data-reveal="text" class="h1">nothing</div><div data-reveal="text" class="h1">more</div></div><div id="w-node-_1a97522f-532e-4187-0fb4-cf59944e37c8-032bc8db" class="heading-group-wrap is-right mt-8"><div data-reveal="text" class="h1">than a</div><div data-reveal="text" class="h1">prompt .</div></div><div id="w-node-a204f672-ea1b-c502-70d3-3fa0032bc8de-032bc8db" class="footer-socials"><div class="socials-list-wrap w-dyn-list"><div data-reveal="w" role="list" class="social-list w-dyn-items"><div data-reveal="div" role="listitem" class="social-item w-dyn-item"><a data-haptic="medium" data-barba-prevent="self" href="https://www.linkedin.com/in/shreeprasandh-k/" target="_blank" rel="noopener noreferrer" class="social-item-inner w-inline-block" title="LinkedIn Profile" aria-label="LinkedIn Profile"><div class="icon-wrap is-15"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 15 15" fill="none" preserveAspectRatio="none" height="100%" class="svg"><path d="M4.33792 3.12557C4.33769 3.63451 4.02892 4.0925 3.55721 4.28357C3.0855 4.47464 2.54504 4.36064 2.19068 3.99533C1.83633 3.63001 1.73884 3.08633 1.94418 2.62065C2.14953 2.15498 2.61671 1.8603 3.12542 1.87557C3.80109 1.89585 4.33823 2.44959 4.33792 3.12557ZM4.37542 5.30057H1.87542V13.1255H4.37542V5.30057ZM8.32543 5.30057H5.83792V13.1255H8.30043V9.0193C8.30043 6.7318 11.2817 6.5193 11.2817 9.0193V13.1255H13.7504V8.1693C13.7504 4.31307 9.33793 4.45682 8.30043 6.35055L8.32543 5.30057Z" fill="currentColor" class="path"></path></svg></div></a></div><div data-reveal="div" role="listitem" class="social-item w-dyn-item"><a data-haptic="medium" data-barba-prevent="self" href="https://github.com/Shreeprasandh" target="_blank" rel="noopener noreferrer" class="social-item-inner w-inline-block" title="GitHub Profile" aria-label="GitHub Profile"><div class="icon-wrap is-15"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 15 15" fill="none" preserveAspectRatio="none" height="100%" class="svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.5 0.5C3.36 0.5 0 3.86 0 8C0 11.31 2.15 14.12 5.12 15.11C5.5 15.18 5.63 14.95 5.63 14.75C5.63 14.58 5.62 13.98 5.62 13.27C3.75 13.62 3.25 12.79 3.1 12.37C3.02 12.16 2.66 11.51 2.34 11.33C2.08 11.19 1.7 10.84 2.33 10.83C2.93 10.82 3.36 11.38 3.51 11.61C4.19 12.76 5.28 12.44 5.71 12.24C5.78 11.75 5.97 11.42 6.18 11.23C4.51 11.04 2.76 10.4 2.76 7.53C2.76 6.71 3.05 6.04 3.53 5.51C3.45 5.32 3.19 4.54 3.61 3.49C3.61 3.49 4.24 3.29 5.68 4.26C6.28 4.09 6.92 4.01 7.56 4.01C8.2 4.01 8.84 4.09 9.44 4.26C10.88 3.28 11.51 3.49 11.51 3.49C11.93 4.54 11.67 5.32 11.59 5.51C12.07 6.04 12.36 6.7 12.36 7.53C12.36 10.41 10.6 11.04 8.93 11.23C9.2 11.46 9.44 11.91 9.44 12.6C9.44 13.59 9.43 14.39 9.43 14.75C9.43 14.95 9.57 15.19 9.95 15.11C12.92 14.12 15.07 11.31 15.07 8C15.07 3.86 11.71 0.5 7.5 0.5Z" fill="currentColor"></path></svg></div></a></div><div data-reveal="div" role="listitem" class="social-item w-dyn-item"><a data-haptic="medium" data-barba-prevent="self" href="/shreeprasandh_resume.pdf" target="_blank" rel="noopener noreferrer" class="social-item-inner w-inline-block" title="Resume / CV (PDF)" aria-label="Download Resume PDF"><div class="icon-wrap is-15"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 15 15" fill="none" preserveAspectRatio="none" height="100%" class="svg"><path d="M2.5 1C1.67 1 1 1.67 1 2.5V12.5C1 13.33 1.67 14 2.5 14H12.5C13.33 14 14 13.33 14 12.5V5.5L9.5 1H2.5ZM9 2V5H12L9 2ZM3 6.5H7V7.5H3V6.5ZM3 9H11V10H3V9ZM3 11.5H9V12.5H3V11.5Z" fill="currentColor"></path></svg></div></a></div></div></div></div><div id="w-node-a204f672-ea1b-c502-70d3-3fa0032bc8ea-032bc8db" class="foooter-mail"><div data-reveal="text" class="p1">Crazy idea?<br>Hit me up dawg!</div><div class="footer-mail-inner"><div class="opacity-0-5"><div data-reveal="div" class="p1">Write directly to:</div></div><a data-haptic="medium" data-reveal="div" data-link-trigger="" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shreeprasandh@gmail.com&amp;su=%5BProject%20Inquiry%5D%20Hello%2C%20Shreeprasandh!" target="_blank" rel="noopener noreferrer" class="link-button left-offset w-inline-block"><div class="link-inner"><div data-link="shadow" class="p1 is-2">shreeprasandh@gmail.com</div><div data-link="label" class="p1">shreeprasandh@gmail.com</div></div></a><a data-haptic="medium" data-reveal="div" data-link-trigger="" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kaizzcer@gmail.com&amp;su=%5BProject%20Inquiry%5D%20Hello%2C%20Kaizzcer!" target="_blank" rel="noopener noreferrer" class="link-button left-offset w-inline-block"><div class="link-inner"><div data-link="shadow" class="p1 is-2">kaizzcer@gmail.com</div><div data-link="label" class="p1">kaizzcer@gmail.com</div></div></a></div></div></div></div><div class="m-footer-inner is-mobile"><div class="m-footer-inner-wrap"><div class="m-footer-name"><div data-reveal="text" class="h1 is-display">shreeprasandh</div></div><div class="m-footer-meta"><div data-reveal="text" class="p1">‘26 © All Rights Reserved</div><div data-reveal="text" class="p1">CHENNAI, IN (UTC +5:30)</div></div></div></div></footer><div class="theme-change-overlay"><div class="totem-wrap"><div class="totem-inner"><img src="images/cat_moon_dark.png" alt="Cat Moon Logo" class="totem-cat-img is-dark" /><img src="images/cat_moon_light.png" alt="Cat Moon Logo" class="totem-cat-img is-light" /></div></div></div>
 </main>
 <section class="sticky-name"><div data-preloader="count" class="count">0%</div><div class="sticky-name-inner"><div data-sticky-name="" class="name-part-wrap is-left"><div class="h1">shree</div></div><div data-sticky-name="" class="name-part-wrap is-right"><div class="h1">prasandh</div></div></div><div class="sticky-name-meta"><div data-prevent-flicker="" data-sticky-meta="text" class="p1">‘26 © All Rights Reserved</div><div data-prevent-flicker="" data-sticky-meta="text" class="p1">CHENNAI, IN (UTC +5:30)</div></div></section><div class="scrollbar-wrap"><div data-magnetic-strength="20" class="scrollbar-thumb"></div></div></div><script src="js/jquery-3.5.1.min.dc5e7f18c8.js" type="text/javascript"></script><script src="js/aether-runtime.chunk.js" type="text/javascript"></script><script src="js/aether-runtime.core.js" type="text/javascript"></script><script src="js/gsap.min.js" type="text/javascript"></script><script src="js/MorphSVGPlugin.min.js" type="text/javascript"></script><script src="js/ScrollTrigger.min.js" type="text/javascript"></script><script src="js/SplitText.min.js" type="text/javascript"></script><script src="js/CustomEase.min.js" type="text/javascript"></script><script src="js/Draggable.min.js" type="text/javascript"></script><script src="js/InertiaPlugin.min.js" type="text/javascript"></script><script type="text/javascript">gsap.registerPlugin(MorphSVGPlugin,ScrollTrigger,SplitText,CustomEase,Draggable,InertiaPlugin);</script><!-- BARBA -->
@@ -4176,6 +4826,7 @@ body.theme-mode-light .playlist-item.is-active,
 <!-- THREEJS  -->
 <script src="js/three.min.js"></script>
 <script src="js/socket.io.min.js" defer=""></script>
+<script src="js/ascii-pond.bundle.js" defer=""></script>
 
 <!-- SLATER -->
 <script src="js/20419.js" type="module"></script>
@@ -4239,46 +4890,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   window.ensureBrainLoaded = ensureBrainLoaded;
 
-  // Smooth idle-scheduled prewarm: wait until scrolling settles + browser is idle so we never hitch mid-scroll
-  let brainPrewarmRequested = false;
-  let scrollIdleTimer = null;
-  function scheduleIdleBrainPrewarm() {
-    if (brainPrewarmRequested) return;
-    brainPrewarmRequested = true;
-    const runWhenIdle = () => {
-      if ('requestIdleCallback' in window) {
-        requestIdleCallback(() => ensureBrainLoaded(), { timeout: 1500 });
-      } else {
-        setTimeout(ensureBrainLoaded, 200);
-      }
-    };
-    const onScrollReset = () => {
-      clearTimeout(scrollIdleTimer);
-      scrollIdleTimer = setTimeout(() => {
-        window.removeEventListener('scroll', onScrollReset);
-        runWhenIdle();
-      }, 280);
-    };
-    window.addEventListener('scroll', onScrollReset, { passive: true });
-    scrollIdleTimer = setTimeout(() => {
-      window.removeEventListener('scroll', onScrollReset);
-      runWhenIdle();
-    }, 320);
-  }
-
-  const tvSection = document.getElementById('tv-brain');
-  if (tvSection && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries) => {
-      if (entries[0] && entries[0].isIntersecting) {
-        scheduleIdleBrainPrewarm();
-        observer.disconnect();
-      }
-    }, { rootMargin: '350px' });
-    observer.observe(tvSection);
-  }
+  // Load Three.js Brain strictly when the user grabs/clicks the Vault dial or nav lock (zero scroll/hover trigger)
   const vaultWrap = document.getElementById('tv-vault-wrapper');
   if (vaultWrap) {
-    vaultWrap.addEventListener('pointerenter', ensureBrainLoaded, { once: true, passive: true });
     vaultWrap.addEventListener('pointerdown', ensureBrainLoaded, { once: true, passive: true });
   }
   const navGrid = document.querySelector('.nav-grid');
@@ -4457,6 +5071,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 6. VIEWPORT INTERSECTION OBSERVER FOR 3D CRT IFRAME
   // Freezes the 3D WebGL loop when the TV section is off-screen or still locked behind the vault door
+  const tvSection = document.getElementById('tv-brain');
   if (tvSection && window.IntersectionObserver) {
     const sectionObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
@@ -4677,6 +5292,1932 @@ document.addEventListener('DOMContentLoaded', () => {
       document.addEventListener('DOMContentLoaded', mountVault);
     } else {
       mountVault();
+    }
+  })();
+</script>
+
+<!-- PROCEDURAL WALL FRACTURE, MULTI-STRATA APERTURE & LIVING POND CONTROLLER (v3) -->
+<script>
+  (function initPondFractureV3() {
+    function boot() {
+      const section = document.getElementById('pond-fracture');
+      const trigger = document.getElementById('pond-fracture-trigger');
+      const ariaStatus = document.getElementById('pond-aria-status');
+      const seamCanvas = document.getElementById('pond-seam-canvas');
+      const surfTopCanvas = document.getElementById('pond-surface-top');
+      const surfBotCanvas = document.getElementById('pond-surface-bottom');
+      const cavity = document.getElementById('pond-cavity');
+      const cavityInner = document.getElementById('pond-cavity-inner');
+      const pondCanvas = document.getElementById('pond-canvas');
+      const slitCanvas = document.getElementById('pond-slit-canvas');
+      const edgeTopCanvas = document.getElementById('pond-edge-top');
+      const edgeBotCanvas = document.getElementById('pond-edge-bottom');
+      const causticCanvas = document.getElementById('pond-edge-caustic');
+      const debrisCanvas = document.getElementById('pond-debris-canvas');
+      const danglingLayer = document.getElementById('pond-dangling-layer');
+      const glassDock = document.getElementById('pond-glass-dock');
+      const glassCards = glassDock ? Array.from(glassDock.querySelectorAll('.pond-glass-card')) : [];
+
+      if (!section || !trigger || !seamCanvas || !surfTopCanvas || !surfBotCanvas || !cavity || !cavityInner || !pondCanvas || !slitCanvas || !edgeTopCanvas || !edgeBotCanvas || !causticCanvas || !debrisCanvas || !danglingLayer) return;
+
+      // GPU-composited hover quiver + silent pond surface ripple (zero 60fps main-thread transform thrash)
+      glassCards.forEach((el) => {
+        let lastRippleAt = 0;
+        let quiverTimer = 0;
+
+        el.addEventListener('pointerenter', (e) => {
+          if (e.pointerType === 'touch') return;
+          el.classList.remove('is-quivering');
+          void el.offsetWidth;
+          el.classList.add('is-quivering');
+          clearTimeout(quiverTimer);
+          quiverTimer = setTimeout(() => el.classList.remove('is-quivering'), 400);
+
+          const now = performance.now();
+          if (now - lastRippleAt >= 420 && isBroken && pond) {
+            lastRippleAt = now;
+            const cr = cavityInner.getBoundingClientRect();
+            if (cr.width > 0 && cr.height > 0) {
+              const nx = Math.max(0.06, Math.min(0.94, (e.clientX - cr.left) / cr.width));
+              const ny = Math.max(0.15, Math.min(0.88, (e.clientY - cr.top) / cr.height));
+              pond.dropDebrisSplash(nx, ny, 0.25, false);
+            }
+          }
+        });
+
+        el.addEventListener('pointerleave', () => {
+          el.classList.remove('is-quivering');
+          clearTimeout(quiverTimer);
+        });
+      });
+
+      const rmMQ = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+      let reducedMotion = Boolean(rmMQ && rmMQ.matches);
+      if (rmMQ && rmMQ.addEventListener) rmMQ.addEventListener('change', (e) => { reducedMotion = e.matches; });
+
+      let stage = 0; // 0: hairline, 1: slit-peek, 2: buckling fissure, 3: broken cavity
+      let isBroken = false;
+      let pond = null;
+      let lastClickAt = 0;
+      let touchMovedAt = 0;
+      let activePointerId = null;
+      let downPt = null;
+      let impactNormX = 0.52;
+      let crackGrowProgress = 1;
+      let lastWidth = 0;
+      let cavityVisible = false;
+      let seamVisible = false;
+      const visitSeed = ((Date.now() ^ Math.floor(Math.random() * 0xffffffff)) >>> 0) || 20261212;
+
+      // Sync theme palettes immediately (zero CSS delay during __themeLiquid wipe)
+      function isLightMode() {
+        return (
+          document.documentElement.getAttribute('data-theme') === 'light' ||
+          document.body.classList.contains('theme-mode-light') ||
+          document.body.classList.contains('theme-mode-1')
+        );
+      }
+
+      const PALETTE = {
+        dark: {
+          wall: '#1B1B1B',
+          wallRgb: [27, 27, 27],
+          delam: '#141413',
+          slabBase: [48, 45, 41],
+          catchRim: 'rgba(138, 132, 121, 0.42)',
+          creaseBevel: 'rgba(216, 211, 204, 0.26)',
+          creviceCore: '#050506',
+          fissureFade: [5, 5, 6],
+          flash: '#D8D3CC',
+          chipFill: '#2E2C28',
+          chipEdge: '#5E5950',
+          dust: [176, 170, 160],
+        },
+        light: {
+          wall: '#D8D3CC',
+          wallRgb: [216, 211, 204],
+          delam: '#C1BBB2',
+          slabBase: [164, 158, 148],
+          catchRim: 'rgba(248, 245, 240, 0.72)',
+          creaseBevel: 'rgba(255, 255, 255, 0.56)',
+          creviceCore: '#141311',
+          fissureFade: [22, 21, 19],
+          flash: '#1B1B1B',
+          chipFill: '#A8A196',
+          chipEdge: '#F0ECE4',
+          dust: [88, 84, 78],
+        },
+      };
+
+      let liveColors = {
+        caustic: '#4ccebc',
+        glint: '#e1fff8',
+        deep: '#050d18',
+        causticRgb: [76, 206, 188],
+        glintRgb: [225, 255, 248],
+      };
+
+      function refreshLiveColors() {
+        if (typeof window.getLivePondColors === 'function') {
+          liveColors = window.getLivePondColors();
+          section.style.setProperty('--pond-caustic', liveColors.caustic);
+          section.style.setProperty('--pond-glint', liveColors.glint);
+        }
+      }
+      refreshLiveColors();
+      setInterval(refreshLiveColors, 60000);
+
+      // Deterministic PRNG for seeded geological consistency
+      function createRng(seed) {
+        let s = seed >>> 0;
+        return function () {
+          s = (s * 1664525 + 1013904223) >>> 0;
+          return s / 4294967296;
+        };
+      }
+
+      // 1. Oren-Nayar Aggregate Concrete Tile Texture Baker (256x128 Dual-Theme Offscreen Patterns)
+      const TILE_W = 256;
+      const TILE_H = 128;
+      let concreteTiles = null;
+
+      function ensureConcreteTiles() {
+        if (concreteTiles) return concreteTiles;
+        const hMap = new Float32Array(TILE_W * TILE_H);
+        const hash2 = (x, y) => {
+          const xx = ((x % TILE_W) + TILE_W) % TILE_W;
+          const yy = ((y % TILE_H) + TILE_H) % TILE_H;
+          const n = Math.sin(xx * 12.9898 + yy * 78.233) * 43758.5453123;
+          return n - Math.floor(n);
+        };
+        const smoothTile = (x, y, freq) => {
+          const px = Math.max(1, Math.round(TILE_W * freq));
+          const py = Math.max(1, Math.round(TILE_H * freq));
+          const gx = x * freq;
+          const gy = y * freq;
+          const ix = Math.floor(gx);
+          const iy = Math.floor(gy);
+          const fx = gx - ix;
+          const fy = gy - iy;
+          const sx = fx * fx * (3 - 2 * fx);
+          const sy = fy * fy * (3 - 2 * fy);
+          const n00 = hash2(ix % px, iy % py);
+          const n10 = hash2((ix + 1) % px, iy % py);
+          const n01 = hash2(ix % px, (iy + 1) % py);
+          const n11 = hash2((ix + 1) % px, (iy + 1) % py);
+          return (n00 + (n10 - n00) * sx) * (1 - sy) + (n01 + (n11 - n01) * sx) * sy;
+        };
+
+        for (let y = 0; y < TILE_H; y++) {
+          for (let x = 0; x < TILE_W; x++) {
+            const fbm =
+              0.54 * smoothTile(x, y, 0.0625) +
+              0.29 * smoothTile(x, y, 0.125) +
+              0.17 * smoothTile(x, y, 0.5);
+            const pit = hash2(x, y) < 0.05 ? -0.38 : hash2(x + 9, y + 3) > 0.96 ? 0.25 : 0;
+            hMap[y * TILE_W + x] = Math.max(0, Math.min(1, fbm + pit));
+          }
+        }
+
+        const bakeFor = (rgb) => {
+          const c = document.createElement('canvas');
+          c.width = TILE_W;
+          c.height = TILE_H;
+          const ctx = c.getContext('2d');
+          if (!ctx) return c;
+          const img = ctx.createImageData(TILE_W, TILE_H);
+          const buf = new Uint32Array(img.data.buffer);
+          const lx = -0.36, ly = -0.78, lz = 0.51;
+          const r2 = 0.78 * 0.78;
+          const A = 1.0 - 0.5 * (r2 / (r2 + 0.33));
+          const B = 0.45 * (r2 / (r2 + 0.09));
+
+          for (let y = 0; y < TILE_H; y++) {
+            const ym = (y - 1 + TILE_H) % TILE_H;
+            const yp = (y + 1) % TILE_H;
+            for (let x = 0; x < TILE_W; x++) {
+              const xm = (x - 1 + TILE_W) % TILE_W;
+              const xp = (x + 1) % TILE_W;
+              const dzdx = (hMap[y * TILE_W + xp] - hMap[y * TILE_W + xm]) * 2.9;
+              const dzdy = (hMap[yp * TILE_W + x] - hMap[ym * TILE_W + x]) * 2.9;
+              const inv = 1 / Math.sqrt(dzdx * dzdx + dzdy * dzdy + 1);
+              const nx = -dzdx * inv;
+              const ny = -dzdy * inv;
+              const nz = inv;
+              const ndl = Math.max(0, nx * lx + ny * ly + nz * lz);
+              const on = ndl * (A + B * Math.max(0, lz - ndl * nz) * 0.42);
+              const ao = 0.42 + 0.58 * hMap[y * TILE_W + x];
+              const shade = Math.min(1.22, (0.28 + on * 0.94) * ao);
+              const r = Math.min(255, Math.round(rgb[0] * shade));
+              const g = Math.min(255, Math.round(rgb[1] * shade));
+              const b = Math.min(255, Math.round(rgb[2] * shade));
+              buf[y * TILE_W + x] = (255 << 24) | (b << 16) | (g << 8) | r;
+            }
+          }
+          ctx.putImageData(img, 0, 0);
+          return c;
+        };
+
+        concreteTiles = {
+          dark: bakeFor(PALETTE.dark.slabBase),
+          light: bakeFor(PALETTE.light.slabBase),
+        };
+        return concreteTiles;
+      }
+
+      // 2. Recursive Midpoint-Displacement Crack Generator + Tapered Polygon Ribbon Renderer
+      function generateBranch(x1, y1, x2, y2, depth, rootW, minStage, rng, outList, distBias) {
+        let pts = [{ x: x1, y: y1 }, { x: x2, y: y2 }];
+        let rough = 0.23;
+        for (let d = 0; d < depth; d++) {
+          const nxt = [];
+          for (let i = 0; i < pts.length - 1; i++) {
+            const a = pts[i];
+            const b = pts[i + 1];
+            const dx = b.x - a.x;
+            const dy = b.y - a.y;
+            const len = Math.hypot(dx, dy) || 1;
+            const nx = -dy / len;
+            const ny = dx / len;
+            const kink = (rng() < 0.22 ? 1.55 : 0.72) * (rng() - 0.5) * 2 * rough * len;
+            nxt.push(a);
+            nxt.push({
+              x: (a.x + b.x) * 0.5 + nx * kink,
+              y: (a.y + b.y) * 0.5 + ny * kink,
+              branch: d < depth - 1 && rng() < 0.28,
+            });
+          }
+          nxt.push(pts[pts.length - 1]);
+          pts = nxt;
+          rough *= 0.52;
+        }
+
+        outList.push({ pts, rootW, minStage, d0: distBias, d1: distBias + Math.hypot(x2 - x1, y2 - y1) });
+
+        if (depth > 2 && rootW > 0.55) {
+          for (let i = 2; i < pts.length - 2; i++) {
+            if (!pts[i].branch) continue;
+            const prev = pts[i - 1];
+            const next = pts[i + 1];
+            const baseAng = Math.atan2(next.y - prev.y, next.x - prev.x);
+            const side = rng() < 0.5 ? 1 : -1;
+            const ang = baseAng + side * (0.45 + rng() * 0.65);
+            const len = (24 + rng() * 68) * (depth / 5);
+            generateBranch(
+              pts[i].x,
+              pts[i].y,
+              pts[i].x + Math.cos(ang) * len,
+              pts[i].y + Math.sin(ang) * len,
+              depth - 1,
+              rootW * 0.54,
+              minStage,
+              rng,
+              outList,
+              distBias + (i / pts.length) * Math.hypot(x2 - x1, y2 - y1)
+            );
+          }
+        }
+      }
+
+      function strokeTaperedRibbon(ctx, pts, rootW, progressEnd, coreColor, bevelColor) {
+        const limit = Math.max(2, Math.floor(pts.length * Math.min(1, progressEnd)));
+        if (limit < 2) return;
+        const left = [];
+        const right = [];
+        for (let i = 0; i < limit; i++) {
+          const p = pts[i];
+          const pNext = i === limit - 1 ? pts[i] : pts[i + 1];
+          const pPrev = i === 0 ? pts[i] : pts[i - 1];
+          const dx = pNext.x - pPrev.x;
+          const dy = pNext.y - pPrev.y;
+          const len = Math.hypot(dx, dy) || 1;
+          const nx = -dy / len;
+          const ny = dx / len;
+          const t = i / (pts.length - 1);
+          const half = Math.max(0.14, rootW * 0.5 * Math.pow(1 - t, 1.35));
+          left.push({ x: p.x + nx * half, y: p.y + ny * half });
+          right.push({ x: p.x - nx * half, y: p.y - ny * half });
+        }
+
+        // Subtle sunlit/ambient sheared edge highlight shifted +0.8px down-right
+        if (bevelColor && rootW >= 0.9) {
+          ctx.beginPath();
+          ctx.moveTo(pts[0].x + 0.7, pts[0].y + 0.9);
+          for (let i = 1; i < limit; i++) {
+            ctx.lineTo(pts[i].x + 0.7, pts[i].y + 0.9);
+          }
+          ctx.strokeStyle = bevelColor;
+          ctx.lineWidth = Math.max(0.5, rootW * 0.45);
+          ctx.stroke();
+        }
+
+        ctx.beginPath();
+        ctx.moveTo(left[0].x, left[0].y);
+        for (let i = 1; i < left.length; i++) ctx.lineTo(left[i].x, left[i].y);
+        for (let i = right.length - 1; i >= 0; i--) ctx.lineTo(right[i].x, right[i].y);
+        ctx.closePath();
+        ctx.fillStyle = coreColor;
+        ctx.fill();
+      }
+
+      // 3. Shared Viewport-Scaled Fracture & Contoured Wall Geometry Cache
+      let geo = null;
+
+      function buildSharedGeometry(w, isMob) {
+        const rng = createRng(20261212);
+        const edgeH = isMob ? 116 : 152;
+        const bleedAbove = isMob ? 76 : 122;
+        const surfH = bleedAbove + (isMob ? 56 : 66);
+
+        // Aperiodic tectonic edge silhouette (H = 0.62 outer plaster skin)
+        const buildEdgeCurve = (baseY, amp, dirSign, seed) => {
+          const r = createRng(seed);
+          // Aligned asymmetrically to 8-column structural bays rather than uniform ticks
+          const anchorsX = [0, 0.09, 0.19, 0.31, 0.44, 0.56, 0.69, 0.81, 0.92, 1.0];
+          let pts = anchorsX.map((u, idx) => {
+            const kick = idx === 0 || idx === anchorsX.length - 1 ? 0 : (r() < 0.45 ? 1 : -1) * (0.35 + r() * 0.65) * amp;
+            return { x: u * w, y: baseY + kick * dirSign };
+          });
+          let scale = amp * 0.85;
+          const decay = Math.pow(2, -0.62);
+          for (let it = 0; it < 5; it++) {
+            const nxt = [];
+            for (let i = 0; i < pts.length - 1; i++) {
+              const a = pts[i];
+              const b = pts[i + 1];
+              const u = r();
+              const sgn = r() < 0.5 ? -1 : 1;
+              const jump = (r() < 0.22 ? 1.85 : 0.72) * Math.pow(u, 0.82) * sgn;
+              nxt.push(a);
+              nxt.push({
+                x: (a.x + b.x) * 0.5 + (r() - 0.5) * scale * 0.18,
+                y: (a.y + b.y) * 0.5 + jump * scale,
+              });
+            }
+            nxt.push(pts[pts.length - 1]);
+            pts = nxt;
+            scale *= decay;
+          }
+          return pts;
+        };
+
+        const rawTopOuter = buildEdgeCurve(isMob ? 28 : 40, isMob ? 14 : 20, 1, visitSeed + 101);
+        const rawBotOuter = buildEdgeCurve(edgeH - (isMob ? 28 : 40), isMob ? 14 : 20, -1, visitSeed + 202);
+
+        // Per-visit randomized asymmetric Socket-Born Cantilever Chunks (varied count, layout, weight & hinge side)
+        const rSk = createRng(visitSeed + 303);
+        const targetCount = isMob ? (rSk() < 0.5 ? 2 : 3) : (2 + Math.floor(rSk() * 4)); // 2-5 varied chunks
+        const socketDefs = [];
+        const archetypes = ['heavy', 'loose', 'splinter'];
+        let attempts = 0;
+        while (socketDefs.length < targetCount && attempts < 40) {
+          attempts++;
+          const spanW = (isMob ? 0.065 : 0.036) + rSk() * (isMob ? 0.045 : 0.052);
+          const u0 = 0.08 + rSk() * (0.84 - spanW);
+          const u1 = u0 + spanW;
+          const overlaps = socketDefs.some((s) => !(u1 + 0.075 < s.u0 || u0 - 0.075 > s.u1));
+          if (overlaps) continue;
+          const isSplinter = spanW < 0.055;
+          const archType = isSplinter && rSk() < 0.65 ? 'splinter' : archetypes[Math.floor(rSk() * 2)];
+          socketDefs.push({
+            u0,
+            u1,
+            scarRise: (isMob ? 8 : 10) + rSk() * 6,
+            dropDepth: archType === 'splinter' ? (16 + rSk() * 14) : (22 + rSk() * 18),
+            hingeLeft: rSk() < 0.5,
+            archType,
+            areaScale: (spanW * 18) * (archType === 'heavy' ? 1.35 : archType === 'splinter' ? 0.65 : 1.0),
+          });
+        }
+        socketDefs.sort((a, b) => a.u0 - b.u0);
+
+        const topOuter = rawTopOuter.map((p) => ({ ...p }));
+        const socketChunks = [];
+
+        socketDefs.forEach((sk, idx) => {
+          const i0 = Math.max(1, Math.floor(sk.u0 * (topOuter.length - 1)));
+          const i1 = Math.min(topOuter.length - 2, Math.ceil(sk.u1 * (topOuter.length - 1)));
+          const scarPts = [];
+          const origBottom = [];
+          const midDropRatio = 0.35 + rSk() * 0.3;
+          for (let i = i0; i <= i1; i++) {
+            const lt = (i - i0) / Math.max(1, i1 - i0);
+            const arch = Math.pow(Math.sin(lt * Math.PI), 0.7);
+            const minSafe = 10 + rSk() * 5;
+            const tearY = Math.max(minSafe, topOuter[i].y - arch * sk.scarRise + (rSk() - 0.5) * 3.5);
+            scarPts.push({ x: topOuter[i].x, y: tearY });
+            const skew = sk.archType === 'splinter'
+              ? Math.max(0.15, 1 - Math.abs(lt - midDropRatio) * 1.9)
+              : Math.sin(lt * Math.PI) * (0.65 + rSk() * 0.45);
+            const dropY = rawTopOuter[i].y + skew * sk.dropDepth;
+            origBottom.push({ x: topOuter[i].x, y: dropY });
+            topOuter[i] = { x: topOuter[i].x, y: tearY };
+          }
+          const polyWorld = [
+            ...scarPts.map((p) => ({ x: p.x, y: p.y + 1.8 })),
+            ...origBottom.slice().reverse(),
+          ];
+          const minX = Math.min(...polyWorld.map((p) => p.x));
+          const maxX = Math.max(...polyWorld.map((p) => p.x));
+          const minY = Math.min(...polyWorld.map((p) => p.y));
+          const maxY = Math.max(...polyWorld.map((p) => p.y));
+          const hingeWorld = sk.hingeLeft ? scarPts[0] : scarPts[scarPts.length - 1];
+          const midX = (minX + maxX) * 0.5;
+          const baseDroop = (midX > hingeWorld.x ? 1 : -1) * (0.6 + rSk() * (sk.archType === 'loose' ? 3.2 : 1.4));
+
+          socketChunks.push({
+            id: idx,
+            seed: visitSeed + idx * 71,
+            scarPts,
+            polyWorld,
+            hingeWorld,
+            hingeLeft: sk.hingeLeft,
+            archType: sk.archType,
+            baseDroop,
+            amp: sk.archType === 'heavy' ? 0.28 : sk.archType === 'loose' ? 1.15 : 1.75,
+            bbox: { x: minX - 4, y: minY - 4, w: maxX - minX + 8, h: maxY - minY + 14 },
+            detached: false,
+            angle: baseDroop,
+            vel: 0,
+            pullTension: 0,
+            phase: rSk() * Math.PI * 2,
+            naturalHz: (sk.archType === 'splinter' ? 2.1 : sk.archType === 'loose' ? 1.25 : 0.72) * (0.85 + rSk() * 0.3),
+            nextGustAt: performance.now() + 1800 + rSk() * 4800,
+            sprites: null,
+          });
+        });
+
+        // Inner concrete slab thickness profile (varies realistically 11-26px with edge slope)
+        const topInner = topOuter.map((p, i) => {
+          const slope = i > 0 && i < topOuter.length - 1 ? Math.abs(topOuter[i + 1].y - topOuter[i - 1].y) : 0;
+          const th = (isMob ? 9 : 13) + Math.min(14, slope * 1.25) + rng() * 6;
+          return { x: p.x, y: p.y + th };
+        });
+
+        const botInner = rawBotOuter.map((p, i) => {
+          const slope = i > 0 && i < rawBotOuter.length - 1 ? Math.abs(rawBotOuter[i + 1].y - rawBotOuter[i - 1].y) : 0;
+          const th = (isMob ? 9 : 14) + Math.min(16, slope * 1.35) + rng() * 7;
+          return { x: p.x, y: p.y - th };
+        });
+
+        // Pick major concave notches along top/bottom rims to anchor surface crack trees directly onto rim!
+        const topHubs = [0.17, 0.32, 0.48, 0.67, 0.84].map((u) => {
+          const idx = Math.min(topOuter.length - 1, Math.round(u * (topOuter.length - 1)));
+          return { x: topOuter[idx].x, rimY: topOuter[idx].y, u };
+        });
+        const botHubs = [0.14, 0.29, 0.51, 0.72, 0.88].map((u) => {
+          const idx = Math.min(rawBotOuter.length - 1, Math.round(u * (rawBotOuter.length - 1)));
+          return { x: rawBotOuter[idx].x, rimOffsetFromBottom: edgeH - rawBotOuter[idx].y, u };
+        });
+
+        // Surface crack trees anchored seamlessly AT the torn wall lip (bleedAbove + rimY -> upward/downward into sections)
+        const surfTopCracks = [];
+        const surfBotCracks = [];
+        const rCr = createRng(7331);
+        topHubs.forEach((hub, idx) => {
+          const startY = bleedAbove + hub.rimY + 1;
+          const len = (isMob ? 26 : 74) + rCr() * (isMob ? 18 : 38);
+          const ang = -Math.PI / 2 + (rCr() - 0.5) * 0.55;
+          generateBranch(
+            hub.x,
+            startY,
+            hub.x + Math.cos(ang) * len,
+            Math.max(4, startY + Math.sin(ang) * len),
+            4,
+            idx === 2 ? 2.4 : 1.85,
+            idx === 2 ? 1 : 2,
+            rCr,
+            surfTopCracks,
+            0
+          );
+        });
+        botHubs.forEach((hub, idx) => {
+          const overlapPx = surfH - bleedAbove;
+          const startY = overlapPx - hub.rimOffsetFromBottom - 1;
+          const len = (isMob ? 26 : 74) + rCr() * (isMob ? 18 : 38);
+          const ang = Math.PI / 2 + (rCr() - 0.5) * 0.55;
+          generateBranch(
+            hub.x,
+            startY,
+            hub.x + Math.cos(ang) * len,
+            Math.min(surfH - 4, startY + Math.sin(ang) * len),
+            4,
+            idx === 2 ? 2.4 : 1.85,
+            idx === 2 ? 1 : 2,
+            rCr,
+            surfBotCracks,
+            0
+          );
+        });
+
+        // Pre-break horizontal seam cracks with an expressive, static Stage 0 structural stress hub
+        const seamCracks = [];
+        const rSeam = createRng(visitSeed + 505);
+        const hubX = w * (0.45 + rSeam() * 0.1);
+        const cLeft = w * (0.33 + rSeam() * 0.05);
+        const cRight = w * (0.62 + rSeam() * 0.05);
+        // Primary tectonic fault running slightly off-level across stress hub
+        generateBranch(cLeft, 129 + (rSeam() - 0.5) * 3, hubX, 131, 4, 2.35, 0, rSeam, seamCracks, 0);
+        generateBranch(hubX, 131, cRight, 130 + (rSeam() - 0.5) * 3, 4, 2.35, 0, rSeam, seamCracks, 0);
+        // Crisp organic stress hairlines at Stage 0 (never hover-mutated!)
+        generateBranch(hubX - 18, 130, hubX - 44, 114, 3, 1.3, 0, rSeam, seamCracks, 5);
+        generateBranch(hubX + 12, 131, hubX + 36, 146, 3, 1.25, 0, rSeam, seamCracks, 5);
+        generateBranch(hubX + 4, 130, hubX + 16, 119, 2, 0.95, 0, rSeam, seamCracks, 8);
+        // Stage 1-2 spreading shear faults
+        generateBranch(cLeft, 130, w * 0.16, 130, 3, 2.2, 1, rSeam, seamCracks, 60);
+        generateBranch(cRight, 131, w * 0.82, 130, 3, 2.2, 1, rSeam, seamCracks, 60);
+        generateBranch(topHubs[2].x - 6, 130, topHubs[2].x, 108, 3, 2.1, 1, rSeam, seamCracks, 40);
+        generateBranch(botHubs[2].x + 6, 131, botHubs[2].x, 152, 3, 2.1, 1, rSeam, seamCracks, 40);
+        generateBranch(w * 0.16, 130, 0, 131, 3, 2.3, 2, rSeam, seamCracks, 120);
+        generateBranch(w * 0.82, 130, w, 129, 3, 2.3, 2, rSeam, seamCracks, 120);
+        [0, 1, 3, 4].forEach((idx) => {
+          generateBranch(topHubs[idx].x, 130, topHubs[idx].x + (rSeam() - 0.5) * 6, 92, 3, 1.75, 2, rSeam, seamCracks, 80);
+          generateBranch(botHubs[idx].x, 131, botHubs[idx].x + (rSeam() - 0.5) * 6, 168, 3, 1.75, 2, rSeam, seamCracks, 80);
+        });
+
+        return {
+          w,
+          edgeH,
+          bleedAbove,
+          surfH,
+          hubX,
+          topOuter,
+          topInner,
+          botOuter: rawBotOuter,
+          botInner,
+          socketChunks,
+          surfTopCracks,
+          surfBotCracks,
+          seamCracks,
+          darkTopEdge: null,
+          lightTopEdge: null,
+          darkBotEdge: null,
+          lightBotEdge: null,
+        };
+      }
+
+      // 4. Bake Dual-Theme Wall-Edge Bitmaps + Detailed 3D Multi-Strata Chunk Sprites
+      // 4. Shared 3D Multi-Strata Concrete Stone Baker (reused by both dangling chunks & falling rubble sprites!)
+      function bakeStoneChunkCanvas(opts) {
+        const { polyPts, scarPts, hingePt, ox, oy, bw, bh, seed, slabDepth, delamRight, tiles, dpr, mode } = opts;
+        const pal = PALETTE[mode];
+        const c = document.createElement('canvas');
+        c.width = Math.max(4, Math.round(bw * dpr));
+        c.height = Math.max(4, Math.round(bh * dpr));
+        const ctx = c.getContext('2d');
+        if (!ctx) return c;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const rC = createRng(seed + (mode === 'dark' ? 1 : 2));
+        const tilePat = ctx.createPattern(tiles[mode], 'repeat');
+
+        // A. Extruded broken concrete underside thickness + ambient shadow
+        ctx.beginPath();
+        polyPts.forEach((p, i) => {
+          if (i === 0) ctx.moveTo(p.x + ox, p.y + oy + slabDepth);
+          else ctx.lineTo(p.x + ox, p.y + oy + slabDepth);
+        });
+        ctx.closePath();
+        ctx.fillStyle = tilePat || pal.wall;
+        ctx.fill();
+        ctx.fillStyle = mode === 'dark' ? 'rgba(0,0,0,0.48)' : 'rgba(26,23,19,0.28)';
+        ctx.fill();
+
+        // B. Mid-step fractured concrete shoulder
+        ctx.beginPath();
+        polyPts.forEach((p, i) => {
+          if (i === 0) ctx.moveTo(p.x + ox, p.y + oy + Math.min(2.6, slabDepth * 0.45));
+          else ctx.lineTo(p.x + ox, p.y + oy + Math.min(2.6, slabDepth * 0.45));
+        });
+        ctx.closePath();
+        ctx.fillStyle = tilePat || pal.wall;
+        ctx.fill();
+
+        // C. Primary outer plaster face with peeled delamination patch & stress crazing
+        ctx.save();
+        ctx.beginPath();
+        polyPts.forEach((p, i) => {
+          if (i === 0) ctx.moveTo(p.x + ox, p.y + oy);
+          else ctx.lineTo(p.x + ox, p.y + oy);
+        });
+        ctx.closePath();
+        ctx.clip();
+
+        ctx.fillStyle = pal.wall;
+        ctx.fillRect(0, 0, bw, bh);
+
+        const chipX = (delamRight ? bw * 0.5 : bw * 0.14) + rC() * (bw * 0.14);
+        const chipY = bh * (0.26 + rC() * 0.24);
+        ctx.beginPath();
+        ctx.moveTo(chipX, chipY);
+        ctx.lineTo(chipX + bw * 0.28, chipY + 4);
+        ctx.lineTo(chipX + bw * 0.21, chipY + bh * 0.38);
+        ctx.lineTo(chipX - 5, chipY + bh * 0.32);
+        ctx.closePath();
+        ctx.fillStyle = tilePat || pal.delam;
+        ctx.fill();
+        ctx.strokeStyle = pal.creviceCore;
+        ctx.lineWidth = 0.65;
+        ctx.stroke();
+
+        const crX = bw * (0.28 + rC() * 0.42);
+        const crY = 5 + rC() * 6;
+        ctx.beginPath();
+        ctx.moveTo(crX, crY);
+        ctx.lineTo(crX + (rC() - 0.5) * (bw * 0.22), crY + bh * 0.26);
+        ctx.lineTo(crX + (rC() - 0.5) * (bw * 0.3), crY + bh * 0.54);
+        ctx.strokeStyle = pal.creviceCore;
+        ctx.lineWidth = 0.8;
+        ctx.stroke();
+        ctx.restore();
+
+        // D. Crisp torn catchlight bevel along sheared fracture rim
+        if (scarPts && scarPts.length >= 2) {
+          ctx.beginPath();
+          scarPts.forEach((p, i) => {
+            if (i === 0) ctx.moveTo(p.x + ox, p.y + oy + 1.5);
+            else ctx.lineTo(p.x + ox, p.y + oy + 1.5);
+          });
+          ctx.strokeStyle = pal.catchRim;
+          ctx.lineWidth = 1.05;
+          ctx.stroke();
+        }
+
+        // E. Optional socket mortar ligament for attached hanging slabs
+        if (hingePt) {
+          const hx = hingePt.x + ox;
+          const hy = hingePt.y + oy;
+          ctx.beginPath();
+          ctx.moveTo(hx - 2.2, hy - 3);
+          ctx.lineTo(hx + 2.2, hy - 3);
+          ctx.lineTo(hx + 1.5, hy + 3.5);
+          ctx.lineTo(hx - 1.5, hy + 3.5);
+          ctx.closePath();
+          ctx.fillStyle = tilePat || pal.chipFill;
+          ctx.fill();
+        }
+        return c;
+      }
+
+      function bakeChunkSprites(chunk, tiles, dpr) {
+        const bw = Math.ceil(chunk.bbox.w);
+        const bh = Math.ceil(chunk.bbox.h);
+        const slabDepth = chunk.archType === 'splinter' ? 5 : 8;
+        const makeTheme = (mode) => bakeStoneChunkCanvas({
+          polyPts: chunk.polyWorld,
+          scarPts: chunk.scarPts,
+          hingePt: chunk.hingeWorld,
+          ox: -chunk.bbox.x,
+          oy: -chunk.bbox.y,
+          bw,
+          bh,
+          seed: chunk.seed,
+          slabDepth,
+          delamRight: chunk.hingeLeft,
+          tiles,
+          dpr,
+          mode,
+        });
+        chunk.sprites = { dark: makeTheme('dark'), light: makeTheme('light') };
+      }
+
+      // Reusable Pre-Baked Realistic Concrete/Plaster Rubble Sprite Pool (zero raw Voronoi polygons!)
+      let rubblePool = null;
+      let rubblePoolDpr = 0;
+
+      function ensureRubblePool(tiles, dpr) {
+        if (rubblePool && rubblePoolDpr === dpr) return rubblePool;
+        rubblePoolDpr = dpr;
+        rubblePool = [];
+        const rPool = createRng(visitSeed + 909);
+
+        const buildFractalShardPts = (rx, ry, seed) => {
+          const r = createRng(seed);
+          const anchors = 6 + Math.floor(r() * 3);
+          let pts = [];
+          for (let i = 0; i < anchors; i++) {
+            const ang = (i / anchors) * Math.PI * 2 + (r() - 0.5) * 0.42;
+            const radScale = 0.55 + r() * 0.58;
+            pts.push({
+              x: Math.cos(ang) * rx * radScale,
+              y: Math.sin(ang) * ry * radScale,
+            });
+          }
+          // Fractal edge subdivision so silhouettes tear like real stone/plaster instead of flat poly edges
+          let rough = 0.24;
+          for (let step = 0; step < 2; step++) {
+            const nxt = [];
+            for (let i = 0; i < pts.length; i++) {
+              const a = pts[i];
+              const b = pts[(i + 1) % pts.length];
+              const dx = b.x - a.x;
+              const dy = b.y - a.y;
+              const len = Math.hypot(dx, dy) || 1;
+              const nx = -dy / len;
+              const ny = dx / len;
+              const disp = (r() - 0.5) * 2 * rough * len;
+              nxt.push(a);
+              nxt.push({ x: (a.x + b.x) * 0.5 + nx * disp, y: (a.y + b.y) * 0.5 + ny * disp });
+            }
+            pts = nxt;
+            rough *= 0.52;
+          }
+          return pts;
+        };
+
+        for (let i = 0; i < 12; i++) {
+          const kind = i % 3; // 0: chunky core, 1: peeled plaster flake, 2: elongated wall splinter
+          const rx = kind === 0 ? 15 + rPool() * 9 : kind === 1 ? 13 + rPool() * 7 : 11 + rPool() * 7;
+          const ry = kind === 0 ? 12 + rPool() * 8 : kind === 1 ? 7 + rPool() * 5 : 6 + rPool() * 5;
+          const seed = visitSeed + 1200 + i * 37;
+          const polyPts = buildFractalShardPts(rx, ry, seed);
+          const scarPts = polyPts.slice(0, Math.max(3, Math.floor(polyPts.length * 0.42)));
+          const depth = kind === 0 ? 6 : kind === 1 ? 3.2 : 4.5;
+          const minX = Math.min(...polyPts.map((p) => p.x));
+          const maxX = Math.max(...polyPts.map((p) => p.x));
+          const minY = Math.min(...polyPts.map((p) => p.y));
+          const maxY = Math.max(...polyPts.map((p) => p.y));
+          const bw = Math.ceil(maxX - minX + 8);
+          const bh = Math.ceil(maxY - minY + depth + 6);
+          const ox = -minX + 4;
+          const oy = -minY + 3;
+          const opts = {
+            polyPts,
+            scarPts,
+            hingePt: null,
+            ox,
+            oy,
+            bw,
+            bh,
+            seed,
+            slabDepth: depth,
+            delamRight: (i & 1) === 0,
+            tiles,
+            dpr,
+          };
+          rubblePool.push({
+            w: bw,
+            h: bh,
+            dark: bakeStoneChunkCanvas({ ...opts, mode: 'dark' }),
+            light: bakeStoneChunkCanvas({ ...opts, mode: 'light' }),
+          });
+        }
+        return rubblePool;
+      }
+
+      function bakeTopEdgeBitmap(g, mode, tiles, dpr) {
+        const pal = PALETTE[mode];
+        const c = document.createElement('canvas');
+        c.width = Math.round(g.w * dpr);
+        c.height = Math.round(g.edgeH * dpr);
+        const ctx = c.getContext('2d');
+        if (!ctx) return c;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const pat = ctx.createPattern(tiles[mode], 'repeat');
+
+        // 1. Contour-matched cast drop shadow feathered seamlessly to 0 alpha well before canvas bottom edge
+        ctx.save();
+        ctx.filter = 'blur(9px)';
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        g.topInner.forEach((p) => ctx.lineTo(p.x, p.y + 20));
+        ctx.lineTo(g.w, 0);
+        ctx.closePath();
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.7)';
+        ctx.fill();
+        ctx.restore();
+
+        ctx.save();
+        ctx.globalCompositeOperation = 'destination-out';
+        const fadeTop = ctx.createLinearGradient(0, g.edgeH - 42, 0, g.edgeH);
+        fadeTop.addColorStop(0, 'rgba(0,0,0,0)');
+        fadeTop.addColorStop(1, 'rgba(0,0,0,1)');
+        ctx.fillStyle = fadeTop;
+        ctx.fillRect(0, g.edgeH - 42, g.w, 42);
+        ctx.restore();
+
+        // 2. Exposed broken aggregate concrete thickness band (shadowed overhang soffit + scar pockets)
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        g.topInner.forEach((p) => ctx.lineTo(p.x, p.y));
+        ctx.lineTo(g.w, 0);
+        ctx.closePath();
+        ctx.fillStyle = pat || pal.wall;
+        ctx.fill();
+        // Darken upper overhang soffit via downward ambient occlusion
+        ctx.fillStyle = mode === 'dark' ? 'rgba(0, 0, 0, 0.42)' : 'rgba(28, 25, 21, 0.24)';
+        ctx.fill();
+
+        // Recessed socket pocket interiors revealed cleanly once chunk snaps (no harsh rectangular border stroke)
+        g.socketChunks.forEach((sk) => {
+          if (!sk.detached) return;
+          ctx.save();
+          ctx.beginPath();
+          sk.scarPts.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+          for (let i = sk.scarPts.length - 1; i >= 0; i--) {
+            const lt = i / Math.max(1, sk.scarPts.length - 1);
+            ctx.lineTo(sk.scarPts[i].x, sk.scarPts[i].y + Math.sin(lt * Math.PI) * 14);
+          }
+          ctx.closePath();
+          ctx.fillStyle = pat || pal.wall;
+          ctx.fill();
+          ctx.fillStyle = mode === 'dark' ? 'rgba(0,0,0,0.34)' : 'rgba(40,35,28,0.18)';
+          ctx.fill();
+          ctx.restore();
+        });
+
+        // 3. Primary matte outer plaster skin (#1B1B1B / #D8D3CC)
+        ctx.beginPath();
+        ctx.moveTo(0, 0);
+        g.topOuter.forEach((p) => ctx.lineTo(p.x, p.y));
+        ctx.lineTo(g.w, 0);
+        ctx.closePath();
+        ctx.fillStyle = pal.wall;
+        ctx.fill();
+
+        // 4. Stepped delamination bays along outer edge (peeled paint layer)
+        const rDelam = createRng(551);
+        for (let k = 0; k < 7; k++) {
+          const iStart = Math.floor((0.08 + k * 0.125) * (g.topOuter.length - 16));
+          const span = 6 + Math.floor(rDelam() * 10);
+          ctx.beginPath();
+          for (let j = 0; j <= span; j++) {
+            const p = g.topOuter[iStart + j];
+            if (j === 0) ctx.moveTo(p.x, p.y);
+            else ctx.lineTo(p.x, p.y);
+          }
+          for (let j = span; j >= 0; j--) {
+            const p = g.topOuter[iStart + j];
+            const dip = Math.sin((j / span) * Math.PI) * (5 + rDelam() * 8);
+            ctx.lineTo(p.x, p.y - dip);
+          }
+          ctx.closePath();
+          ctx.fillStyle = pal.delam;
+          ctx.fill();
+        }
+
+        // 5. Crisp directional catch-edge highlight strictly on sheared upper rim (zero uniform glow stroke)
+        ctx.beginPath();
+        g.topOuter.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+        ctx.strokeStyle = pal.creviceCore;
+        ctx.lineWidth = 1.25;
+        ctx.stroke();
+
+        return c;
+      }
+
+      function bakeBottomEdgeBitmap(g, mode, tiles, dpr) {
+        const pal = PALETTE[mode];
+        const c = document.createElement('canvas');
+        c.width = Math.round(g.w * dpr);
+        c.height = Math.round(g.edgeH * dpr);
+        const ctx = c.getContext('2d');
+        if (!ctx) return c;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const pat = ctx.createPattern(tiles[mode], 'repeat');
+
+        // 1. Contoured inner water reflection shadow feathered smoothly to 0 alpha before canvas top edge
+        ctx.save();
+        ctx.filter = 'blur(9px)';
+        ctx.beginPath();
+        ctx.moveTo(0, g.edgeH);
+        g.botInner.forEach((p) => ctx.lineTo(p.x, p.y - 18));
+        ctx.lineTo(g.w, g.edgeH);
+        ctx.closePath();
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.7)';
+        ctx.fill();
+        ctx.restore();
+
+        ctx.save();
+        ctx.globalCompositeOperation = 'destination-out';
+        const fadeBot = ctx.createLinearGradient(0, 0, 0, 42);
+        fadeBot.addColorStop(0, 'rgba(0,0,0,1)');
+        fadeBot.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = fadeBot;
+        ctx.fillRect(0, 0, g.w, 42);
+        ctx.restore();
+
+        // 2. Exposed aggregate broken sill facing upward toward light!
+        ctx.beginPath();
+        ctx.moveTo(0, g.edgeH);
+        g.botInner.forEach((p) => ctx.lineTo(p.x, p.y));
+        ctx.lineTo(g.w, g.edgeH);
+        ctx.closePath();
+        ctx.fillStyle = pat || pal.wall;
+        ctx.fill();
+
+        // Crisp key-lit ridge along the upper inner fracture plane
+        ctx.beginPath();
+        g.botInner.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y + 0.6) : ctx.lineTo(p.x, p.y + 0.6)));
+        ctx.strokeStyle = pal.catchRim;
+        ctx.lineWidth = 1.3;
+        ctx.stroke();
+
+        // 3. Lower matte plaster skin (#1B1B1B / #D8D3CC)
+        ctx.beginPath();
+        ctx.moveTo(0, g.edgeH);
+        g.botOuter.forEach((p) => ctx.lineTo(p.x, p.y));
+        ctx.lineTo(g.w, g.edgeH);
+        ctx.closePath();
+        ctx.fillStyle = pal.wall;
+        ctx.fill();
+
+        ctx.beginPath();
+        g.botOuter.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+        ctx.strokeStyle = pal.creviceCore;
+        ctx.lineWidth = 1.1;
+        ctx.stroke();
+
+        return c;
+      }
+
+      function rebuildAllBakedAssets(forceRegen) {
+        const w = Math.max(320, cavityInner.getBoundingClientRect().width || window.innerWidth);
+        const isMob = w <= 767;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        if (forceRegen || !geo || Math.abs(geo.w - w) > 2) {
+          geo = buildSharedGeometry(w, isMob);
+          const tiles = ensureConcreteTiles();
+          geo.socketChunks.forEach((ch) => bakeChunkSprites(ch, tiles, dpr));
+          geo.darkTopEdge = bakeTopEdgeBitmap(geo, 'dark', tiles, dpr);
+          geo.lightTopEdge = bakeTopEdgeBitmap(geo, 'light', tiles, dpr);
+          geo.darkBotEdge = bakeBottomEdgeBitmap(geo, 'dark', tiles, dpr);
+          geo.lightBotEdge = bakeBottomEdgeBitmap(geo, 'light', tiles, dpr);
+          lastWidth = w;
+          syncShardButtons();
+        }
+        paintCurrentThemeStaticCanvases();
+      }
+
+      function paintCurrentThemeStaticCanvases() {
+        if (!geo) return;
+        const mode = isLightMode() ? 'light' : 'dark';
+        const pal = PALETTE[mode];
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        // Edge canvases (<0.3ms GPU blit from cached dual-theme bitmaps!)
+        [
+          [edgeTopCanvas, mode === 'dark' ? geo.darkTopEdge : geo.lightTopEdge, geo.w, geo.edgeH],
+          [edgeBotCanvas, mode === 'dark' ? geo.darkBotEdge : geo.lightBotEdge, geo.w, geo.edgeH],
+        ].forEach(([canvas, bmp, cw, ch]) => {
+          if (!bmp) return;
+          canvas.width = Math.round(cw * dpr);
+          canvas.height = Math.round(ch * dpr);
+          const ctx = canvas.getContext('2d');
+          if (ctx) {
+            ctx.setTransform(1, 0, 0, 1, 0, 0);
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.drawImage(bmp, 0, 0, canvas.width, canvas.height);
+          }
+        });
+
+        // Surface spiderweb cracks bleeding upward & downward from exact broken-rim notch vertices
+        const drawSurface = (canvas, trees, isTop) => {
+          canvas.width = Math.round(geo.w * dpr);
+          canvas.height = Math.round(geo.surfH * dpr);
+          const ctx = canvas.getContext('2d');
+          if (!ctx) return;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          ctx.clearRect(0, 0, geo.w, geo.surfH);
+          if (stage === 0) return;
+
+          const overlap = geo.surfH - geo.bleedAbove;
+          const grad = ctx.createLinearGradient(0, isTop ? geo.bleedAbove : overlap, 0, isTop ? 0 : geo.surfH);
+          const [fr, fg, fb] = pal.fissureFade;
+          grad.addColorStop(0, `rgba(${fr},${fg},${fb},0.92)`);
+          grad.addColorStop(0.55, `rgba(${fr},${fg},${fb},0.46)`);
+          grad.addColorStop(1, `rgba(${fr},${fg},${fb},0)`);
+
+          for (let i = 0; i < trees.length; i++) {
+            const tr = trees[i];
+            if (tr.minStage > stage) continue;
+            strokeTaperedRibbon(ctx, tr.pts, tr.rootW, crackGrowProgress, grad, pal.creaseBevel);
+          }
+
+          // When Stages 1-2 slit is active, keep overlay cracks strictly outside the slit aperture itself
+          if (!isBroken) {
+            ctx.globalCompositeOperation = 'destination-out';
+            if (isTop) ctx.fillRect(0, geo.bleedAbove + 18, geo.w, geo.surfH);
+            else ctx.fillRect(0, 0, geo.w, overlap - 18);
+          }
+        };
+
+        drawSurface(surfTopCanvas, geo.surfTopCracks, true);
+        drawSurface(surfBotCanvas, geo.surfBotCracks, false);
+
+        paintSeamCanvas(0);
+        if (stage === 1 || stage === 2) paintSlitMaskCanvas();
+        if (isBroken) startDynamicLoop();
+      }
+
+      // 5. Render Stage 0 Structural Flaw + Very Small Whisper of ASCII Leaking (Static Geometry; Zero Hover Mutation)
+      const seamLeaks = [];
+      const SEAM_GLYPHS = ['·', '.', ':', '~'];
+      let seamRaf = 0;
+      let seamLast = performance.now();
+
+      function paintSeamCanvas(dt) {
+        if (!geo || stage > 0) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const h = 260;
+        if (seamCanvas.width !== Math.round(geo.w * dpr) || seamCanvas.height !== Math.round(h * dpr)) {
+          seamCanvas.width = Math.round(geo.w * dpr);
+          seamCanvas.height = Math.round(h * dpr);
+        }
+        const ctx = seamCanvas.getContext('2d');
+        if (!ctx) return;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, geo.w, h);
+
+        const isLight = isLightMode();
+        const pal = PALETTE[isLight ? 'light' : 'dark'];
+
+        // Draw subtle Stage 0 stress hairline & micro-offshoots cleanly (zero hover change!)
+        geo.seamCracks.forEach((tr) => {
+          if (tr.minStage > 0) return;
+          strokeTaperedRibbon(ctx, tr.pts, tr.rootW, 1.0, pal.creviceCore, pal.creaseBevel);
+        });
+
+        // Tiny pinhole crevice + 2 sub-millimeter spall pits right at center stress hub
+        const [cr, cg, cb] = liveColors.causticRgb;
+        const [gr, gg, gb] = liveColors.glintRgb;
+        ctx.save();
+        ctx.beginPath();
+        ctx.ellipse(geo.hubX, 130.5, 11, 1.4, -0.04, 0, Math.PI * 2);
+        ctx.fillStyle = pal.creviceCore;
+        ctx.fill();
+        ctx.fillStyle = `rgba(${cr},${cg},${cb},${isLight ? 0.14 : 0.24})`;
+        ctx.beginPath();
+        ctx.ellipse(geo.hubX, 130.5, 6, 0.85, -0.04, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        // Very subtle, tiny ASCII glyphs seeping quietly from the narrow pinhole (max 5 particles)
+        if (!reducedMotion && dt > 0) {
+          if (seamLeaks.length < 5 && Math.random() < dt * 2.4) {
+            const dir = Math.random() < 0.5 ? -1 : 1;
+            seamLeaks.push({
+              x: geo.hubX + (Math.random() - 0.5) * 26,
+              y: 130.5 + (Math.random() - 0.5) * 2,
+              vx: (Math.random() - 0.5) * 6,
+              vy: dir * (7 + Math.random() * 11),
+              life: 0,
+              maxLife: 1.3 + Math.random() * 0.9,
+              glyph: SEAM_GLYPHS[Math.floor(Math.random() * SEAM_GLYPHS.length)],
+              glint: Math.random() < 0.35,
+            });
+          }
+          ctx.font = '600 9.5px ui-monospace, SFMono-Regular, Menlo, monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          for (let i = seamLeaks.length - 1; i >= 0; i--) {
+            const p = seamLeaks[i];
+            p.life += dt;
+            if (p.life >= p.maxLife) { seamLeaks.splice(i, 1); continue; }
+            p.x += p.vx * dt;
+            p.y += p.vy * dt;
+            p.vy *= Math.exp(-dt * 1.4);
+            const alpha = Math.sin((p.life / p.maxLife) * Math.PI) * (isLight ? 0.48 : 0.42);
+            ctx.fillStyle = p.glint
+              ? `rgba(${gr},${gg},${gb},${alpha.toFixed(3)})`
+              : `rgba(${cr},${cg},${cb},${alpha.toFixed(3)})`;
+            ctx.fillText(p.glyph, p.x, p.y);
+          }
+        }
+      }
+
+      function tickSeam(now) {
+        seamRaf = 0;
+        if (stage > 0 || isBroken || !seamVisible || document.hidden || reducedMotion) return;
+        const elapsed = now - seamLast;
+        if (elapsed >= 34) {
+          const dt = Math.min(0.05, Math.max(0.001, elapsed / 1000));
+          seamLast = now;
+          paintSeamCanvas(dt);
+        }
+        seamRaf = requestAnimationFrame(tickSeam);
+      }
+
+      function startSeamLoop() {
+        if (seamRaf || stage > 0 || isBroken || reducedMotion || document.hidden) return;
+        seamLast = performance.now();
+        seamRaf = requestAnimationFrame(tickSeam);
+      }
+
+      // 6. Render Stage 1-2 Masked Torn Slit revealing Live Pond Behind Cracked Wall
+      function paintSlitMaskCanvas() {
+        if (!geo || (stage !== 1 && stage !== 2)) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const h = 92;
+        if (slitCanvas.width !== Math.round(geo.w * dpr) || slitCanvas.height !== Math.round(h * dpr)) {
+          slitCanvas.width = Math.round(geo.w * dpr);
+          slitCanvas.height = Math.round(h * dpr);
+        }
+        const ctx = slitCanvas.getContext('2d');
+        if (!ctx) return;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, geo.w, h);
+
+        const mode = isLightMode() ? 'light' : 'dark';
+        const pal = PALETTE[mode];
+        const midY = h * 0.5;
+        const cx = impactNormX * geo.w;
+        const slitHalf = stage === 1 ? 6.5 : 17.5;
+        const spreadHalf = stage === 1 ? Math.min(geo.w * 0.42, 390) : geo.w * 0.49;
+
+        // Fill opaque wall mask cleanly so only the jagged fissure chasm punches transparent!
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.fillStyle = pal.wall;
+        ctx.fillRect(0, 0, geo.w, h);
+
+        // Compute jagged upper & lower slit lip tapering continuously down to 0px hairline tips (zero square block ends!)
+        const rng = createRng(stage === 1 ? 101 : 202);
+        const topSlit = [];
+        const botSlit = [];
+        const rimEnv = [];
+        const steps = 80;
+        for (let i = 0; i <= steps; i++) {
+          const t = i / steps;
+          const x = (cx - spreadHalf) + t * spreadHalf * 2;
+          const distNorm = Math.min(1, Math.abs(x - cx) / spreadHalf);
+          const openEnv = Math.pow(Math.max(0, 1 - distNorm), 1.45);
+          const jAmt = (stage === 1 ? 4.5 : 10.5) * (0.08 + openEnv * 0.92);
+          const j1 = (rng() - 0.5) * jAmt * openEnv;
+          const j2 = (rng() - 0.5) * jAmt * openEnv;
+          topSlit.push({ x, y: midY - slitHalf * openEnv + j1 });
+          botSlit.push({ x, y: midY + slitHalf * openEnv + j2 });
+          rimEnv.push(Math.pow(openEnv, 0.72));
+        }
+
+        // Tapered exposed aggregate rim strictly along torn aperture width (zero blunt ends at openEnv -> 0)
+        const pat = ctx.createPattern(ensureConcreteTiles()[mode], 'repeat');
+        ctx.beginPath();
+        topSlit.forEach((p, i) => {
+          const off = (stage === 1 ? 4.5 : 7.5) * rimEnv[i];
+          if (i === 0) ctx.moveTo(p.x, p.y - off);
+          else ctx.lineTo(p.x, p.y - off);
+        });
+        for (let i = botSlit.length - 1; i >= 0; i--) {
+          const off = (stage === 1 ? 5.2 : 8.5) * rimEnv[i];
+          ctx.lineTo(botSlit[i].x, botSlit[i].y + off);
+        }
+        ctx.closePath();
+        ctx.fillStyle = pat || pal.delam;
+        ctx.fill();
+
+        // Punch ragged hole revealing LIVE POND underneath!
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.beginPath();
+        topSlit.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+        for (let i = botSlit.length - 1; i >= 0; i--) ctx.lineTo(botSlit[i].x, botSlit[i].y);
+        ctx.closePath();
+        ctx.fill();
+
+        // Sharp fracture outline & diagonal stage stress cracks
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.beginPath();
+        topSlit.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+        ctx.strokeStyle = pal.creviceCore;
+        ctx.lineWidth = 1.25;
+        ctx.stroke();
+
+        ctx.beginPath();
+        botSlit.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+        ctx.strokeStyle = pal.catchRim;
+        ctx.lineWidth = 1.1;
+        ctx.stroke();
+
+        geo.seamCracks.forEach((tr) => {
+          if (tr.minStage > stage) return;
+          const shifted = tr.pts.map((p) => ({ x: p.x, y: p.y - 130 + midY }));
+          strokeTaperedRibbon(ctx, shifted, tr.rootW, crackGrowProgress, pal.creviceCore, pal.creaseBevel);
+        });
+      }
+
+      // 7. Dynamic Physics Loop (VORONOI COLLAPSE, SAKUGA IMPACT, DUST, SOCKET SLABS, CAUSTIC BOUNCE)
+      const impacts = [];
+      const fallingSlabs = [];
+      const dustParticles = [];
+      let debrisRaf = 0;
+      let debrisLast = performance.now();
+      let activeDrag = null;
+      let lastPointerX = 0;
+      let pointerVx = 0;
+      let nextDustAt = performance.now() + 1800;
+
+      // Sync invisible hit-target buttons strictly to carved wall sockets
+      function syncShardButtons() {
+        danglingLayer.innerHTML = '';
+        if (!geo) return;
+        geo.socketChunks.forEach((chunk) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'pond-shard-btn pointer';
+          if (chunk.detached) btn.classList.add('is-gone');
+          btn.setAttribute('aria-label', 'Loose broken wall chunk — tap or drag down to snap off into water');
+          btn.style.left = chunk.bbox.x + 'px';
+          btn.style.top = chunk.bbox.y + 'px';
+          btn.style.width = chunk.bbox.w + 'px';
+          btn.style.height = chunk.bbox.h + 'px';
+          btn.style.transformOrigin = `${chunk.hingeWorld.x - chunk.bbox.x}px ${chunk.hingeWorld.y - chunk.bbox.y}px`;
+
+          btn.addEventListener('pointerenter', (ev) => {
+            if (ev.pointerType === 'touch' || chunk.detached || !isBroken) return;
+            const impulse = Math.max(-95, Math.min(95, (pointerVx || (Math.random() < 0.5 ? -35 : 35)) * 0.14));
+            chunk.vel += impulse;
+            spawnDustCluster(chunk.hingeWorld.x, chunk.hingeWorld.y + 18, 2);
+            startDynamicLoop();
+          });
+
+          btn.addEventListener('pointerdown', (ev) => {
+            if (!ev.isTrusted || !ev.isPrimary || chunk.detached || !isBroken) return;
+            ev.stopPropagation();
+            try { btn.setPointerCapture(ev.pointerId); } catch {}
+            activeDrag = {
+              chunk,
+              btn,
+              pointerId: ev.pointerId,
+              startX: ev.clientX,
+              startY: ev.clientY,
+              lastX: ev.clientX,
+              lastY: ev.clientY,
+              dragDist: 0,
+            };
+          });
+
+          btn.addEventListener('pointermove', (ev) => {
+            if (!activeDrag || activeDrag.pointerId !== ev.pointerId || activeDrag.chunk !== chunk) return;
+            const dy = Math.max(0, ev.clientY - activeDrag.startY);
+            const dx = ev.clientX - activeDrag.startX;
+            activeDrag.dragDist = Math.hypot(dx, dy);
+            activeDrag.lastX = ev.clientX;
+            activeDrag.lastY = ev.clientY;
+
+            const pullNorm = Math.min(1, dy / 34);
+            chunk.pullTension = pullNorm;
+            const dir = chunk.hingeWorld.x > chunk.bbox.x + chunk.bbox.w * 0.5 ? -1 : 1;
+            chunk.angle = dir * pullNorm * 28;
+            if (Math.random() < 0.35) spawnDustCluster(chunk.hingeWorld.x, chunk.hingeWorld.y + 8, 1);
+
+            const p = getPond();
+            if (p) p.playPeelStress(pullNorm, chunk.hingeWorld.x / geo.w);
+            startDynamicLoop();
+
+            if (pullNorm >= 0.96) {
+              snapChunkFree(chunk, btn, dx * 2.5, 45);
+              activeDrag = null;
+            }
+          });
+
+          const finishDrag = (ev) => {
+            if (!activeDrag || activeDrag.pointerId !== ev.pointerId || activeDrag.chunk !== chunk) return;
+            try { btn.releasePointerCapture(ev.pointerId); } catch {}
+            const dist = activeDrag.dragDist;
+            activeDrag = null;
+            if (dist <= 9) {
+              snapChunkFree(chunk, btn, (Math.random() - 0.5) * 40, 30);
+            } else {
+              chunk.pullTension = 0;
+              startDynamicLoop();
+            }
+          };
+
+          btn.addEventListener('pointerup', finishDrag);
+          btn.addEventListener('pointercancel', finishDrag);
+
+          chunk.btnEl = btn;
+          danglingLayer.appendChild(btn);
+        });
+      }
+
+      function snapChunkFree(chunk, btn, vxInit, vyInit) {
+        if (chunk.detached) return;
+        chunk.detached = true;
+        btn.classList.add('is-gone');
+        btn.blur();
+
+        const normX = geo ? chunk.hingeWorld.x / geo.w : 0.5;
+        const p = getPond();
+        if (p) p.playShardSnap(normX);
+
+        // Reveal exposed raw mortar pocket scar cleanly on top edge canvas immediately!
+        if (geo) {
+          const tiles = ensureConcreteTiles();
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          geo.darkTopEdge = bakeTopEdgeBitmap(geo, 'dark', tiles, dpr);
+          geo.lightTopEdge = bakeTopEdgeBitmap(geo, 'light', tiles, dpr);
+          paintCurrentThemeStaticCanvases();
+        }
+
+        const innerH = cavityInner.getBoundingClientRect().height || 520;
+        const cx = chunk.bbox.x + chunk.bbox.w * 0.5;
+        const cy = chunk.bbox.y + chunk.bbox.h * 0.5;
+        spawnDustCluster(chunk.hingeWorld.x, chunk.hingeWorld.y + 8, 8);
+
+        fallingSlabs.push({
+          x: cx,
+          y: cy,
+          vx: vxInit,
+          vy: vyInit,
+          rot: (chunk.angle * Math.PI) / 180,
+          vRot: (Math.random() < 0.5 ? -1 : 1) * (3.0 + Math.random() * 2.5),
+          tumble: 0,
+          vTumble: 3.4 + Math.random() * 2.8,
+          scale: 1,
+          targetY: innerH * (0.44 + Math.random() * 0.26),
+          splashed: false,
+          sinkY: 0,
+          submergedAlpha: 1,
+          splashRing: 0,
+          spriteDark: chunk.sprites ? chunk.sprites.dark : null,
+          spriteLight: chunk.sprites ? chunk.sprites.light : null,
+          w: chunk.bbox.w,
+          h: chunk.bbox.h,
+        });
+        startDynamicLoop();
+      }
+
+      function spawnDustCluster(x, y, count) {
+        if (reducedMotion) return;
+        for (let i = 0; i < count; i++) {
+          dustParticles.push({
+            x: x + (Math.random() - 0.5) * 26,
+            y: y + (Math.random() - 0.5) * 10,
+            vx: (Math.random() - 0.5) * 32,
+            vy: 14 + Math.random() * 44,
+            size: 1.1 + Math.random() * 2.1,
+            life: 0,
+            maxLife: 0.75 + Math.random() * 0.7,
+            isChip: Math.random() < 0.35,
+            rot: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 9,
+          });
+        }
+      }
+
+      function spawnVoronoiCollapseCascade(normX) {
+        if (!geo || reducedMotion) return;
+        const rect = cavityInner.getBoundingClientRect();
+        const w = rect.width || geo.w;
+        const h = rect.height || 560;
+        const cx = normX * w;
+        const tiles = ensureConcreteTiles();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const pool = ensureRubblePool(tiles, dpr);
+        const rng = createRng(visitSeed + 8842);
+
+        // Spawn 22 staggered pre-baked multi-layer concrete/plaster chunks (zero crude Voronoi polygons!)
+        const count = w <= 767 ? 14 : 22;
+        for (let i = 0; i < count; i++) {
+          const sp = pool[Math.floor(rng() * pool.length)];
+          const sx = Math.max(24, Math.min(w - 24, cx + (rng() - 0.5) * Math.pow(rng(), 0.75) * w * 0.92));
+          const sy = 56 + (rng() - 0.5) * 62;
+          const dx = sx - cx;
+          const dist = Math.abs(dx) + 28;
+          const sc = 0.58 + rng() * 0.58;
+          fallingSlabs.push({
+            x: sx,
+            y: sy,
+            vx: (dx / dist) * (35 + rng() * 82) + (rng() - 0.5) * 42,
+            vy: -32 - rng() * 84,
+            rot: (rng() - 0.5) * Math.PI * 2,
+            vRot: (rng() < 0.5 ? -1 : 1) * (2.2 + rng() * 4.2),
+            tumble: rng() * Math.PI * 2,
+            vTumble: 3.5 + rng() * 5.2,
+            scale: sc,
+            targetY: h * (0.42 + rng() * 0.32),
+            delay: Math.min(0.18, (dist / Math.max(320, w)) * 0.24 + rng() * 0.05),
+            age: 0,
+            splashed: false,
+            sinkY: 0,
+            submergedAlpha: 1,
+            splashRing: 0,
+            isVoronoi: true,
+            spriteDark: sp.dark,
+            spriteLight: sp.light,
+            w: sp.w,
+            h: sp.h,
+          });
+        }
+        spawnDustCluster(cx, 108, 22);
+      }
+
+      function spawnMonochromeImpact(normX, level) {
+        if (reducedMotion) return;
+        const innerRect = cavityInner.getBoundingClientRect();
+        const w = innerRect.width || (geo ? geo.w : window.innerWidth);
+        const h = innerRect.height || 560;
+        const cy = level === 3 ? 96 : h * 0.5;
+        impacts.push({
+          x: normX * w,
+          y: cy,
+          life: 0,
+          maxLife: level === 3 ? 0.19 : 0.13,
+          level,
+        });
+        spawnDustCluster(normX * w, cy, level === 3 ? 24 : level === 2 ? 15 : 9);
+      }
+
+      // 8. Caustic Water Reflection Grazing Underside Overhang (throttled ~12fps, small 92px strip!)
+      let lastCausticAt = 0;
+      function updateEdgeCaustic(now) {
+        if (!isBroken || !geo || !cavityVisible) return;
+        if (now - lastCausticAt < 82) return;
+        lastCausticAt = now;
+
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const h = 92;
+        if (causticCanvas.width !== Math.round(geo.w * dpr) || causticCanvas.height !== Math.round(h * dpr)) {
+          causticCanvas.width = Math.round(geo.w * dpr);
+          causticCanvas.height = Math.round(h * dpr);
+        }
+        const ctx = causticCanvas.getContext('2d');
+        if (!ctx) return;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, geo.w, h);
+
+        const [cr, cg, cb] = liveColors.causticRgb;
+        const isLight = isLightMode();
+        const tSec = now * 0.0018;
+
+        // Smooth continuous caustic light band between topOuter and topInner (zero vertical stripe gaps!)
+        const grad = ctx.createLinearGradient(0, 0, geo.w, 0);
+        for (let s = 0; s <= 12; s++) {
+          const u = s / 12;
+          const shimmer = 0.42 + 0.58 * Math.sin(tSec + u * Math.PI * 5.2);
+          const alpha = (isLight ? 0.09 : 0.2) * shimmer;
+          grad.addColorStop(u, `rgba(${cr},${cg},${cb},${alpha.toFixed(3)})`);
+        }
+
+        ctx.beginPath();
+        geo.topOuter.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y + 1) : ctx.lineTo(p.x, p.y + 1)));
+        for (let i = geo.topInner.length - 1; i >= 0; i--) {
+          ctx.lineTo(geo.topInner[i].x, geo.topInner[i].y);
+        }
+        ctx.closePath();
+        ctx.fillStyle = grad;
+        ctx.fill();
+      }
+
+      // Main Dynamic Animation Loop (Dirty-Band Clear + Idle 25fps Throttle -> Zero GPU Fill Bottleneck!)
+      let prevClearFull = true;
+      function tickDynamic(now) {
+        debrisRaf = 0;
+        const hasFastActivity =
+          fallingSlabs.length > 0 ||
+          impacts.length > 0 ||
+          dustParticles.length > 0 ||
+          crackGrowProgress < 1 ||
+          activeDrag !== null;
+
+        const elapsed = now - debrisLast;
+        // Throttle quiet ambient slab sway to ~25fps while keeping bursts at full 60fps
+        if (!hasFastActivity && elapsed < 38) {
+          if (isBroken && cavityVisible && !reducedMotion) {
+            updateEdgeCaustic(now);
+            debrisRaf = requestAnimationFrame(tickDynamic);
+          }
+          return;
+        }
+
+        const dt = Math.min(0.05, Math.max(0.001, elapsed / 1000));
+        debrisLast = now;
+
+        let keepAlive = false;
+
+        // Progressive crack propagation wave
+        if (crackGrowProgress < 1) {
+          crackGrowProgress = Math.min(1, crackGrowProgress + dt * 4.2);
+          paintCurrentThemeStaticCanvases();
+          keepAlive = true;
+        }
+
+        // Socket-born chunk async physics: individual masses, rest droop & asynchronous gusts
+        if (isBroken && geo && !reducedMotion) {
+          for (let i = 0; i < geo.socketChunks.length; i++) {
+            const ch = geo.socketChunks[i];
+            if (ch.detached || (activeDrag && activeDrag.chunk === ch)) continue;
+            if (now >= ch.nextGustAt) {
+              ch.nextGustAt = now + (ch.archType === 'heavy' ? 4200 : 2100) + Math.random() * 4400;
+              ch.vel += (Math.random() - 0.5) * (ch.archType === 'heavy' ? 3.5 : ch.archType === 'loose' ? 14 : 22);
+            }
+            const ambientTarget = ch.baseDroop + Math.sin(now * 0.001 * ch.naturalHz * Math.PI + ch.phase) * ch.amp;
+            const acc = (ambientTarget - ch.angle) * (ch.archType === 'heavy' ? 34 : 22) - ch.vel * 4.6;
+            ch.vel += acc * dt;
+            ch.angle += ch.vel * dt;
+            if (Math.abs(ch.vel) > 0.04 || Math.abs(ch.angle - ambientTarget) > 0.03) {
+              keepAlive = true;
+            }
+          }
+        }
+
+        const mode = isLightMode() ? 'light' : 'dark';
+        const pal = PALETTE[mode];
+        const innerRect = cavityInner.getBoundingClientRect();
+        const w = innerRect.width || (geo ? geo.w : window.innerWidth);
+        const h = innerRect.height || 560;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        if (debrisCanvas.width !== Math.round(w * dpr) || debrisCanvas.height !== Math.round(h * dpr)) {
+          debrisCanvas.width = Math.round(w * dpr);
+          debrisCanvas.height = Math.round(h * dpr);
+          prevClearFull = true;
+        }
+        const ctx = debrisCanvas.getContext('2d');
+        if (ctx) {
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          // Only clear full canvas during active fall/dust/splash; otherwise clear strictly upper overhang band!
+          const topBandH = Math.min(h, Math.ceil((geo ? geo.edgeH : 126) + 92));
+          if (hasFastActivity || prevClearFull) {
+            ctx.clearRect(0, 0, w, h);
+            prevClearFull = hasFastActivity;
+          } else {
+            ctx.clearRect(0, 0, w, topBandH);
+          }
+
+          // Draw attached socket-born cantilever slabs inside upper cavity bays
+          if (isBroken && geo) {
+            geo.socketChunks.forEach((ch) => {
+              if (ch.detached || !ch.sprites) return;
+              const bmp = mode === 'dark' ? ch.sprites.dark : ch.sprites.light;
+              const hx = ch.hingeWorld.x;
+              const hy = ch.hingeWorld.y;
+              ctx.save();
+              ctx.translate(hx, hy);
+              ctx.rotate((ch.angle * Math.PI) / 180);
+              ctx.drawImage(bmp, ch.bbox.x - hx, ch.bbox.y - hy, ch.bbox.w, ch.bbox.h);
+              ctx.restore();
+            });
+          }
+
+          // Sakuga monochrome impact star & stress flash (<190ms)
+          for (let i = impacts.length - 1; i >= 0; i--) {
+            const im = impacts[i];
+            im.life += dt;
+            if (im.life >= im.maxLife) { impacts.splice(i, 1); continue; }
+            keepAlive = true;
+            const k = 1 - im.life / im.maxLife;
+            const cy = typeof im.y === 'number' ? im.y : h * 0.5;
+            ctx.save();
+            ctx.strokeStyle = pal.flash;
+            ctx.globalAlpha = k * 0.92;
+            ctx.lineWidth = (im.level === 3 ? 2.4 : 1.5) * k + 0.3;
+            const ray = (im.level === 3 ? 180 : 88) * (1 - k * 0.4);
+            ctx.beginPath();
+            ctx.moveTo(im.x - ray, cy);
+            ctx.lineTo(im.x + ray, cy);
+            ctx.moveTo(im.x - 16 * k, cy - 28 * k);
+            ctx.lineTo(im.x + 16 * k, cy + 28 * k);
+            ctx.moveTo(im.x + 14 * k, cy - 22 * k);
+            ctx.lineTo(im.x - 14 * k, cy + 22 * k);
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // Pre-baked 3D concrete rubble & snapped ceiling slabs falling + natural waterline submersion
+          for (let i = fallingSlabs.length - 1; i >= 0; i--) {
+            const sh = fallingSlabs[i];
+            keepAlive = true;
+            if (sh.delay && sh.age < sh.delay) {
+              sh.age += dt;
+              continue;
+            }
+            if (!sh.splashed) {
+              sh.vy += 1080 * dt;
+              sh.x += sh.vx * dt;
+              sh.y += sh.vy * dt;
+              sh.rot += sh.vRot * dt;
+              sh.tumble = (sh.tumble || 0) + (sh.vTumble || 3.6) * dt;
+              if (sh.y >= sh.targetY) {
+                sh.splashed = true;
+                sh.sinkY = 0;
+                sh.vy *= 0.14;
+                sh.vx *= 0.18;
+                sh.splashRing = 0.01;
+                const p = getPond();
+                if (p && w > 0 && h > 0) {
+                  p.dropDebrisSplash(sh.x / w, sh.y / h, sh.isVoronoi ? 0.55 : 0.95, true);
+                }
+              }
+            } else {
+              sh.sinkY += sh.vy * dt;
+              sh.y += sh.vy * dt;
+              sh.submergedAlpha -= dt * 2.4;
+              sh.splashRing += dt * 2.8;
+              if (sh.submergedAlpha <= 0) {
+                fallingSlabs.splice(i, 1);
+                continue;
+              }
+            }
+
+            const bmp = mode === 'dark' ? sh.spriteDark : sh.spriteLight;
+            if (bmp) {
+              const sc = sh.scale || 1;
+              const dw = sh.w * sc;
+              const dh = sh.h * sc;
+              const perspY = sh.splashed ? 0.85 : (0.68 + 0.32 * Math.abs(Math.cos(sh.tumble || 0)));
+
+              ctx.save();
+              if (sh.splashed) {
+                // Clip smoothly along horizontal waterline as real stone sinks cleanly beneath water
+                ctx.beginPath();
+                ctx.rect(sh.x - dw, sh.targetY - dh, dw * 2, dh + Math.max(0, 10 - sh.sinkY * 0.6));
+                ctx.clip();
+                ctx.globalAlpha = Math.max(0, sh.submergedAlpha * 0.78);
+              }
+              ctx.translate(sh.x, sh.y);
+              ctx.rotate(sh.rot);
+              ctx.scale(1, perspY);
+              ctx.drawImage(bmp, -dw * 0.5, -dh * 0.5, dw, dh);
+              ctx.restore();
+            }
+
+            // Crisp surface entry water ring (no polygon wireframe outlines!)
+            if (sh.splashed && sh.splashRing > 0 && sh.splashRing < 1) {
+              const rk = 1 - sh.splashRing;
+              const rad = (12 + sh.splashRing * 28) * (sh.scale || 1);
+              ctx.beginPath();
+              ctx.ellipse(sh.x, sh.targetY, rad, rad * 0.32, 0, 0, Math.PI * 2);
+              ctx.strokeStyle = `rgba(${liveColors.glintRgb[0]},${liveColors.glintRgb[1]},${liveColors.glintRgb[2]},${(rk * 0.55).toFixed(3)})`;
+              ctx.lineWidth = Math.max(0.5, 1.2 * rk);
+              ctx.stroke();
+            }
+          }
+
+          // Fine falling mortar dust grains & aggregate chips
+          for (let i = dustParticles.length - 1; i >= 0; i--) {
+            const d = dustParticles[i];
+            keepAlive = true;
+            d.life += dt;
+            if (d.life >= d.maxLife) { dustParticles.splice(i, 1); continue; }
+            d.vy += (d.isChip ? 620 : 190) * dt;
+            d.x += d.vx * dt;
+            d.y += d.vy * dt;
+            d.rot += d.vRot * dt;
+            const a = (1 - d.life / d.maxLife) * 0.85;
+            ctx.save();
+            ctx.translate(d.x, d.y);
+            if (d.isChip) {
+              ctx.rotate(d.rot);
+              ctx.fillStyle = pal.chipFill;
+              ctx.globalAlpha = a;
+              ctx.fillRect(-d.size, -d.size * 0.7, d.size * 2, d.size * 1.4);
+            } else {
+              ctx.fillStyle = `rgba(${pal.dust[0]},${pal.dust[1]},${pal.dust[2]},${a})`;
+              ctx.fillRect(-d.size * 0.5, -d.size * 0.5, d.size, d.size);
+            }
+            ctx.restore();
+          }
+        }
+
+        // Occasional rare micro-dust grain dropping into water once opened
+        if (isBroken && cavityVisible && !reducedMotion && now >= nextDustAt) {
+          nextDustAt = now + 2600 + Math.random() * 3200;
+          const dx = w * (0.1 + Math.random() * 0.8);
+          dustParticles.push({
+            x: dx,
+            y: 34,
+            vx: (Math.random() - 0.5) * 8,
+            vy: 28,
+            size: 1.5,
+            life: 0,
+            maxLife: 1.1,
+            isChip: false,
+            rot: 0,
+            vRot: 0,
+          });
+          setTimeout(() => {
+            if (isBroken && cavityVisible && pond) pond.dropDebrisSplash(dx / w, 0.45, 0.24, false);
+          }, 550);
+          keepAlive = true;
+        }
+
+        if (isBroken && cavityVisible && !reducedMotion) {
+          updateEdgeCaustic(now);
+          keepAlive = true;
+        }
+
+        if (keepAlive && !document.hidden) {
+          debrisRaf = requestAnimationFrame(tickDynamic);
+        }
+      }
+
+      function startDynamicLoop() {
+        if (debrisRaf || document.hidden) return;
+        debrisLast = performance.now();
+        debrisRaf = requestAnimationFrame(tickDynamic);
+      }
+
+      // 9. Lazy Pond Handle + Scroll Audio Mix + Theme & Resize Wiring
+      function getPond() {
+        if (!pond && typeof window.mountAsciiPond === 'function') {
+          pond = window.mountAsciiPond(pondCanvas, { detail: 2.0 });
+          const sonicsEl = document.getElementById('sonics-audio-element');
+          if (sonicsEl) {
+            if (!sonicsEl.paused) pond.setDucked(true);
+            sonicsEl.addEventListener('play', () => pond && pond.setDucked(true));
+            sonicsEl.addEventListener('pause', () => pond && pond.setDucked(false));
+            sonicsEl.addEventListener('ended', () => pond && pond.setDucked(false));
+          }
+        }
+        return pond;
+      }
+
+      let touchScrollPt = null;
+
+      // Track active touch-drag scrolling only (never synthetic scrollIntoView / lenis.resize clamps)
+      window.addEventListener('touchstart', (ev) => {
+        if (ev.touches && ev.touches[0]) touchScrollPt = { x: ev.touches[0].clientX, y: ev.touches[0].clientY };
+      }, { passive: true });
+      window.addEventListener('touchmove', (ev) => {
+        if (touchScrollPt && ev.touches && ev.touches[0]) {
+          if (Math.hypot(ev.touches[0].clientX - touchScrollPt.x, ev.touches[0].clientY - touchScrollPt.y) > 9) {
+            touchMovedAt = performance.now();
+          }
+        }
+      }, { passive: true });
+
+      // Width-only ResizeObserver on fixed-height inner container (zero height-transition thrash!)
+      let resizeDeb = 0;
+      if ('ResizeObserver' in window) {
+        new ResizeObserver((entries) => {
+          const w = entries[0]?.contentRect?.width || 0;
+          if (Math.abs(w - lastWidth) < 2) return;
+          clearTimeout(resizeDeb);
+          resizeDeb = setTimeout(() => rebuildAllBakedAssets(true), 80);
+        }).observe(cavityInner);
+      }
+
+      // Instant theme flip observer (synced with __themeLiquid wipe at t=0ms)
+      const themeObs = new MutationObserver(() => paintCurrentThemeStaticCanvases());
+      themeObs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+      themeObs.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+
+      // Seam & Cavity IntersectionObservers for offscreen pause + scroll-past water fade
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver((entries) => {
+          seamVisible = Boolean(entries[0] && entries[0].isIntersecting);
+          if (seamVisible && stage === 0 && !isBroken) startSeamLoop();
+        }, { rootMargin: '120px' }).observe(seamCanvas);
+
+        new IntersectionObserver((entries) => {
+          const entry = entries[0];
+          if (!entry) return;
+          cavityVisible = entry.intersectionRatio > 0.01;
+          if (!pond) return;
+          const ratio = entry.intersectionRatio;
+          if (ratio <= 0.01) {
+            pond.setScrollMix(0);
+            if (isBroken) pond.pause();
+          } else {
+            pond.resume();
+            pond.setScrollMix(Math.min(1, ratio / 0.35));
+            startDynamicLoop();
+          }
+        }, { threshold: [0, 0.05, 0.14, 0.28, 0.45] }).observe(cavity);
+      } else {
+        seamVisible = true;
+        startSeamLoop();
+      }
+
+      // Track pointer velocity over cavity for natural cursor-brush sway
+      cavityInner.addEventListener('pointermove', (e) => {
+        if (e.pointerType === 'touch') return;
+        pointerVx = e.clientX - lastPointerX;
+        lastPointerX = e.clientX;
+      }, { passive: true });
+
+      // Zero-reflow adjacent shake using Web Animations API (keeps position:sticky & nav clean!)
+      function triggerPageShake(level) {
+        if (reducedMotion || typeof Element.prototype.animate !== 'function') return;
+        const els = [
+          document.getElementById('creative-works'),
+          section,
+          document.querySelector('main > footer'),
+        ].filter(Boolean);
+        const amp = level === 1 ? 4 : level === 2 ? 8 : 13;
+        const dur = level === 1 ? 220 : level === 2 ? 310 : 440;
+        els.forEach((el) => {
+          el.animate(
+            [
+              { transform: 'translate3d(0,0,0)' },
+              { transform: `translate3d(${-amp}px, ${amp * 0.4}px, 0)` },
+              { transform: `translate3d(${amp}px, ${-amp * 0.4}px, 0)` },
+              { transform: `translate3d(${-amp * 0.5}px, ${amp * 0.25}px, 0)` },
+              { transform: 'translate3d(0,0,0)' },
+            ],
+            { duration: dur, easing: 'cubic-bezier(0.36, 0.07, 0.19, 0.97)' }
+          );
+        });
+      }
+
+      function syncLenisAndScrollTrigger(durationMs) {
+        const startedAt = performance.now();
+        const pulse = () => {
+          if (window.lenis && typeof window.lenis.resize === 'function') window.lenis.resize();
+          if (performance.now() - startedAt < durationMs) {
+            setTimeout(pulse, 90);
+          } else if (window.ScrollTrigger && typeof window.ScrollTrigger.refresh === 'function') {
+            window.ScrollTrigger.refresh(true);
+          }
+        };
+        pulse();
+      }
+
+      // Intentional Tap Guard & 3-Stage Progressive Break-Open
+      trigger.addEventListener('pointerdown', (e) => {
+        if (!e.isTrusted || !e.isPrimary || isBroken) return;
+        activePointerId = e.pointerId;
+        downPt = { x: e.clientX, y: e.clientY };
+      });
+
+      trigger.addEventListener('click', (e) => {
+        if (isBroken || !e.isTrusted) return;
+        const now = performance.now();
+        if (stage === 0 && now - touchMovedAt < 140) return;
+        if (stage === 0 && e.pointerType === 'touch' && window.lenis && Math.abs(window.lenis.velocity || 0) > 4.0) return;
+        if (downPt && e.detail > 0) {
+          const moved = Math.hypot(e.clientX - downPt.x, e.clientY - downPt.y);
+          downPt = null;
+          activePointerId = null;
+          if (moved > 14) return;
+        }
+        downPt = null;
+        activePointerId = null;
+        if (now - lastClickAt < 90) return;
+        lastClickAt = now;
+
+        trigger.blur();
+        stage += 1;
+
+        const rect = cavity.getBoundingClientRect();
+        const clickXNorm = rect.width > 0 && e.clientX
+          ? Math.max(0.12, Math.min(0.88, (e.clientX - rect.left) / rect.width))
+          : 0.52;
+        impactNormX = clickXNorm;
+
+        const p = getPond();
+        if (p) {
+          p.setFractureStage(stage === 1 ? 1 : stage === 2 ? 2 : 3);
+          p.playCrack(stage === 1 ? 1 : stage === 2 ? 2 : 3, clickXNorm);
+        }
+
+        if (window._haptics && typeof window._haptics.trigger === 'function') {
+          window._haptics.trigger(stage === 3 ? 'heavy' : 'medium');
+        }
+
+        triggerPageShake(stage);
+
+        if (stage === 1) {
+          section.classList.add('is-stage-1');
+          cavity.setAttribute('aria-hidden', 'false');
+          if (ariaStatus) ariaStatus.textContent = 'Fracture widened';
+          crackGrowProgress = 0.08;
+          cavityVisible = true;
+          if (p) p.start();
+          paintCurrentThemeStaticCanvases();
+          spawnMonochromeImpact(clickXNorm, 1);
+          startDynamicLoop();
+          syncLenisAndScrollTrigger(240);
+        } else if (stage === 2) {
+          section.classList.remove('is-stage-1');
+          section.classList.add('is-stage-2');
+          if (ariaStatus) ariaStatus.textContent = 'Deep crack opened';
+          crackGrowProgress = 0.12;
+          paintCurrentThemeStaticCanvases();
+          spawnMonochromeImpact(clickXNorm, 2);
+          startDynamicLoop();
+          syncLenisAndScrollTrigger(260);
+        } else {
+          isBroken = true;
+          section.classList.remove('is-stage-1', 'is-stage-2');
+          section.classList.add('is-broken');
+          trigger.setAttribute('tabindex', '-1');
+          if (ariaStatus) ariaStatus.textContent = 'Wall collapsed revealing living pond';
+          crackGrowProgress = 1;
+          cavityVisible = true;
+          rebuildAllBakedAssets(false);
+          spawnMonochromeImpact(clickXNorm, 3);
+          spawnVoronoiCollapseCascade(clickXNorm);
+          if (p) {
+            p.start();
+            p.resize();
+          }
+          startDynamicLoop();
+          syncLenisAndScrollTrigger(520);
+        }
+      });
+
+      // Boot geometric bake once layout stabilizes
+      rebuildAllBakedAssets(true);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', boot);
+    } else {
+      boot();
     }
   })();
 </script>
