@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shreeprasandh.in/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -41,6 +41,10 @@
     <image:image>
       <image:loc>https://shreeprasandh.in/images/exp_vanguardz.webp</image:loc>
       <image:title>VanguarDZ — Co-op Cyberpunk Typing Shooter by Shreeprasandh K</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shreeprasandh.in/images/exp_inkwell.webp</image:loc>
+      <image:title>Inkwell — 32-Game Reactive ASCII Arcade by Shreeprasandh K</image:title>
     </image:image>
     <image:image>
       <image:loc>https://shreeprasandh.in/images/leetie-screenshot.webp</image:loc>

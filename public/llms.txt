@@ -35,6 +35,7 @@
 - [Home](https://github.com/Shreeprasandh/Home): End-to-end encrypted (E2EE) minimalist private ecosystem.
 - [CH3OH](https://github.com/Shreeprasandh/CH3OH): Shared expense, asset, and mobility ledger with debt graph simplification.
 - [VanguarDZ](https://vanguardz.in): Real-time co-op cyberpunk typing shooter built with HTML5 Canvas & WebSockets.
+- [Inkwell](https://playinkwell.vercel.app): Cross-platform 32-game reactive ASCII arcade featuring Luna AI, local Ollama play, Pass & Play curtains, and online 2P duels.
 - [Project EGO](https://github.com/Shreeprasandh/ego): Web-first 360-degree infinite kinetic flight simulator & procedural skimming runner.
 
 ## Published Book & Original Music
