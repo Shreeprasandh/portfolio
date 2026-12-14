@@ -3812,11 +3812,11 @@ body.theme-mode-light .playlist-item.is-active,
   }
 
   .pond-fracture-section.is-broken .pond-glass-slot.is-left {
-    transition-delay: 240ms, 240ms, 0s;
+    transition-delay: 240ms, 240ms, 240ms;
   }
 
   .pond-fracture-section.is-broken .pond-glass-slot.is-right {
-    transition-delay: 340ms, 340ms, 0s;
+    transition-delay: 340ms, 340ms, 340ms;
   }
 
   @keyframes pondCardBuoyancy {
@@ -6296,20 +6296,23 @@ document.addEventListener('DOMContentLoaded', () => {
         paintCurrentThemeStaticCanvases();
       }
 
-      function paintCurrentThemeStaticCanvases() {
-        if (!geo) return;
-        const mode = isLightMode() ? 'light' : 'dark';
-        const pal = PALETTE[mode];
-        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      function syncCanvasSize(c, pw, ph) {
+        if (c.width !== pw || c.height !== ph) {
+          c.width = pw;
+          c.height = ph;
+          return true;
+        }
+        return false;
+      }
 
-        // Edge canvases (<0.3ms GPU blit from cached dual-theme bitmaps!)
+      function paintEdgeCanvases(mode, dpr) {
+        if (!geo || !isBroken) return;
         [
           [edgeTopCanvas, mode === 'dark' ? geo.darkTopEdge : geo.lightTopEdge, geo.w, geo.edgeH],
           [edgeBotCanvas, mode === 'dark' ? geo.darkBotEdge : geo.lightBotEdge, geo.w, geo.edgeH],
         ].forEach(([canvas, bmp, cw, ch]) => {
           if (!bmp) return;
-          canvas.width = Math.round(cw * dpr);
-          canvas.height = Math.round(ch * dpr);
+          syncCanvasSize(canvas, Math.round(cw * dpr), Math.round(ch * dpr));
           const ctx = canvas.getContext('2d');
           if (ctx) {
             ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -6317,11 +6320,12 @@ document.addEventListener('DOMContentLoaded', () => {
             ctx.drawImage(bmp, 0, 0, canvas.width, canvas.height);
           }
         });
+      }
 
-        // Surface spiderweb cracks bleeding upward & downward from exact broken-rim notch vertices
+      function paintSurfaceCracks(mode, pal, dpr) {
+        if (!geo) return;
         const drawSurface = (canvas, trees, isTop) => {
-          canvas.width = Math.round(geo.w * dpr);
-          canvas.height = Math.round(geo.surfH * dpr);
+          syncCanvasSize(canvas, Math.round(geo.w * dpr), Math.round(geo.surfH * dpr));
           const ctx = canvas.getContext('2d');
           if (!ctx) return;
           ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -6351,6 +6355,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
         drawSurface(surfTopCanvas, geo.surfTopCracks, true);
         drawSurface(surfBotCanvas, geo.surfBotCracks, false);
+      }
+
+      function paintCurrentThemeStaticCanvases() {
+        if (!geo) return;
+        const mode = isLightMode() ? 'light' : 'dark';
+        const pal = PALETTE[mode];
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        paintEdgeCanvases(mode, dpr);
+        paintSurfaceCracks(mode, pal, dpr);
 
         paintSeamCanvas(0);
         if (stage === 1 || stage === 2) paintSlitMaskCanvas();
@@ -6457,8 +6471,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
         const h = 92;
         if (slitCanvas.width !== Math.round(geo.w * dpr) || slitCanvas.height !== Math.round(h * dpr)) {
-          slitCanvas.width = Math.round(geo.w * dpr);
-          slitCanvas.height = Math.round(h * dpr);
+          syncCanvasSize(slitCanvas, Math.round(geo.w * dpr), Math.round(h * dpr));
         }
         const ctx = slitCanvas.getContext('2d');
         if (!ctx) return;
@@ -6537,7 +6550,7 @@ document.addEventListener('DOMContentLoaded', () => {
         geo.seamCracks.forEach((tr) => {
           if (tr.minStage > stage) return;
           const shifted = tr.pts.map((p) => ({ x: p.x, y: p.y - 130 + midY }));
-          strokeTaperedRibbon(ctx, shifted, tr.rootW, crackGrowProgress, pal.creviceCore, pal.creaseBevel);
+          strokeTaperedRibbon(ctx, shifted, tr.rootW, 1.0, pal.creviceCore, pal.creaseBevel);
         });
       }
 
@@ -6832,10 +6845,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
         let keepAlive = false;
 
-        // Progressive crack propagation wave
+        // Progressive crack propagation wave (updates only surface cracks, never reallocating edge/slit canvases)
         if (crackGrowProgress < 1) {
           crackGrowProgress = Math.min(1, crackGrowProgress + dt * 4.2);
-          paintCurrentThemeStaticCanvases();
+          const curMode = isLightMode() ? 'light' : 'dark';
+          paintSurfaceCracks(curMode, PALETTE[curMode], Math.min(window.devicePixelRatio || 1, 2));
           keepAlive = true;
         }
 
@@ -7158,17 +7172,30 @@ document.addEventListener('DOMContentLoaded', () => {
         });
       }
 
+      let settleTimer = 0;
+      let settleTransitionHandler = null;
       function syncLenisAndScrollTrigger(durationMs) {
-        const startedAt = performance.now();
-        const pulse = () => {
+        clearTimeout(settleTimer);
+        if (settleTransitionHandler) {
+          cavity.removeEventListener('transitionend', settleTransitionHandler);
+          settleTransitionHandler = null;
+        }
+        const finishSettle = () => {
+          clearTimeout(settleTimer);
+          if (settleTransitionHandler) {
+            cavity.removeEventListener('transitionend', settleTransitionHandler);
+            settleTransitionHandler = null;
+          }
           if (window.lenis && typeof window.lenis.resize === 'function') window.lenis.resize();
-          if (performance.now() - startedAt < durationMs) {
-            setTimeout(pulse, 90);
-          } else if (window.ScrollTrigger && typeof window.ScrollTrigger.refresh === 'function') {
-            window.ScrollTrigger.refresh(true);
+          if (window.ScrollTrigger && typeof window.ScrollTrigger.refresh === 'function') {
+            window.ScrollTrigger.refresh();
           }
         };
-        pulse();
+        settleTransitionHandler = (ev) => {
+          if (ev.target === cavity && ev.propertyName === 'height') finishSettle();
+        };
+        cavity.addEventListener('transitionend', settleTransitionHandler);
+        settleTimer = setTimeout(finishSettle, durationMs + 70);
       }
 
       // Intentional Tap Guard & 3-Stage Progressive Break-Open
@@ -7255,8 +7282,19 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
 
-      // Boot geometric bake once layout stabilizes
+      // Boot geometric bake once layout stabilizes, then idle pre-warm rubble pool off critical path
       rebuildAllBakedAssets(true);
+      const prewarmRubble = () => {
+        if (!geo) return;
+        const tiles = ensureConcreteTiles();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        ensureRubblePool(tiles, dpr);
+      };
+      if (typeof window.requestIdleCallback === 'function') {
+        window.requestIdleCallback(prewarmRubble, { timeout: 2400 });
+      } else {
+        setTimeout(prewarmRubble, 900);
+      }
     }
 
     if (document.readyState === 'loading') {
