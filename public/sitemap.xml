@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shreeprasandh.in/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -31,8 +31,8 @@
       <image:title>LynDesk — Engineering Workstation &amp; Portfolio Hub by Shreeprasandh K</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://shreeprasandh.in/images/rakthro.webp</image:loc>
-      <image:title>Rakthro — Medical Coordination Platform by Shreeprasandh K</image:title>
+      <image:loc>https://shreeprasandh.in/images/lumos.webp</image:loc>
+      <image:title>Lumos — Spatial Lighting Design &amp; BOM Generator by Shreeprasandh K</image:title>
     </image:image>
     <image:image>
       <image:loc>https://shreeprasandh.in/images/sentinelmro.webp</image:loc>
@@ -55,6 +55,10 @@
       <image:title>Lumen Point — Multi-Dimensional Topic Visualizer by Shreeprasandh K</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://shreeprasandh.in/images/rakthro.webp</image:loc>
+      <image:title>Rakthro — Medical Coordination Platform by Shreeprasandh K</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://shreeprasandh.in/images/book-cover-front.webp</image:loc>
       <image:title>The Cursed Devil who was Blessed novel cover by Shreeprasandh K</image:title>
     </image:image>
@@ -67,7 +71,7 @@
   </url>
   <url>
     <loc>https://shreeprasandh.in/llms.txt</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

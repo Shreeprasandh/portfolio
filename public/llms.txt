@@ -16,13 +16,12 @@
 
 ## Flagship Platforms & Personal Projects
 - [LynDesk](https://lyndesk.tech): All-in-One Engineering Workstation for Hackathons, AI Study & Verified Developer Portfolios (Next.js 16, Supabase Realtime, Gemini AI).
-- **Rakthro**: Healthcare logistics and medical coordination platform for blood/organ donors and chronic care analysis.
+- [Lumos](https://github.com/Shreeprasandh/lumos): Spatial analysis & MEP lighting design engine for photometric lux, Manhattan conduit routing, and 6-tier BOM generation.
 - **SentinelMRO**: Decentralized edge platform for aviation MRO, predictive remaining useful life (RUL), and immutable audit ledgers.
 - **Luna Living Neural Brain**: Custom interactive 3D knowledge and memory graph (`vault-graph.json`, 326 active nodes, 775 synaptic links across 5 clusters).
 
 ## Experiments & Open Source Repositories
 - [AirSync](https://github.com/Shreeprasandh/airsync): Autonomous fleet availability & predictive maintenance platform.
-- [L&T Spatial Lighting](https://github.com/Shreeprasandh/lumos): Spatial analysis to automated Bill of Materials (BOM) generator for pre-tender lighting.
 - [InduPulse](https://github.com/Shreeprasandh/indupulse): Enterprise condition monitoring, turbomachinery prognostics & SHAP explainable AI.
 - [IdleBin](https://github.com/Shreeprasandh/idlebin): Zero-electricity mechanical compactor smart bin & municipal route optimizer.
 - [Zekos](https://github.com/Shreeprasandh/zekos-lyra): RasoiOS autonomous kitchen operating system, appliance telemetry & voice intelligence.
@@ -32,6 +31,7 @@
 - [Antilink](https://github.com/Shreeprasandh/antilink): Mobile companion bridge & live agent stream.
 - [Leetie](https://chromewebstore.google.com/detail/leetie/dladcchefomefppalgbijajgegfhlhcd): LeetCode to GitHub real-time automated synchronization & Neovim speedrunner suite.
 - [Carrion](https://github.com/Shreeprasandh/carrion): Mobile capture & OCR triage pipeline feeding the autonomous agent inbox.
+- [Rakthro](https://github.com/Shreeprasandh/rakthro-lifechain): Medical coordination platform for blood & organ donors, chronic care & logistic analysis.
 - [Home](https://github.com/Shreeprasandh/Home): End-to-end encrypted (E2EE) minimalist private ecosystem.
 - [CH3OH](https://github.com/Shreeprasandh/CH3OH): Shared expense, asset, and mobility ledger with debt graph simplification.
 - [VanguarDZ](https://vanguardz.in): Real-time co-op cyberpunk typing shooter built with HTML5 Canvas & WebSockets.
